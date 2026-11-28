@@ -1,0 +1,295 @@
+{
+  "schema": "audira-episode-status/1",
+  "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+  "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+  "createdAt": "2026-11-27T16:17:21.313Z",
+  "updatedAt": "2026-11-28T03:34:54.920Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
+  "stages": [
+    {
+      "id": "context",
+      "name": "Baca aturan, memori & 2–3 episode terakhir",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.024Z",
+          "text": "sync: pekerjaan episode sudah dimulai"
+        }
+      ],
+      "doneAt": "2026-11-27T16:17:21.314Z",
+      "startedAt": "2026-11-27T16:17:21.314Z"
+    },
+    {
+      "id": "research",
+      "name": "Riset bersumber (research/SOURCE_REGISTER.md)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.024Z",
+          "text": "sync: riset ada"
+        }
+      ],
+      "doneAt": "2026-11-27T05:10:08.335Z",
+      "startedAt": "2026-11-27T05:10:08.335Z"
+    },
+    {
+      "id": "style",
+      "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:48:32.344Z",
+          "text": "sync: STYLE_DECISION.md ada"
+        },
+        {
+          "at": "2026-11-28T01:48:50.666Z",
+          "text": "DISASTERSIM (topic score 60.1), Remotion+R3F hybrid; alt rejected DATAPHYSICAL/BONGKAR/HISTORYMAP; fallback G21 SATELLITEBRIEFING/BONGKAR"
+        },
+        {
+          "at": "2026-11-28T02:51:31.591Z",
+          "text": "G21 ganti style: DISASTERSIM gagal 2 draf (3.17/3.33). Style baru NANOFORGE (fallback science, topik 29, juri 3.81). Ulang tahap 4; naskah/VO tetap."
+        },
+        {
+          "at": "2026-11-28T02:53:13.983Z",
+          "text": "sync: STYLE_DECISION.md ada"
+        }
+      ],
+      "doneAt": "2026-11-28T01:48:23.572Z",
+      "startedAt": "2026-11-28T01:48:23.572Z"
+    },
+    {
+      "id": "script",
+      "name": "Naskah 6 tahap + storyboard + art direction + estimasi durasi",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.024Z",
+          "text": "sync: naskah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T05:06:58.057Z",
+      "startedAt": "2026-11-27T05:06:58.057Z"
+    },
+    {
+      "id": "setup",
+      "name": "Scaffold folder + setup kit",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:52:06.529Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-28T01:52:28.745Z",
+          "text": "project/ disalin dari starter (robocopy tanpa node_modules/out), node_modules junction ke F:/AUDIRA-SKILL-MOTION/node_modules; kit src/kits/disastersim"
+        }
+      ],
+      "doneAt": "2026-11-28T01:52:28.745Z",
+      "startedAt": "2026-11-27T16:31:37.355Z"
+    },
+    {
+      "id": "voice",
+      "name": "VO Cartesia + analisis timing + timeline",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:53:52.067Z",
+          "text": "VO Cartesia dikunci 90.23 dtk (take speed 0.97), 203 kata, project/public/audio/vo.wav + vo-words.json + vo.timing.json. Anchor beat: c00 0–8.44, c01 8.44–18.51, c02 18.51–32.63, c03 32.63–44.54, c04 44.54–61.73, c05 61.73–71.55, c06 71.55–82.52, c07 82.52–90.23 (+outro)."
+        }
+      ],
+      "doneAt": "2026-11-28T01:53:52.066Z"
+    },
+    {
+      "id": "animation",
+      "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:54:42.361Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T05:18:45.019Z",
+      "startedAt": "2026-11-27T05:18:45.019Z"
+    },
+    {
+      "id": "draft",
+      "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T02:38:17.605Z",
+          "text": "sync: look.json PASS"
+        },
+        {
+          "at": "2026-11-28T03:34:54.920Z",
+          "text": "NANOFORGE draf juri r2 3.50 (L3 M3 D4 C3 Mo5 R3) diterima setelah 2 putaran; lanjut render final (gerbang acc)."
+        }
+      ],
+      "doneAt": "2026-11-28T03:34:54.920Z",
+      "startedAt": "2026-11-28T02:34:06.820Z"
+    },
+    {
+      "id": "final",
+      "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
+      "gate": true,
+      "status": "pending",
+      "approved": false,
+      "approvedAt": null,
+      "notes": []
+    },
+    {
+      "id": "delivery",
+      "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    },
+    {
+      "id": "review",
+      "name": "Review pasca-tayang 24 jam / 72 jam / 7 hari (views, retensi, hook) → NOTES.md",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    }
+  ],
+  "data": {
+    "memoryEpisode": "cara-kerja-viral-EP40",
+    "style": "NANOFORGE",
+    "engine": "remotion",
+    "shortTitle": "Hujan Buatan",
+    "wordCount": 203,
+    "estimatedDuration": {
+      "wordCount": 203,
+      "minSec": 81,
+      "maxSec": 90
+    },
+    "voDurationSec": 90.23,
+    "failedStyles": [
+      "DISASTERSIM"
+    ],
+    "juryBest": 3.5,
+    "juryRounds": {
+      "DISASTERSIM": [
+        3.17,
+        3.33
+      ],
+      "NANOFORGE": [
+        3,
+        3.5
+      ]
+    }
+  },
+  "syncedAt": "2026-11-28T02:53:13.983Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T01:48:58.052Z",
+      "doing": "Sesi A selesai: style DISASTERSIM (Remotion + R3F hybrid, diorama lab cuaca + HUD rule 15), naskah VO final 203 kata (8 beat c00–c07, est. 81–90 dtk), docs rule 12 lengkap (SCRIPT, STORYBOARD, ASSET_MANIFEST, ART_DIRECTION, STYLE_DECISION, cover-reference.png). shortTitle \"Hujan Buatan\". Fakta penting: Indonesia pakai NaCl (bukan AgI), BPPT 1985 → BRIN, misi Riau asap / Batam waduk / Jakarta geser hujan ke laut, NRC 2003 belum bisa dipastikan efektivitas — DILARANG klaim \"+30%\". Rule 15: tanpa wajah/logo; Schaefer 1946 = name plate teks. Aset: pesawat vehicle/single-engine-light-aircraft-24478f.glb (cadangan regional-turboprop-097f26), awan prop/towering-cloud-2e00f1.glb (ganti shader haze+rim, bukan puff matte). Cadangan G21: SATELLITEBRIEFING/BONGKAR.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md (teks VO saja)"
+      ],
+      "next": "Sesi B: mulai tahap setup (salin starter F:/AUDIRA-SKILL-MOTION/starter ke project/, kit disastersim), lalu VO Cartesia dari 'Teks VO utuh' di docs/SCRIPT.md, animasi 8 adegan, npm run draft + juri.",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "DISASTERSIM",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T01:54:21.660Z",
+      "doing": "Sesi B: tahap 5 scaffold selesai (project/ dari starter, node_modules junction), tahap 6 VO dikunci 90.23 dtk (public/audio/vo.wav, vo-words.json, vo.timing.json). Tahap 7 dimulai: subagent membangun src/scenes/hujan/ (HujanFilm, timing.ts CUTS dari VO, 8 adegan c00–c07, Hud, comp HujanPreview/HujanFinal/HujanCover di Root.tsx), npm run sfx, lalu npm run draft -- HujanPreview.",
+      "command": "cd project && npm run sfx && npm run draft -- HujanPreview",
+      "files": [
+        "project/src/scenes/hujan/",
+        "project/src/Root.tsx",
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json",
+        "docs/STORYBOARD.md",
+        "style/STYLE_DECISION.md",
+        "docs/ASSET_MANIFEST.md"
+      ],
+      "next": "Bila src/scenes/hujan/ belum lengkap: lanjutkan build adegan (anchor beat c00 0, c01 8.44, c02 18.51, c03 32.63, c04 44.54, c05 61.73, c06 71.55, c07 82.52, VO akhir 90.23, outro 3 dtk → FILM ±93.3). Setelah draf: skor self + juri blind (qa/jury.md) via audira_style_memory record_score style DISASTERSIM episode cara-kerja-viral-EP40; LOLOS ≥3.8 tanpa aspek <3, maks 2 putaran.",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "DISASTERSIM",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "animation",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP40 Hujan Buatan · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T01:48:58.052Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T01:54:21.660Z",
+    "doing": "Sesi B: tahap 5 scaffold selesai (project/ dari starter, node_modules junction), tahap 6 VO dikunci 90.23 dtk (public/audio/vo.wav, vo-words.json, vo.timing.json). Tahap 7 dimulai: subagent membangun src/scenes/hujan/ (HujanFilm, timing.ts CUTS dari VO, 8 adegan c00–c07, Hud, comp HujanPreview/HujanFinal/HujanCover di Root.tsx), npm run sfx, lalu npm run draft -- HujanPreview.",
+    "command": "cd project && npm run sfx && npm run draft -- HujanPreview",
+    "files": [
+      "project/src/scenes/hujan/",
+      "project/src/Root.tsx",
+      "project/public/audio/vo.wav",
+      "project/public/audio/vo-words.json",
+      "docs/STORYBOARD.md",
+      "style/STYLE_DECISION.md",
+      "docs/ASSET_MANIFEST.md"
+    ],
+    "next": "Bila src/scenes/hujan/ belum lengkap: lanjutkan build adegan (anchor beat c00 0, c01 8.44, c02 18.51, c03 32.63, c04 44.54, c05 61.73, c06 71.55, c07 82.52, VO akhir 90.23, outro 3 dtk → FILM ±93.3). Setelah draf: skor self + juri blind (qa/jury.md) via audira_style_memory record_score style DISASTERSIM episode cara-kerja-viral-EP40; LOLOS ≥3.8 tanpa aspek <3, maks 2 putaran.",
+    "snapshot": {
+      "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+      "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+      "style": "DISASTERSIM",
+      "memoryEpisode": "cara-kerja-viral-EP40",
+      "currentStage": "animation",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
+}
