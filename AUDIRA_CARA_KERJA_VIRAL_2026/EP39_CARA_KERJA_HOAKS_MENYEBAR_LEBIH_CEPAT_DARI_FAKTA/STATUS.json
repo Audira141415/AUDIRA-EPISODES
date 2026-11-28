@@ -1,0 +1,260 @@
+{
+  "schema": "audira-episode-status/1",
+  "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+  "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+  "createdAt": "2026-11-27T16:17:21.042Z",
+  "updatedAt": "2026-11-28T02:32:01.366Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
+  "stages": [
+    {
+      "id": "context",
+      "name": "Baca aturan, memori & 2–3 episode terakhir",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.006Z",
+          "text": "sync: pekerjaan episode sudah dimulai"
+        }
+      ],
+      "doneAt": "2026-11-27T16:17:21.043Z",
+      "startedAt": "2026-11-27T16:17:21.043Z"
+    },
+    {
+      "id": "research",
+      "name": "Riset bersumber (research/SOURCE_REGISTER.md)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.006Z",
+          "text": "sync: riset ada"
+        }
+      ],
+      "doneAt": "2026-11-27T05:28:21.001Z",
+      "startedAt": "2026-11-27T05:28:21.001Z"
+    },
+    {
+      "id": "style",
+      "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:48:17.705Z",
+          "text": "BROADCASTFORGE dipilih AI; cadangan PIXELSTORY"
+        }
+      ],
+      "doneAt": "2026-11-28T01:48:17.705Z"
+    },
+    {
+      "id": "script",
+      "name": "Naskah 6 tahap + storyboard + art direction + estimasi durasi",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:01.006Z",
+          "text": "sync: naskah ada"
+        },
+        {
+          "at": "2026-11-28T01:48:22.067Z",
+          "text": "VO 199 kata, 7 bagian c00-c06; docs rule 12 lengkap"
+        }
+      ],
+      "doneAt": "2026-11-28T01:48:22.067Z",
+      "startedAt": "2026-11-27T05:31:53.106Z"
+    },
+    {
+      "id": "setup",
+      "name": "Scaffold folder + setup kit",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:52:06.509Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-28T01:52:54.272Z",
+          "text": "project/ = salinan F:/AUDIRA-SKILL-MOTION/starter (kit broadcastforge di src/kits/broadcastforge), node_modules junction ke F:/AUDIRA-SKILL-MOTION/node_modules. SERIES.json EXPLAINED."
+        }
+      ],
+      "doneAt": "2026-11-28T01:52:54.272Z",
+      "startedAt": "2026-11-27T16:31:37.000Z"
+    },
+    {
+      "id": "voice",
+      "name": "VO Cartesia + analisis timing + timeline",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:53:34.486Z",
+          "text": "VO dikunci: project/public/audio/vo.wav 87.45 s (Cartesia speed 0.92, 199 kata), vo-words.json, vo.timing.json. Film ~90.5 s (outro 3 s)."
+        }
+      ],
+      "doneAt": "2026-11-28T01:53:34.486Z"
+    },
+    {
+      "id": "animation",
+      "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:52:06.509Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-28T02:16:18.524Z",
+          "text": "scenes/hoaks (World/Hud/HoaksFilm/rig/cues/timing), comps HoaksPreview/HoaksFinal/HoaksCover; tsc clean; audit:rig 5/5; sfx.wav 18 sounds -28.5 LUFS"
+        }
+      ],
+      "doneAt": "2026-11-28T02:16:18.524Z",
+      "startedAt": "2026-11-27T05:18:45.000Z"
+    },
+    {
+      "id": "draft",
+      "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T02:32:01.366Z",
+          "text": "Juri terbaik 3.50 (R1), R2 2.83; diterima setelah 2 putaran. Sheet draft/DRAFT_SHEET.jpg."
+        }
+      ],
+      "doneAt": "2026-11-28T02:32:01.366Z"
+    },
+    {
+      "id": "final",
+      "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
+      "gate": true,
+      "status": "pending",
+      "approved": false,
+      "approvedAt": null,
+      "notes": []
+    },
+    {
+      "id": "delivery",
+      "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    },
+    {
+      "id": "review",
+      "name": "Review pasca-tayang 24 jam / 72 jam / 7 hari (views, retensi, hook) → NOTES.md",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    }
+  ],
+  "data": {
+    "memoryEpisode": "cara-kerja-viral-EP39",
+    "style": "BROADCASTFORGE",
+    "engine": "remotion",
+    "shortTitle": "Hoaks Cepat",
+    "wordCount": 199,
+    "estimatedDuration": {
+      "wordCount": 199,
+      "minSec": 80,
+      "maxSec": 88
+    }
+  },
+  "syncedAt": "2026-11-28T01:52:06.509Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T01:48:30.869Z",
+      "doing": "Sesi A selesai: style BROADCASTFORGE (cadangan G21 PIXELSTORY), engine Remotion + R3F kit F:/AUDIRA-SKILL-MOTION/kits/broadcastforge/. Naskah VO 199 kata (est 80-88 dtk), 7 bagian c00-c06: hook +70% dibagikan, riset Science 2018 126.000 kabar 11 tahun, kebaruan, emosi takut/jijik/terkejut, bot sama rata + manusia pendorong + algoritma/gelembung filter, UU ITE Pasal 28 diperbarui 2024, payoff tahan-cek-putuskan + outro. Rule 15: tanpa wajah/logo platform/lembaga. Docs rule 12 lengkap (SCRIPT, STORYBOARD 7 baris, ART_DIRECTION palet merah hoaks #FF3B3B vs biru fakta #29B6FF, SHOTLIST, ASSET_MANIFEST: service-robot-93f82e, salaryman/doorman/signalman, smartphone-5f05e5, desk-monitor-32cfce, kite-shield-343e62). shortTitle Hoaks Cepat. Referensi pola: EP37 (final).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md (teks VO saja)",
+        "research/SOURCE_REGISTER.md (cek angka)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion dari kit broadcastforge, pola EP37), lalu VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a dari teks VO SCRIPT.md, adegan + SFX, npm run draft + juri record_score.",
+      "snapshot": {
+        "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+        "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP39",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T01:53:01.804Z",
+      "doing": "Sesi B: tahap 5 selesai (project/ dari starter, junction node_modules). Tahap 6 VO Cartesia dari audio/vo.txt (199 kata), speed 0.92 seperti EP37.",
+      "files": [
+        "audio/vo.txt",
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json"
+      ],
+      "next": "Kunci VO (project/public/audio/vo.wav + vo-words.json), npm run vo, lalu tulis adegan src/scenes/hoaks/ (pola EP37 kapal) + Root comp HoaksPreview/HoaksFinal/HoaksCover.",
+      "snapshot": {
+        "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+        "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP39",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP39 Hoaks Cepat · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T01:48:30.869Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T01:53:01.804Z",
+    "doing": "Sesi B: tahap 5 selesai (project/ dari starter, junction node_modules). Tahap 6 VO Cartesia dari audio/vo.txt (199 kata), speed 0.92 seperti EP37.",
+    "files": [
+      "audio/vo.txt",
+      "project/public/audio/vo.wav",
+      "project/public/audio/vo-words.json"
+    ],
+    "next": "Kunci VO (project/public/audio/vo.wav + vo-words.json), npm run vo, lalu tulis adegan src/scenes/hoaks/ (pola EP37 kapal) + Root comp HoaksPreview/HoaksFinal/HoaksCover.",
+    "snapshot": {
+      "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+      "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+      "style": "BROADCASTFORGE",
+      "memoryEpisode": "cara-kerja-viral-EP39",
+      "currentStage": "voice",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
+}
