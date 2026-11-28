@@ -1,0 +1,338 @@
+{
+  "schema": "audira-episode-status/1",
+  "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+  "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+  "createdAt": "2026-11-27T16:17:20.783Z",
+  "updatedAt": "2026-11-28T02:24:25.911Z",
+  "currentStage": "final",
+  "sessionPhase": "C",
+  "stages": [
+    {
+      "id": "context",
+      "name": "Baca aturan, memori & 2–3 episode terakhir",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:00.988Z",
+          "text": "sync: pekerjaan episode sudah dimulai"
+        }
+      ],
+      "doneAt": "2026-11-27T16:17:20.784Z",
+      "startedAt": "2026-11-27T16:17:20.784Z"
+    },
+    {
+      "id": "research",
+      "name": "Riset bersumber (research/SOURCE_REGISTER.md)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:00.988Z",
+          "text": "sync: riset ada"
+        }
+      ],
+      "doneAt": "2026-11-27T10:18:57.592Z",
+      "startedAt": "2026-11-27T10:18:57.592Z"
+    },
+    {
+      "id": "style",
+      "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:48:04.300Z",
+          "text": "PAPERWORLD (atlas kertas 3 zona); ditolak HISTORYMAP (EP37), SATELLITEBRIEFING (3.59), DATAPHYSICAL (depth 3). Engine 2D-svg vs R3F PaperSkin diputuskan sesi B."
+        }
+      ],
+      "doneAt": "2026-11-28T01:48:04.300Z"
+    },
+    {
+      "id": "script",
+      "name": "Naskah 6 tahap + storyboard + art direction + estimasi durasi",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T16:18:00.988Z",
+          "text": "sync: naskah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T10:19:54.098Z",
+      "startedAt": "2026-11-27T10:19:54.098Z"
+    },
+    {
+      "id": "setup",
+      "name": "Scaffold folder + setup kit",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:54:00.636Z",
+          "text": "project/ copied from EP37 (scripts, core, brand); node_modules → F:/AUDIRA-SKILL-MOTION/node_modules; src/ep38/{Film,pieces,scenes,timing} copied from EP18 Svalbard PAPERWORLD gold (scenes/timing still EP18 placeholders); Root registers Ep38Preview/Ep38Final/Ep38Cover. Engine remotion-2d-svg."
+        }
+      ],
+      "doneAt": "2026-11-28T01:54:00.636Z"
+    },
+    {
+      "id": "voice",
+      "name": "VO Cartesia + analisis timing + timeline",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:57:19.207Z",
+          "text": "VO Cartesia 87.91 dtk, 202 kata, vo.timing.json; timing.ts 7 adegan (S1 0–8.2, S2 –17.8, S3 –34.7, S4 –55.7, S5 –71.5, S6 –80.9, S7 –91.1) + 23 callout terkunci kata VO; FILM 91.1 dtk, outro 2.9"
+        }
+      ],
+      "doneAt": "2026-11-28T01:57:19.207Z"
+    },
+    {
+      "id": "animation",
+      "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T01:54:42.324Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T16:35:37.000Z",
+      "startedAt": "2026-11-27T16:35:37.000Z"
+    },
+    {
+      "id": "draft",
+      "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
+      "gate": false,
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T02:14:15.369Z",
+          "text": "sync: look.json PASS"
+        },
+        {
+          "at": "2026-11-28T02:23:54.692Z",
+          "text": "2 putaran juri, terbaik 3.67 ≥3.5 → final. THEME_CHECK + cover selesai."
+        }
+      ],
+      "doneAt": "2026-11-28T02:23:54.692Z",
+      "startedAt": "2026-11-28T02:13:16.838Z"
+    },
+    {
+      "id": "final",
+      "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
+      "gate": true,
+      "status": "pending",
+      "approved": false,
+      "approvedAt": null,
+      "notes": []
+    },
+    {
+      "id": "delivery",
+      "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    },
+    {
+      "id": "review",
+      "name": "Review pasca-tayang 24 jam / 72 jam / 7 hari (views, retensi, hook) → NOTES.md",
+      "gate": false,
+      "status": "pending",
+      "notes": []
+    }
+  ],
+  "data": {
+    "memoryEpisode": "cara-kerja-viral-EP38",
+    "shortTitle": "Zona Waktu",
+    "style": "PAPERWORLD",
+    "engine": "remotion-2d-svg",
+    "wordCount": 202,
+    "estimatedDuration": {
+      "wordCount": 202,
+      "minSec": 81,
+      "maxSec": 90
+    }
+  },
+  "syncedAt": "2026-11-28T02:14:15.369Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T01:48:11.496Z",
+      "doing": "Sesi A selesai: style PAPERWORLD (atlas kertas berlapis: peta RI 3 lembar kertas WIB toska/WITA kunyit/WIT merah bata, globe kertas strip meridian, jam kertas, diorama 3/4 miring bukan top-down). Engine Remotion; pilih di sesi B antara remotion-2d-svg (gold 4.17) atau R3F PaperSkin + GLB rel kereta. Naskah VO final 202 kata (±81–90 dtk) 7 beat c00_hook..c06_payoff di docs/SCRIPT.md (bagian 'Teks VO polos'). Storyboard 7 adegan S1 Sabang/Merauke jam, S2 globe 15°, S3 stasiun 1879/1884 Greenwich, S4 tiga zona sejak 1988, S5 batas berbelok China/India/Nepal, S6 wacana 2012 DITUNDA, S7 payoff + outro. Rule 15: tanpa wajah/logo/landmark nyata.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md (hanya teks VO)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion), lalu VO Cartesia (tulis 'Audira' di TTS), animasi 7 adegan, SFX stem −28 LUFS, npm run draft + juri blind (LOLOS ≥3.8).",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T01:54:17.145Z",
+      "doing": "Sesi B tahap 5 setup SELESAI (konteks sesi s2 penuh, lanjut sesi baru masih fase B). Engine remotion-2d-svg mengikuti gold EP18 Svalbard PAPERWORLD (4.17). project/ disalin dari EP37 (package.json scripts draft/sfx/render:final/vo, core, brand, scripts); node_modules → F:/AUDIRA-SKILL-MOTION/node_modules; sfx/ (python dsp) disalin dari EP18. src/ep38/{Film.tsx, pieces.tsx, scenes.tsx, timing.ts} = salinan EP18 (sudah rename Ep38/EP38) — scenes.tsx dan timing.ts MASIH ISI SVALBARD, wajib ditulis ulang. Root.tsx sudah mendaftarkan Ep38Preview (540×960@30), Ep38Final (1080×1920@60), Still Ep38Cover. tsc: satu-satunya error ep38 = vo-words.json belum ada (hilang setelah VO). Pola Film.tsx: stage 1080×1920 diskalakan, t=frame/fps, XFADE 0.45, CalloutView (card/big/stamp/chip, Anton, tape), Karaoke dari vo-words.json (tampilkan AUDIRA), overlay fiber/vignette, AudiraOutro (OUTRO_SECONDS 2.9) + AudiraSignature. pieces.tsx: C palette, P (kartu kertas: shadow panjang 30/40, contact, cut edge, plight, rim), Layered, circle/ellipse/rect/blob/wave, Mountain, House. Ganti palet ke cream #EFE6D2, laut #7FA3B5, tinta #2B2A28, WIB toska #2E8C88, WITA kunyit #D9A23A, WIT merah bata #B5533C. Caption plate: pastikan y≈1300, bottom 380px bersih (EP18 di top 1428 — pindahkan).",
+      "files": [
+        "STATUS.json",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md (Teks VO polos)",
+        "project/src/ep38/Film.tsx",
+        "project/src/ep38/pieces.tsx",
+        "project/src/ep38/scenes.tsx",
+        "project/src/ep38/timing.ts",
+        "project/src/Root.tsx"
+      ],
+      "next": "Lanjut Sesi B (fase sama): tahap 6 VO → audira_generate_voiceover text = bagian 'Teks VO polos' docs/SCRIPT.md (tulis 'Audira' bukan AUDIRA), voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, outputPath project/public/audio/vo.wav, wordsPath project/public/audio/vo-words.json; lalu npm run vo; timing.ts 7 adegan S1–S7 dikunci ke kata VO + CALLOUTS (07.00/09.00, +2 JAM, chip AUDIRA, 360°÷24=15°, 1 JAM, 1879·FLEMING·24 ZONA, 1884·26 NEGARA, GREENWICH=0°, WIB +7/WITA +8/WIT +9, SEJAK 1988, 1 ZONA≈5 STRIP, INDIA +5:30, NEPAL +5:45, 2012·WACANA +8, DITUNDA, TETAP 3, PUTARAN BUMI × KEBUTUHAN MANUSIA). Tahap 7: tulis ulang scenes.tsx 7 adegan PAPERWORLD sesuai docs/STORYBOARD.md (diorama 3/4 bukan top-down, kamera tak pernah diam, figur kertas berlipat, label peta x 60–1020) + SFX npm run sfx (stem −28 LUFS, G18c VO ≥12 LU di atas SFX). Tahap 8: npm run draft -- Ep38Preview, self record_score, juri blind subagent (qa/jury.md) record_score judge jury, LOLOS ≥3.8 tanpa aspek <3, maks 2 putaran; tulis draft/THEME_CHECK.md (G22) + cover. Lalu sessionBoundary → sesi C.",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T01:55:25.114Z",
+      "doing": "Sesi B s3: tahap 6 VO Cartesia sedang dibuat",
+      "command": "audira_generate_voiceover → project/public/audio/vo.wav",
+      "files": [
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json"
+      ],
+      "next": "npm run vo, tulis timing.ts + scenes.tsx 7 adegan, sfx, draft",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T02:24:25.911Z",
+      "doing": "Sesi B selesai: style PAPERWORLD, engine Remotion 2D SVG (diorama kertas), VO Cartesia 87.91 s dikunci (202 kata), film 91.1 s (outro 2.9 s). Komposisi Ep38Preview (540x960@30) / Ep38Final (1080x1920@60) / Ep38Cover, kode project/src/ep38/ (timing.ts, scenes.tsx 7 adegan S1-S7, pieces.tsx, Film.tsx). SFX stem -28 LUFS (public/audio/sfx.wav), VO -27.5 LUFS. Draf 2 putaran juri buta: r1 3.67, r2 3.67 (L3 M4 D4 C3 Mo5 R3; self 4.17). Batas 2 putaran tercapai, terbaik 3.67 >= 3.5 -> DITERIMA langsung final, jangan poles/ganti style. Sheet draft/DRAFT_SHEET.jpg (8 frame: 1.83 diorama Sabang/Merauke 07.00->09.00; 13.67 globe 15°; 27.33 peta 1879 FLEMING 24 ZONA; 40.97 lembar WIB +7; 54.63 tiga zona SEJAK 1988; 68.3 batas berbelok INDIA +5:30; 80.13 kartu +7/+8/+9 TETAP 3; 89.7 outro). Ceilings L5 M5 D5 C5 R4 (handle 34 px), camera 5/5. Kelemahan juri tersisa (tidak dipoles): haze cream, peta terpotong tepi F3-F5, pita bukit bawah sama tiap adegan, label kecil. THEME_CHECK.md lolos. Cover: style/cover-topic.png + cover_1080x1350.png. Lesson failed dicatat. G18c BELUM diukur: render-final.mjs mengukurnya di awal (VO -27.5 vs SFX -28 stem; ducking harus memberi gap >= 12 LU).",
+      "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/THEME_CHECK.md",
+        "draft/DRAFT_REPORT.json",
+        "style/cover-topic.png",
+        "project/scripts/render-final.mjs",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi C tahap 9: buka dengan contact sheet draft/DRAFT_SHEET.jpg, skor juri terbaik 3.67 (2 putaran), durasi 91.1 s (VO 87.91 s), hasil G18c, lalu tunggu acc pengguna (update stage final approved:true setelah acc). Perintah render final (cwd project/): npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38. Bila G18c gagal (gap < 12 LU), turunkan SFX dulu (npm run sfx) sebelum render. Lalu QA (-14 LUFS, TP < -1 dBFS, outro AUDIRA, metadata), tahap 10 caption 6 platform + jadwal + label AI (validator), 3 scheduled task review. Setelah final: tandai baris EP38 selesai di AUDIRA_CARA_KERJA_VIRAL_2026/QUEUE_EP36-40.md dan tandai T099 [x] di F:/AUDIRA-ALL-SKILL/channel-topics/audira-explained/topics.md. Rule 15: tanpa wajah/logo/landmark nyata, angka layar cocok source register. Commit hanya file EP38.",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 4,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP38 Zona Waktu · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T01:48:11.496Z"
+    },
+    {
+      "no": 3,
+      "title": "EP38 Zona Waktu · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-28T01:54:17.145Z"
+    },
+    {
+      "no": 4,
+      "title": "EP38 Zona Waktu · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T02:24:25.910Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T02:24:25.911Z",
+    "doing": "Sesi B selesai: style PAPERWORLD, engine Remotion 2D SVG (diorama kertas), VO Cartesia 87.91 s dikunci (202 kata), film 91.1 s (outro 2.9 s). Komposisi Ep38Preview (540x960@30) / Ep38Final (1080x1920@60) / Ep38Cover, kode project/src/ep38/ (timing.ts, scenes.tsx 7 adegan S1-S7, pieces.tsx, Film.tsx). SFX stem -28 LUFS (public/audio/sfx.wav), VO -27.5 LUFS. Draf 2 putaran juri buta: r1 3.67, r2 3.67 (L3 M4 D4 C3 Mo5 R3; self 4.17). Batas 2 putaran tercapai, terbaik 3.67 >= 3.5 -> DITERIMA langsung final, jangan poles/ganti style. Sheet draft/DRAFT_SHEET.jpg (8 frame: 1.83 diorama Sabang/Merauke 07.00->09.00; 13.67 globe 15°; 27.33 peta 1879 FLEMING 24 ZONA; 40.97 lembar WIB +7; 54.63 tiga zona SEJAK 1988; 68.3 batas berbelok INDIA +5:30; 80.13 kartu +7/+8/+9 TETAP 3; 89.7 outro). Ceilings L5 M5 D5 C5 R4 (handle 34 px), camera 5/5. Kelemahan juri tersisa (tidak dipoles): haze cream, peta terpotong tepi F3-F5, pita bukit bawah sama tiap adegan, label kecil. THEME_CHECK.md lolos. Cover: style/cover-topic.png + cover_1080x1350.png. Lesson failed dicatat. G18c BELUM diukur: render-final.mjs mengukurnya di awal (VO -27.5 vs SFX -28 stem; ducking harus memberi gap >= 12 LU).",
+    "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38",
+    "files": [
+      "draft/DRAFT_SHEET.jpg",
+      "draft/THEME_CHECK.md",
+      "draft/DRAFT_REPORT.json",
+      "style/cover-topic.png",
+      "project/scripts/render-final.mjs",
+      "docs/SCRIPT.md",
+      "research/SOURCE_REGISTER.md",
+      "NOTES.md"
+    ],
+    "next": "Sesi C tahap 9: buka dengan contact sheet draft/DRAFT_SHEET.jpg, skor juri terbaik 3.67 (2 putaran), durasi 91.1 s (VO 87.91 s), hasil G18c, lalu tunggu acc pengguna (update stage final approved:true setelah acc). Perintah render final (cwd project/): npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38. Bila G18c gagal (gap < 12 LU), turunkan SFX dulu (npm run sfx) sebelum render. Lalu QA (-14 LUFS, TP < -1 dBFS, outro AUDIRA, metadata), tahap 10 caption 6 platform + jadwal + label AI (validator), 3 scheduled task review. Setelah final: tandai baris EP38 selesai di AUDIRA_CARA_KERJA_VIRAL_2026/QUEUE_EP36-40.md dan tandai T099 [x] di F:/AUDIRA-ALL-SKILL/channel-topics/audira-explained/topics.md. Rule 15: tanpa wajah/logo/landmark nyata, angka layar cocok source register. Commit hanya file EP38.",
+    "snapshot": {
+      "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+      "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+      "style": "PAPERWORLD",
+      "memoryEpisode": "cara-kerja-viral-EP38",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
+}
