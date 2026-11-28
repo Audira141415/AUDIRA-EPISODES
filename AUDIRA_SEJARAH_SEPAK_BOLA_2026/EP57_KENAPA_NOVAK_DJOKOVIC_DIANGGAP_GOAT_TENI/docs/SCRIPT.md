@@ -15,21 +15,21 @@
 - Kata: **15** · estimasi **6 dtk**
 - Visual: Siluet pemain (tanpa wajah) berdiri di baseline lapangan rumput. Layar terbelah dua: kiri timbangan berisi tumpukan trofi (turun berat), kanan meteran "simpati penonton" yang hampir kosong.
 
-> Namanya Novak Djokovic. Angka bilang dia yang terbaik. Lalu kenapa banyak penonton memilih tidak mencintainya?
+> Namanya Novak Djokovic. Angka bilang dia yang terbaik. Lalu kenapa banyak yang tidak mencintainya?
 
 ## c02 — Anak perang Beograd
 
 - Kata: **24** · estimasi **10 dtk**
 - Visual: Peta Serbia, pin Beograd, langit malam dengan kilatan ledakan jauh. Pindah ke kolam renang kosong berlantai keramik retak, net tenis dibentang melintang, bocah siluet memukul bola ke dinding kolam. HUD: kartu tahun "1999".
 
-> Ceritanya mulai di Beograd. Waktu bom NATO jatuh tahun sembilan puluh sembilan, bocah Novak berlatih di kolam renang kosong yang disulap jadi lapangan tenis.
+> Ceritanya mulai di Beograd. Waktu bom NATO jatuh tahun sembilan puluh sembilan, bocah Novak berlatih di kolam renang kosong yang jadi lapangan tenis.
 
 ## c03 — Si pengganggu duopoli
 
 - Kata: **23** · estimasi **10 dtk**
 - Visual: Panggung pesta: dua siluet berlabel "FEDERER" dan "NADAL" di bawah lampu sorot dengan tumpukan trofi masing-masing (20 dan 22). Siluet ketiga masuk dari pinggir layar, lampu sorot tidak mengikutinya, tapi tumpukan trofinya terus naik melewati keduanya. HUD: bar chart 20 / 22 / 24.
 
-> Dia datang terlambat ke pesta. Federer dan Nadal sudah jadi idola dunia. Djokovic dianggap pengganggu cerita dua jagoan itu, dan dia terus menang.
+> Dia datang terlambat ke pesta. Federer dan Nadal sudah jadi idola. Djokovic dianggap pengganggu, tapi dia terus menang.
 
 ## c04 — Final Wimbledon 2019
 
@@ -43,7 +43,7 @@
 - Kata: **33** · estimasi **14 dtk**
 - Visual: Dua berkas kasus seperti map arsip. Map 1 "US OPEN 2020": animasi bola melambung ke belakang menuju bendera hakim garis, stempel merah "DISKUALIFIKASI". Map 2 "AUSTRALIA 2022": paspor dan visa dicap "DIBATALKAN", lalu pesawat siluet lepas landas dari landasan. HUD: kartu tahun "2020" dan "2022".
 
-> Citranya sering dia rusak sendiri. Tahun dua ribu dua puluh, bolanya mengenai hakim garis dan dia didiskualifikasi dari US Open. Dua tahun kemudian, dia dideportasi dari Australia setelah visanya dibatalkan soal vaksin Covid.
+> Citranya sering dia rusak sendiri. Tahun dua ribu dua puluh, bolanya mengenai hakim garis dan dia didiskualifikasi dari US Open. Dua tahun kemudian, dia dideportasi dari Australia setelah visanya dibatalkan.
 
 ## c06 — Angka tidak punya perasaan
 
@@ -57,7 +57,7 @@
 - Kata: **30** · estimasi **13 dtk**
 - Visual: Lapangan tanah liat merah Paris saat golden hour, medali emas berputar turun ke tengah lemari trofi yang kini penuh (4 trofi major + medali). Kamera crane naik, lemari menyala. Papan nama "AUDIRA" di dinding lemari. Outro card AUDIRA. HUD: "PARIS 2024 · umur 37 · EMAS".
 
-> Di Paris dua ribu dua puluh empat, umur tiga puluh tujuh, dia akhirnya merebut emas Olimpiade. Koleksinya lengkap. Dicintai atau tidak, sejarah sudah memilih namanya. Ikuti AUDIRA untuk kisah berikutnya.
+> Di Paris dua ribu dua puluh empat, umur tiga puluh tujuh, dia akhirnya merebut emas Olimpiade. Koleksinya lengkap. Dicintai atau tidak, sejarah sudah memilih namanya. Ikuti Audira untuk kisah berikutnya.
 
 ## Opsi hook lain
 
@@ -66,4 +66,4 @@
 
 ## Total
 
-- **209 kata** ≈ **84–93 dtk** (150–135 WPM; ±87 dtk @144 WPM)
+- **199 kata** · VO Cartesia terkunci **84.70 dtk** (dipangkas dari 209 kata / 95.63 dtk)

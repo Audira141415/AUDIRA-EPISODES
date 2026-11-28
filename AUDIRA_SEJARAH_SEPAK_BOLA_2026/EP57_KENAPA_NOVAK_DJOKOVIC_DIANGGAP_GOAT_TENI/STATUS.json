@@ -3,9 +3,9 @@
   "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:56.176Z",
-  "updatedAt": "2026-11-25T09:34:16.051Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T17:40:46.593Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:38:09.595Z",
+          "text": "DATAPHYSICAL Remotion 3D, dipilih AI (BROADCASTFORGE diklaim EP54); acc di muka pengguna dicatat di NOTES.md"
+        }
+      ],
+      "doneAt": "2026-11-28T10:38:09.595Z"
     },
     {
       "id": "script",
@@ -60,29 +66,56 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.268Z",
+          "text": "sync: proyek render sudah disiapkan"
+        }
+      ],
+      "doneAt": "2026-11-27T16:31:37.000Z",
+      "startedAt": "2026-11-27T16:31:37.000Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:51:44.640Z",
+          "text": "VO Cartesia 84.70 dtk, 199 kata (naskah dipangkas dari 209 kata/95.63 dtk, speed 1). Beat: c00 0.0, c01 7.96, c02 14.30, c03 22.99, c04 30.28, c05 43.33, c06 56.88, c07 73.11, Ikuti 83.07."
+        }
+      ],
+      "doneAt": "2026-11-28T10:51:44.640Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.268Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T05:18:45.000Z",
+      "startedAt": "2026-11-27T05:18:45.000Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:28:26.892Z",
+          "text": "sync: look.json PASS"
+        }
+      ],
+      "doneAt": "2026-11-28T12:31:25.897Z",
+      "startedAt": "2026-11-28T12:31:25.897Z"
     },
     {
       "id": "final",
@@ -109,7 +142,216 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP57"
+    "memoryEpisode": "sejarah-sepak-bola-EP57",
+    "style": "DATAPHYSICAL",
+    "engine": "remotion",
+    "shortTitle": "Djokovic GOAT",
+    "wordCount": 209,
+    "estimatedDuration": {
+      "wordCount": 209,
+      "minSec": 90,
+      "maxSec": 105
+    }
   },
-  "syncedAt": "2026-11-25T09:34:16.051Z"
+  "syncedAt": "2026-11-28T17:28:26.892Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T10:38:18.865Z",
+      "doing": "Sesi A selesai: style DATAPHYSICAL (Remotion + R3F 3D) dipilih AI dan diklaim di _style/STYLE_CLAIMS_2026-11-28.md (BROADCASTFORGE sudah diambil EP54; TIMEFORGE/HISTORYMAP pernah dipakai seri). Naskah 209 kata (8 beat c00_hook..c07_payoff) sudah ada di docs/SCRIPT.md, estimasi 84–93 dtk. shortTitle \"Djokovic GOAT\". Rencana 7 adegan ada di style/STYLE_DECISION.md (kolom hero 24 menembus pelat acuan 20/22, diorama Beograd 1999, Wimbledon 2019 papan skor 13–12, map arsip 2020/2022, dinding 428 minggu + H2H 27–23/31–29, Paris 2024 emas + outro). Acc pengguna di muka sudah dicatat di NOTES.md: gerbang tahap 9 terbuka, render final langsung tanpa menunggu. Rule 15: tanpa wajah orang nyata dan logo resmi.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_CANDIDATES.md",
+        "docs/SCRIPT.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion dari kit dataphysical), lalu VO Cartesia (tahap 6, bila VO > 92 dtk pangkas naskah, jangan naikkan speed), adegan + SFX, draf `npm run draft` + juri buta. 4 sesi lain (EP53–EP56) render paralel di mesin yang sama: cek `tasklist | grep -i -E \"remotion|chrome-headless|ffmpeg\"`, tunggu bila ≥2 render jalan. Setelah B, sesi C: render final (acc sudah ada) + QA G18 + caption 6 platform + 3 scheduled task review + commit episode tanpa push.",
+      "snapshot": {
+        "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "DATAPHYSICAL",
+        "memoryEpisode": "sejarah-sepak-bola-EP57",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:41:20.752Z",
+      "doing": "Sesi B s2 terhenti di awal tahap setup karena context guard (baseline sesi ±126 ribu token sejak start). Belum ada file yang diubah. Temuan: docs/STORYBOARD.md masih template (isi tabel dari SCRIPT.md 8 beat + rencana 7 adegan STYLE_DECISION); docs/ASSET_MANIFEST.md belum ada (buat dari ASSET_CANDIDATES: katalog tidak punya aset tenis; pakai trophy-cabinet-e963ac, turf-pitch-tile-aca1ef, advertising-hoarding-run-efe4bc, above-ground-pool-95b23e, pool-deck-paver-tile-074d8f, business-jet-684611, natural-20-trophy-plinth-c31c9c, gold-coin-stack-a9ef52). Memori DATAPHYSICAL wajib: Finish APPLE_STUDIO_CLEAN exposure 1 envIntensity 0.55, hdri studio; depth lemah (ceiling 2.4) → bangun lantai reflektif + kolom blur BG + props FG + fog 0.018, jarak kolom 1.4–4.6; caption band y1290–1540 harus plinth kosong, bukan data; maks 2 label melayang; chip HUD angka ≥128px; jangan rainbow; hero metalness 0.18 + emissive. Setup menurut phase-b-create.md: salin starter (F:/AUDIRA-SKILL-MOTION/starter) + kit (starter/src/kits/dataphysical) ke EP57/project/, npm ci, check-env, smoke. Pola referensi struktur project: commit 3db05708 (EP40 sesi B: project/package.json, SERIES.json, public/audio/vo-words.json, vo.timing.json, docs/SHOTLIST.md, draft/DRAFT_REPORT.json).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_CANDIDATES.md",
+        "F:/AUDIRA-SKILL-MOTION/kits/dataphysical/KIT.md"
+      ],
+      "next": "Sesi B lanjutan: tahap setup (scaffold project + ASSET_MANIFEST + isi STORYBOARD) → VO Cartesia (voice 04b567df..., teks dari docs/SCRIPT.md, 'Audira' bukan AUDIRA, >92 dtk pangkas naskah) → adegan R3F 7 adegan + callout kinetik + SFX → npm run draft -- <PreviewComp> + juri buta record_score (maks 2 putaran) → sessionBoundary B→C.",
+      "snapshot": {
+        "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "DATAPHYSICAL",
+        "memoryEpisode": "sejarah-sepak-bola-EP57",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:45:30.874Z",
+      "doing": "Sesi B s3 berhenti karena context guard (baseline sesi ±127 ribu token). SELESAI di s3: starter F:/AUDIRA-SKILL-MOTION/starter disalin utuh (tanpa node_modules/out) ke EP57/project/ (termasuk src/kits/dataphysical), .gitignore disalin dari EP40, SERIES.json ditulis (SPORTFACTS, @AudiraSportFacts, 9:16, 60fps). Ukuran project 1.2 GB: sebelum commit cek public/ (jangan commit aset besar yang bukan pola EP40; polyfork junction sudah di .gitignore). BELUM: npm ci, check-env, smoke, ASSET_MANIFEST, STORYBOARD.",
+      "files": [
+        "project/SERIES.json",
+        "project/.gitignore",
+        "project/src/kits/dataphysical",
+        "style/STYLE_DECISION.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_CANDIDATES.md"
+      ],
+      "next": "Sesi B lanjutan, tahap setup: (1) cd project && npm ci (background) → npm run check-env → npm run smoke. (2) Buat docs/ASSET_MANIFEST.md dari ASSET_CANDIDATES (GLB: trophy-cabinet-e963ac, turf-pitch-tile-aca1ef, advertising-hoarding-run-efe4bc, above-ground-pool-95b23e, pool-deck-paver-tile-074d8f, business-jet-684611, natural-20-trophy-plinth-c31c9c, gold-coin-stack-a9ef52; tokoh = siluet tanpa wajah, tanpa logo). (3) Isi tabel docs/STORYBOARD.md (masih template, Style: DATAPHYSICAL) dari 8 beat SCRIPT (c00 hook 24 gelar/ROGER; c01 intro; c02 Beograd 1999 kolam kosong; c03 duopoli 20/22/24; c04 Wimbledon 2019 13–12, 2 match point; c05 US Open 2020 DQ + Australia 2022 visa/pesawat; c06 428 minggu, 8× akhir tahun, H2H 27–23 / 31–29; c07 Paris 2024 umur 37 emas + outro) dan 7 adegan STYLE_DECISION. Lalu tahap voice: teks VO dari docs/SCRIPT.md (209 kata, tulis 'Audira' bukan AUDIRA; >92 dtk pangkas naskah, jangan naikkan speed) → npm run vo. Lalu animation (7 adegan R3F, GLB nyata, callout kinetik tiap angka, SFX npm run sfx) → npm run draft -- <PreviewComp> + juri buta record_score (maks 2 putaran) → sessionBoundary B→C. Memori DATAPHYSICAL wajib: Finish APPLE_STUDIO_CLEAN exposure 1 envIntensity 0.55 hdri studio; depth: lantai reflektif + kolom blur BG + props FG + fog 0.018, jarak kolom 1.4–4.6; caption band y1290–1540 = plinth kosong; maks 2 label melayang; chip HUD angka ≥128px; tanpa rainbow; hero metalness 0.18 + emissive; karakter <30% frame, data = subjek.",
+      "snapshot": {
+        "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "DATAPHYSICAL",
+        "memoryEpisode": "sejarah-sepak-bola-EP57",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:53:17.015Z",
+      "doing": "Sesi B s4: setup selesai (npm install, check-env ok, smoke ok, ASSET_MANIFEST + STORYBOARD), VO terkunci 84.70 dtk/199 kata (naskah dipangkas). Subagent sedang membangun src/episodes/djokovic (DjokovicPreview/Final/Cover), npm run sfx, npm run draft -- DjokovicPreview.",
+      "command": "npm run draft -- DjokovicPreview",
+      "files": [
+        "project/src/episodes/djokovic/",
+        "project/src/Root.tsx",
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md"
+      ],
+      "next": "Bila subagent selesai: cek contact sheet draft → juri buta record_score (judge jury, maks 2 putaran) → sessionBoundary B→C. Bila sesi putus sebelum subagent selesai: cek project/src/episodes/djokovic ada/lengkap, jalankan npx tsc --noEmit lalu npm run draft -- DjokovicPreview.",
+      "snapshot": {
+        "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "DATAPHYSICAL",
+        "memoryEpisode": "sejarah-sepak-bola-EP57",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T17:40:46.593Z",
+      "doing": "G21 ganti style DATAPHYSICAL (juri 2 putaran terbaik 3.33) -> TOYDIORAMA (klaim di _style/STYLE_CLAIMS). Rebuild adegan djokovic di kit toydiorama + tulis ulang ART_DIRECTION/STORYBOARD/ASSET_MANIFEST/STYLE_DECISION (baris Style: TOYDIORAMA). VO 84.70s tetap, sfx.wav tetap.",
+      "files": [
+        "project/src/episodes/djokovic/*",
+        "docs/ART_DIRECTION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "style/STYLE_DECISION.md"
+      ],
+      "next": "npm run draft -- DjokovicPreview, self score + juri buta TOYDIORAMA putaran 1 (maks 2), lalu boundary B->C",
+      "snapshot": {
+        "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "DATAPHYSICAL",
+        "memoryEpisode": "sejarah-sepak-bola-EP57",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 4,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP57 Djokovic GOAT · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T10:38:18.865Z"
+    },
+    {
+      "no": 3,
+      "title": "EP57 Djokovic GOAT · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-28T10:41:20.752Z"
+    },
+    {
+      "no": 4,
+      "title": "EP57 Djokovic GOAT · B3 (s4)",
+      "phase": "B",
+      "phaseNo": 3,
+      "at": "2026-11-28T10:45:30.873Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T17:40:46.593Z",
+    "doing": "G21 ganti style DATAPHYSICAL (juri 2 putaran terbaik 3.33) -> TOYDIORAMA (klaim di _style/STYLE_CLAIMS). Rebuild adegan djokovic di kit toydiorama + tulis ulang ART_DIRECTION/STORYBOARD/ASSET_MANIFEST/STYLE_DECISION (baris Style: TOYDIORAMA). VO 84.70s tetap, sfx.wav tetap.",
+    "files": [
+      "project/src/episodes/djokovic/*",
+      "docs/ART_DIRECTION.md",
+      "docs/STORYBOARD.md",
+      "docs/ASSET_MANIFEST.md",
+      "style/STYLE_DECISION.md"
+    ],
+    "next": "npm run draft -- DjokovicPreview, self score + juri buta TOYDIORAMA putaran 1 (maks 2), lalu boundary B->C",
+    "snapshot": {
+      "episode": "EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "DATAPHYSICAL",
+      "memoryEpisode": "sejarah-sepak-bola-EP57",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }
