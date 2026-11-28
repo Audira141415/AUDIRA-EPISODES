@@ -43,7 +43,7 @@ export const HujanFilm: React.FC<{ cover?: boolean }> = ({ cover = false }) => {
           <Voiceover src="audio/vo.wav" offset={0} />
           <AudiraOutro seconds={OUTRO_SECONDS} code="EXPLAINED" />
           <Sequence from={7 * fps} layout="none">
-            <AudiraSignature seed="hujan-ep40" code="EXPLAINED" outroSeconds={OUTRO_SECONDS} />
+            <AudiraSignature seed="hujan-ep40" code="EXPLAINED" handle="" outroSeconds={OUTRO_SECONDS} />
           </Sequence>
         </>
       )}

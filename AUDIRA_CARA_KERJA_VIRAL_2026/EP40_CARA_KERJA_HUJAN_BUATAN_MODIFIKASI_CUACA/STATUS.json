@@ -3,9 +3,9 @@
   "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
   "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
   "createdAt": "2026-11-27T16:17:21.313Z",
-  "updatedAt": "2026-11-28T03:34:54.920Z",
-  "currentStage": "final",
-  "sessionPhase": "B",
+  "updatedAt": "2026-11-28T04:21:43.311Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -142,17 +142,34 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T03:55:24.381Z",
+      "notes": [
+        {
+          "at": "2026-11-28T03:55:24.381Z",
+          "text": "Acc pengguna 2026-11-28: \"Acc, render\". Fix pra-final: handle @AudiraExplained band atas dihapus (handle=\"\" di AudiraSignature)."
+        },
+        {
+          "at": "2026-11-28T04:21:31.894Z",
+          "text": "FINAL_EP40_HUJAN_BUATAN.mp4 93.3s, -13.7 LUFS, TP -1.8, signature VALID"
+        }
+      ],
+      "startedAt": "2026-11-28T03:55:24.381Z",
+      "doneAt": "2026-11-28T04:21:31.894Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T04:21:36.031Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform validator ok, tayang Kam 3 Des 2026 19:00-20:40 WIB; NOTES.md Sesi C; 3 task review ep40-hujan-review-24h/72h/7d; QUEUE + T083 [x]"
+        }
+      ],
+      "doneAt": "2026-11-28T04:21:36.031Z"
     },
     {
       "id": "review",
@@ -249,9 +266,124 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-11-28T03:36:08.147Z",
+      "doing": "Sesi B selesai (commit 3db05708): style NANOFORGE (G21 dari DISASTERSIM 3.17/3.33), engine Remotion+R3F, VO Cartesia 90.23s dikunci, film 93.3s=5598f @60, sfx.wav 39 cue -28.5 LUFS (G18c gap ~16.5 LU), draf juri NANOFORGE r1 3.00 / r2 3.50 (L3 M3 D4 C3 Mo5 R3) DITERIMA — jangan poles lagi/ganti style.",
+      "command": "cd project && npm run render:final -- --comp=HujanFinal --out=out/FINAL_EP40_HujanBuatan.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav",
+      "files": [
+        "STATUS.json",
+        "draft/DRAFT_SHEET.jpg",
+        "NOTES.md",
+        "project/src/scenes/hujan/Hud.tsx",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C tahap 9: tampilkan draft/DRAFT_SHEET.jpg + skor 3.50 + durasi 90.23s + G18c ke pengguna, tunggu acc. Fix kecil pra-final: teks handle @AudiraExplained di band atas tabrakan dengan chapter tag/chip (6/7 frame) — pindah/hapus handle (bukan AudiraSignature). Lalu render final (command di atas; cek -14 LUFS, TP<-1). Tahap 10: caption 6 platform + Jadwal Upload WIB + Label Konten AI, validate, 3 scheduled review. Setelah FINAL ada: tandai EP40 selesai di AUDIRA_CARA_KERJA_VIRAL_2026/QUEUE_EP36-40.md dan T083 [x] di F:/AUDIRA-ALL-SKILL/channel-topics/audira-explained/topics.md. Rule 15: tanpa wajah/logo nyata; angka on-screen cocok research/SOURCE_REGISTER.md. Commit hanya file EP40.",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "NANOFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T03:55:24.996Z",
+      "doing": "Sesi C: render final EP40 di background (acc pengguna sudah)",
+      "command": "cd project && npm run render:final -- --comp=HujanFinal --out=out/FINAL_EP40_HujanBuatan.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav",
+      "files": [
+        "project/out/FINAL_EP40_HujanBuatan.mp4",
+        "project/src/scenes/hujan/HujanFilm.tsx"
+      ],
+      "next": "QA final (-14 LUFS, TP<-1, outro, metadata), lalu tahap 10 caption + validasi + NOTES + 3 scheduled review, queue + T083 [x], commit EP40",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "NANOFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T03:56:31.199Z",
+      "doing": "Sesi C: render final berjalan (rerun --skip-memory-gate G21, acc pengguna \"Acc, render\" 2026-11-28; log render_final.log). Fix handle sudah (HujanFilm.tsx handle=\"\"). G18c pre-check: VO -16.9, ducked SFX -34.0, gap 17.1 LU.",
+      "command": "cd project && npm run render:final -- --comp=HujanFinal --out=../FINAL_EP40_HUJAN_BUATAN.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hujan Buatan\" --slug=hujan-buatan --ep=EP40 --skip-memory-gate=\"G21: juri terbaik 3.50 setelah 2 putaran NANOFORGE, acc pengguna 2026-11-28\"",
+      "files": [
+        "FINAL_EP40_HUJAN_BUATAN.mp4",
+        "render_final.log",
+        "project/src/scenes/hujan/HujanFilm.tsx"
+      ],
+      "next": "QA FINAL (-14 LUFS, TP<-1, outro, metadata); SOCIAL_CAPTIONS.md (pola EP39) + validate; NOTES.md; 3 scheduled task ep40-hujan-review-24h/72h/7d; QUEUE_EP36-40.md baris EP40 FINAL; T083 [x]; commit hanya EP40; sessionCleanup",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "NANOFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T03:56:31.199Z",
+      "doing": "Sesi C: render final berjalan (rerun --skip-memory-gate G21, acc pengguna \"Acc, render\" 2026-11-28; log render_final.log). Fix handle sudah (HujanFilm.tsx handle=\"\"). G18c pre-check: VO -16.9, ducked SFX -34.0, gap 17.1 LU.",
+      "command": "cd project && npm run render:final -- --comp=HujanFinal --out=../FINAL_EP40_HUJAN_BUATAN.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hujan Buatan\" --slug=hujan-buatan --ep=EP40 --skip-memory-gate=\"G21: juri terbaik 3.50 setelah 2 putaran NANOFORGE, acc pengguna 2026-11-28\"",
+      "files": [
+        "FINAL_EP40_HUJAN_BUATAN.mp4",
+        "render_final.log",
+        "project/src/scenes/hujan/HujanFilm.tsx"
+      ],
+      "next": "QA FINAL (-14 LUFS, TP<-1, outro, metadata); SOCIAL_CAPTIONS.md (pola EP39) + validate; NOTES.md; 3 scheduled task ep40-hujan-review-24h/72h/7d; QUEUE_EP36-40.md baris EP40 FINAL; T083 [x]; commit hanya EP40; sessionCleanup",
+      "snapshot": {
+        "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
+        "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
+        "style": "NANOFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP40",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-28T04:21:43.311Z"
     }
   ],
-  "session": 2,
+  "session": 3,
   "sessionLog": [
     {
       "no": 2,
@@ -259,37 +391,13 @@
       "phase": "B",
       "phaseNo": 1,
       "at": "2026-11-28T01:48:58.052Z"
+    },
+    {
+      "no": 3,
+      "title": "EP40 Hujan Buatan · C1 (s3)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T03:36:08.147Z"
     }
-  ],
-  "handover": {
-    "at": "2026-11-28T01:54:21.660Z",
-    "doing": "Sesi B: tahap 5 scaffold selesai (project/ dari starter, node_modules junction), tahap 6 VO dikunci 90.23 dtk (public/audio/vo.wav, vo-words.json, vo.timing.json). Tahap 7 dimulai: subagent membangun src/scenes/hujan/ (HujanFilm, timing.ts CUTS dari VO, 8 adegan c00–c07, Hud, comp HujanPreview/HujanFinal/HujanCover di Root.tsx), npm run sfx, lalu npm run draft -- HujanPreview.",
-    "command": "cd project && npm run sfx && npm run draft -- HujanPreview",
-    "files": [
-      "project/src/scenes/hujan/",
-      "project/src/Root.tsx",
-      "project/public/audio/vo.wav",
-      "project/public/audio/vo-words.json",
-      "docs/STORYBOARD.md",
-      "style/STYLE_DECISION.md",
-      "docs/ASSET_MANIFEST.md"
-    ],
-    "next": "Bila src/scenes/hujan/ belum lengkap: lanjutkan build adegan (anchor beat c00 0, c01 8.44, c02 18.51, c03 32.63, c04 44.54, c05 61.73, c06 71.55, c07 82.52, VO akhir 90.23, outro 3 dtk → FILM ±93.3). Setelah draf: skor self + juri blind (qa/jury.md) via audira_style_memory record_score style DISASTERSIM episode cara-kerja-viral-EP40; LOLOS ≥3.8 tanpa aspek <3, maks 2 putaran.",
-    "snapshot": {
-      "episode": "EP40_CARA_KERJA_HUJAN_BUATAN_MODIFIKASI_CUACA",
-      "topic": "Cara Kerja Hujan Buatan (Modifikasi Cuaca)",
-      "style": "DISASTERSIM",
-      "memoryEpisode": "cara-kerja-viral-EP40",
-      "currentStage": "animation",
-      "gates": {
-        "final": {
-          "approved": false,
-          "status": "pending"
-        }
-      },
-      "voPath": null,
-      "draftScores": [],
-      "finals": []
-    }
-  }
+  ]
 }
