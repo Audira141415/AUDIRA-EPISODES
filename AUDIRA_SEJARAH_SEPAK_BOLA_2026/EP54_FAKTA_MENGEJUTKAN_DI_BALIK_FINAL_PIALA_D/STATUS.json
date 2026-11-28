@@ -3,9 +3,9 @@
   "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:55.645Z",
-  "updatedAt": "2026-11-25T09:34:15.949Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T23:16:14.924Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,9 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [],
+      "doneAt": "2026-11-28T10:38:37.918Z"
     },
     {
       "id": "script",
@@ -60,45 +61,111 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.219Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-28T12:23:01.098Z",
+          "text": "project/ scaffold sendiri, komposisi EP54Preview/EP54Final/EP54Cover"
+        }
+      ],
+      "doneAt": "2026-11-28T12:23:01.098Z",
+      "startedAt": "2026-11-27T16:31:37.355Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:46:57.217Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-11-28T12:23:03.044Z",
+          "text": "VO Cartesia 105.9 s terkunci (project/public/audio/vo.wav); SFX sfx/cues/ep54.py -28.5 LUFS"
+        }
+      ],
+      "doneAt": "2026-11-28T12:23:03.044Z",
+      "startedAt": "2026-11-28T10:45:34.698Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.219Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-28T12:23:04.903Z",
+          "text": "src/scenes/ep54 (World/Hud/Film/rig/cues/timing), 8 adegan + outro, BROADCASTFORGE"
+        }
+      ],
+      "doneAt": "2026-11-28T12:23:04.903Z",
+      "startedAt": "2026-11-27T05:18:45.019Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T12:23:21.100Z",
+          "text": "npm run draft -- EP54Preview --clip=auto (log EP54/draft-run.log)"
+        },
+        {
+          "at": "2026-11-28T17:28:26.811Z",
+          "text": "sync: look.json PASS"
+        },
+        {
+          "at": "2026-11-28T18:04:40.638Z",
+          "text": "RISOFORGE (G21 dari BROADCASTFORGE 2.67) jury R2 LOLOS 4.0 (L4 M4 D3 C4 Mo5 R4). THEME_CHECK 8/8 ya."
+        }
+      ],
+      "startedAt": "2026-11-28T12:23:21.100Z",
+      "doneAt": "2026-11-28T18:04:40.638Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T18:22:13.910Z",
+      "notes": [
+        {
+          "at": "2026-11-28T18:22:13.910Z",
+          "text": "Acc di muka (NOTES.md): \"buatkan 5 video short ... langsung jalnakan 5 task dan smua otomatis termausk rendernya,gunakan style yg blm digunakna all aprove\""
+        },
+        {
+          "at": "2026-11-28T23:15:58.183Z",
+          "text": "FINAL_EP54.mp4 1080x1920@60, 109.0s, -13.6 LUFS, TP -2.0 dBFS, G18c gap 18 LU, metadata kepemilikan + signature VALID, outro @AudiraSportFacts OK. --skip-channel: gate flag scene template news/PenggantiGibranWapres.tsx yang tidak dipakai EP54."
+        }
+      ],
+      "startedAt": "2026-11-28T18:22:13.910Z",
+      "doneAt": "2026-11-28T23:15:58.183Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T23:15:35.486Z",
+          "text": "sync: SOCIAL_CAPTIONS.md ada"
+        }
+      ],
+      "doneAt": "2026-11-28T18:23:19.800Z",
+      "startedAt": "2026-11-28T18:23:19.800Z"
     },
     {
       "id": "review",
@@ -109,7 +176,233 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP54"
+    "memoryEpisode": "sejarah-sepak-bola-EP54",
+    "style": "RISOFORGE",
+    "engine": "remotion",
+    "shortTitle": "Final 2022"
   },
-  "syncedAt": "2026-11-25T09:34:15.949Z"
+  "syncedAt": "2026-11-28T23:15:35.486Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T10:38:50.328Z",
+      "doing": "Sesi A selesai: riset bersumber (SOURCE_REGISTER), naskah 204 kata ±85 dtk 8 beat (c00 hook 3-3 Prancis cetak 3 gol tetap kalah; c01 Lusail 18 Des 2022, 88.966 penonton, ±1,5 miliar pemirsa; c02 Messi pen 23', Di Maria 36', 2-0, Prancis tanpa tembakan sampai 80'; c03 Mbappe pen 80' + voli 97 dtk kemudian 2-2; c04 ET Messi 3-2, handball Montiel, Mbappe pen 118' 3-3, hat-trick seperti Hurst 1966; c05 adu penalti Martinez tepis Coman, Tchouameni meleset, Montiel 4-2, gelar ke-3 pertama sejak 1986; c06 Golden Ball kedua Messi; c07 payoff + 'Ikuti Audira'). Style BROADCASTFORGE (siaran TV: studio virtual, layar lengkung, scorebug berubah 2-0/2-2/3-3/4-2, bug LIVE, grafis replay), engine Remotion + R3F (football-r3f), shortTitle 'Final 2022'. Klaim style di _style/STYLE_CLAIMS_2026-11-28.md. Acc render final sudah dibuka di muka (kutipan di NOTES.md).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi B: tahap 5 scaffold Remotion+R3F dengan kit broadcastforge (source of truth starter/src/kits/broadcastforge/: VirtualNewsStudio3D, BroadcastCurvedScreen3D, LowerThirdTicker3D, BroadcastForgeOverlay, jib descent). Rancang 5-6 adegan: studio hook scorebug 3-3 di layar lengkung, stadion Lusail GLB, lapangan 3D + bola + pemain GLB per gol, adu penalti di gawang GLB, trofi/Golden Ball, outro 3 bagian. Lalu VO Cartesia (tulis 'Audira' di teks TTS), adegan + SFX, npm run draft dengan clip window, juri (record_score). Memori style: DOCUMENTARY_WARM, exposure 1, envIntensity 0.55, hdri studio; rim samping [±2.5,2.4,0.8]; dolly per adegan; tanpa ticker ganda; subjek y 620-1440; plakat >=5% lebar; subjek 3D beraksi tiap beat data (G22); still dari komp Final; draf juri style ini hari ini 3.5/2.83 jadi lemah, bila <3.5 cadangan rewrite 2D HTML/CSS (pernah lolos 4.0). Sebelum render berat cek tasklist remotion/chrome-headless/ffmpeg; >=2 aktif tunggu. Render final di background.",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:41:40.455Z",
+      "doing": "Sesi B s2: tahap 5-8 didelegasikan ke subagent (scaffold EP54/project dari series studio + kit broadcastforge, VO Cartesia, adegan, SFX, draft). Studio seri ada di AUDIRA_SEJARAH_SEPAK_BOLA_2026/studio (Root.tsx bersama, jangan diubah); EP56 memakai EP56/project sendiri.",
+      "files": [
+        "EP54/project/",
+        "EP54/audio/",
+        "EP54/docs/STORYBOARD.md",
+        "EP54/docs/ASSET_MANIFEST.md"
+      ],
+      "next": "Cek hasil subagent: EP54/project ada, audio/vo.wav terkunci, npm run draft lolos, lalu juri record_score dan handover newSession ke sesi C.",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T12:27:40.560Z",
+      "doing": "Sesi B tahap 5-8 selesai oleh subagent: project/ (EP54Preview/EP54Final/EP54Cover), VO 105.9 s, SFX ep54.py -28.5 LUFS, draf putaran 2: ceilings L5 M5 D5 C5 R4, kamera 4/5 (terlalu cepat 22%).",
+      "command": "cd EP54/project && npm run draft -- EP54Preview --clip=auto",
+      "files": [
+        "EP54/draft/DRAFT_SHEET.jpg",
+        "EP54/draft/camera.json",
+        "EP54/draft/look.json",
+        "EP54/draft/DRAFT_REPORT.json",
+        "EP54/project/src/scenes/ep54/",
+        "EP54/project/sfx/cues/ep54.py",
+        "EP54/docs/STORYBOARD.md",
+        "EP54/docs/SHOTLIST.md",
+        "EP54/docs/ASSET_MANIFEST.md"
+      ],
+      "next": "Juri buta record_score stage=draft (DRAFT_REPORT.json + jury_input.json) di sesi utama, lalu handover newSession ke sesi C.",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T12:38:06.270Z",
+      "doing": "G21: BROADCASTFORGE failed the jury (r1 3.17, r2 2.67, best <3.5). Change style to a 2D HTML/CSS pattern (S1Hook…S5Payoff + outro), new style not used before.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "project/src/scenes/ep54/",
+        "draft/DRAFT_SHEET.jpg"
+      ],
+      "next": "Choose the fallback style (not on the banned list: TACTICBOARD, VINTAGEFORGE, PAPERWORLD, FILMNOIR, COMICFORGE, CHAINREACTION, PIXELSTORY, CHRONICLE, FELTCRAFT, DATAPHYSICAL, BRONZEFORGE, Y2KCHROME, BROADCASTFORGE). Rewrite style/STYLE_DECISION.md + docs/STORYBOARD.md + ASSET_MANIFEST (Style: <ID> line). Keep VO 105.9s + SFX. 2D scenes: every data beat has an acting subject (penalty kicker+keeper, Mbappe volley, Golden Ball), top 236 clear, text ≥36px. npm run draft -- EP54Preview --clip=auto, then self + blind jury record_score (max 2 rounds). Then handover newSession:true → Sesi C. Acc gate open (quote in NOTES.md).",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T18:04:57.072Z",
+      "doing": "Sesi B selesai. BROADCASTFORGE (R3F) gagal juri, r1 3.17 dan r2 2.67, lalu G21 ganti ke RISOFORGE: 2D risograph, figur siluet pink=Prancis biru=Argentina, kartu solid-plate. Kodenya ada di project/src/scenes/ep54v2/ (riso.tsx, Scenes.tsx, Film2.tsx), dipakai src/Root.tsx (EP54Final 1080x1920@60, EP54Preview, EP54Cover). Juri buta R2 LOLOS 4.0 (lighting 4, material 4, depth 3, composition 4, motion 5, readability 4). Contact sheet draft/DRAFT_SHEET.jpg. THEME_CHECK 8/8 ya. VO audio/vo.wav 105.9 s + outro 3 s, SFX project/public/audio/sfx.wav. Acc render final SUDAH dibuka pengguna, kutipan di NOTES.md. Catatan kecil dari juri, opsional: pita penonton bawah seragam, figur hook F1 kecil, sublabel QATAR/MELENCENG mungkin di bawah 36 px, outro hijau polos tanpa tekstur riso.",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "NOTES.md",
+        "project/scripts/render-final.mjs",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C, tahap 9: catat acc (update final approved:true dengan kutipan NOTES.md). Cek tasklist; kalau ada 2 render aktif atau lebih, tunggu. Render final di background: cd project && node scripts/render-final.mjs --comp=EP54Final --out=../FINAL_EP54.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav. QA G18: -14 LUFS, TP < -1, G18c VO ≥ 12 LU di atas SFX. Tahap 10: caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, lolos audira_validate_social_captions. Buat 3 scheduled review (+24 jam, +72 jam, +7 hari), append_lesson, commit folder EP54 saja tanpa push.",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "RISOFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T18:22:17.018Z",
+      "doing": "Sesi C: render final EP54Final RISOFORGE 1080x1920@60 di background",
+      "command": "cd project && node scripts/render-final.mjs --comp=EP54Final --out=../FINAL_EP54.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav",
+      "files": [
+        "FINAL_EP54.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "QA G18/G18c/outro/metadata, lalu tahap 10: caption 6 platform, NOTES, 3 scheduled review, append_lesson RISOFORGE, commit folder EP54",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "RISOFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T18:22:17.018Z",
+      "doing": "Sesi C: render final EP54Final RISOFORGE 1080x1920@60 di background",
+      "command": "cd project && node scripts/render-final.mjs --comp=EP54Final --out=../FINAL_EP54.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav",
+      "files": [
+        "FINAL_EP54.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "QA G18/G18c/outro/metadata, lalu tahap 10: caption 6 platform, NOTES, 3 scheduled review, append_lesson RISOFORGE, commit folder EP54",
+      "snapshot": {
+        "episode": "EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "RISOFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP54",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP54_FAKTA_MENGEJUTKAN_DI_BALIK_FINAL_PIALA_D/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-28T23:16:14.924Z"
+    }
+  ],
+  "session": 3,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP54 Final 2022 · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T10:38:50.328Z"
+    },
+    {
+      "no": 3,
+      "title": "EP54 Final 2022 · C1 (s3)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T18:04:57.072Z"
+    }
+  ]
 }
