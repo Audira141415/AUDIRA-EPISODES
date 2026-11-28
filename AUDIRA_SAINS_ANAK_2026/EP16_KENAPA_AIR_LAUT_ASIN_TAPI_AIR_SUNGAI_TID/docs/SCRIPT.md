@@ -1,69 +1,82 @@
 # Naskah — Kenapa Air Laut Asin tapi Air Sungai Tidak
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
-> Short: 190–210 kata @135–150 WPM.
+Style: FELTCRAFT
 
-## c00_hook — Hook
+> Final tahap 4 (Sesi A, 2026-11-27). Struktur 6 tahap revisi 2026-11-27: Hook 0–3 dtk → Jawaban Pertama 3–15 dtk (tanpa blok konteks) → Pengembangan 15–45 → Penjelasan 45–70 → Payoff 70–85 → Outro menyambung ke hook (loop).
+> Teks TTS menulis "Audira" (bukan AUDIRA). Angka ditulis dengan kata supaya Cartesia melafalkan benar.
+> Estimasi @140–150 WPM. Semua fakta dari `research/SOURCE_REGISTER.md` (# di kurung).
 
-- Kata: **18** · estimasi **8 dtk**
-- Visual: Animasi sungai berkelok dari gunung mengalir ke laut biru; dua gelas berlabel TAWAR dan ASIN muncul di tengah; teks besar tanda tanya.
+## c00_hook — Hook (0–3 dtk)
 
-> Semua sungai mengalir ke laut. Tapi air sungai tawar, air laut asin. Kok bisa? Ke mana garamnya pergi?
+- Kata: **11** · estimasi **3 dtk**
+- Visual: Frame 0 = diorama flanel: sungai benang biru turun dari bukit ke laut. Teks besar "KENAPA LAUT ASIN?" (≥ 8% tinggi layar). Kopi mencicipi segelas air laut, wajah mengernyit.
 
-## c01_intro — Intro
+> Semua sungai mengalir ke laut. Tapi kenapa cuma laut yang asin?
 
-- Kata: **24** · estimasi **10 dtk**
-- Visual: Dua timbangan gelas: kolom garam laut 35.000 ppm lawan tawar di bawah 1.000 ppm. HUD callout 35 per seribu, 3,5 persen, 1.000 ppm.
-
-> Laut memang asin sekali. Rata-rata 35 bagian per seribu, atau sekitar 3,5 persen beratnya garam terlarut. Air tawar kurang dari seribu ppm. Beda jauh.
-
-## c02 — Bab 1 - Garam dari batu
-
-- Kata: **27** · estimasi **11 dtk**
-- Visual: Awan hujan, tetes air jatuh di lereng berbatu; batu retak halus; ion berupa titik kecil melepas dan larut. Callout: hujan sedikit asam.
-
-> Garamnya datang dari batu di daratan. Air hujan sedikit asam, jadi pelan-pelan mengikis batu. Batu melepaskan ion, partikel super kecil, lalu ion itu larut ke dalam air.
-
-## c03 — Bab 2 - Sungai pengantar
-
-- Kata: **21** · estimasi **9 dtk**
-- Visual: Sungai membawa titik-titik ion mini menyusuri lembah menuju muara; gelas air sungai dengan beberapa titik saja.
-
-> Ion itu ikut terbawa sungai. Jadi sungai juga membawa mineral terlarut, tapi sedikit sekali. Makanya masih tawar, rasanya nyaris tidak terasa.
-
-## c04 — Bab 3 - Laut sebagai ujung jalan
-
-- Kata: **24** · estimasi **10 dtk**
-- Visual: Siklus air: laut menguap, awan, hujan, sungai, kembali ke laut; titik garam menumpuk di laut tiap putaran.
-
-> Laut adalah ujung perjalanannya. Air laut menguap jadi awan, tapi garamnya tertinggal. Hujan turun lagi, sungai mengirim ion baru. Terus berulang, garam makin menumpuk.
-
-## c05 — Bab 4 - Sumber lain di dasar laut
+## c01_answer — Jawaban Pertama (3–15 dtk)
 
 - Kata: **29** · estimasi **12 dtk**
-- Visual: Penampang dasar laut: retakan, magma merah, ventilasi mengepul; kubah garam sebagai bongkahan putih di dalam tanah.
+- Visual: Ganti ≥ 2 kali: (a) awan pompom hujan di atas lereng batu flanel abu; (b) close-up tetes kaca menghantam batu, retak jahitan; (c) manik putih kecil (ion) lepas dari batu dan larut di genangan. Callout: "HUJAN SEDIKIT ASAM", "ION".
 
-> Garam tidak cuma dari sungai. Di dasar laut, air meresap ke retakan, dipanasi magma, lalu menyembur lewat ventilasi. Ada juga kubah garam raksasa di bawah tanah dan dasar laut.
+> Jawabannya mengejutkan: garam laut berasal dari batu. Air hujan sedikit asam. Pelan-pelan, hujan mengikis batu di daratan. Batu melepas ion, butiran garam super kecil, yang larut ke dalam air. (#1)
 
-## c06 — Penjelasan - Isi garam laut
+## c02_river — Pengembangan 1: sungai pengantar (15–27 dtk)
 
-- Kata: **25** · estimasi **10 dtk**
-- Visual: Diagram lingkaran 85 persen natrium plus klorida, 10 persen magnesium plus sulfat; ikan dan kerang kecil menyerap titik ion.
+- Kata: **28** · estimasi **12 dtk**
+- Visual: Kamera menyusuri sungai benang; beberapa manik putih hanyut. Gelas air sungai dengan 3 manik saja. Callout: "< 1.000 ppm".
 
-> Isinya didominasi klorida dan natrium, sekitar 85 persen dari semua ion terlarut. Magnesium dan sulfat menambah sekitar 10 persen. Sebagian ion juga dipakai makhluk laut.
+> Sungai mengangkut ion itu ke laut. Jadi air sungai sebenarnya juga bergaram, tapi sedikit sekali, kurang dari seribu bagian per sejuta. Lidah kita sama sekali tidak bisa merasakannya. (#3, #8)
 
-## c07_payoff — Payoff + outro
+## c03_cycle — Pengembangan 2: laut ujung jalan (27–40 dtk)
 
-- Kata: **31** · estimasi **13 dtk**
-- Visual: Kamera naik: sungai, muara, laut luas matahari terbit; kurir garam berupa titik bercahaya mengalir ke laut; outro card AUDIRA.
+- Kata: **26** · estimasi **11 dtk**
+- Visual: Permukaan laut felt biru-teal; matahari kancing memanaskan; kapas uap naik membentuk awan; manik garam tetap di laut. Callout: "AIR MENGUAP, GARAM TERTINGGAL".
 
-> Jadi sungai bukan tanpa garam. Garamnya sedikit, tapi laut mengumpulkannya dalam waktu sangat lama. Sungai itu kurir garam yang tak pernah berhenti. Ini sains dari AUDIRA. Besok, lihat sungai, ingat ceritanya.
+> Lalu kenapa laut yang asin? Karena laut adalah ujung jalan. Matahari menguapkan airnya jadi awan, tapi garamnya tertinggal. Hujan turun lagi, sungai datang membawa garam baru. (#1, #2)
 
-## Opsi hook lain
+## c04_pileup — Pengembangan 3: menumpuk (40–48 dtk)
 
-1. Kamu minum air sungai tiap hari tanpa rasa asin. Tapi sungainya bermuara ke laut yang asin. Kenapa?
-2. Garam di laut datang dari batu yang dikikis hujan. Serius.
+- Kata: **16** · estimasi **7 dtk**
+- Visual: Panah jahitan siklus berputar; tumpukan manik di dasar laut naik tiap putaran; counter "PUTARAN ×1, ×2, ×3 …".
+
+> Putaran ini terjadi terus-menerus, selama waktu yang sangat lama. Garam masuk, air pergi, garamnya makin menumpuk. (#1)
+
+## c05_vent — Penjelasan 1: sumber dari dasar laut (48–56 dtk)
+
+- Kata: **19** · estimasi **8 dtk**
+- Visual: Penampang dasar laut: retakan, magma flanel merah-oranye bercahaya, cerobong mengepulkan kapas gelap; manik garam ikut menyembur. Callout: "CEROBONG PANAS DASAR LAUT".
+
+> Ada juga sumber dari dasar laut. Air laut meresap ke retakan, dipanaskan magma, lalu menyembur lagi lewat cerobong panas. (#1)
+
+## c06_data — Penjelasan 2: isi garam laut (56–70 dtk)
+
+- Kata: **29** · estimasi **12 dtk**
+- Visual: Timbangan flanel: 1 kg air laut ↔ gundukan 35 g garam; lalu diagram pai jahitan 85% natrium + klorida, sisanya magnesium, sulfat, lainnya. Callout: "35 g / kg", "3,5%", "85%".
+
+> Hasilnya, tiap satu kilo air laut berisi sekitar tiga puluh lima gram garam. Delapan puluh lima persen isinya natrium dan klorida, bahan yang sama dengan garam dapur di rumah. (#2)
+
+## c07_payoff — Visual Payoff (70–84 dtk)
+
+- Kata: **24** · estimasi **10 dtk**
+- Visual: Kamera naik: gunung, sungai, muara, laut luas saat matahari terbit; manik garam bercahaya mengalir seperti barisan kurir; papan flanel "AUDIRA SAINS" di dermaga mini.
+
+> Jadi sungai bukan tanpa garam. Garamnya memang sedikit, tapi laut terus mengumpulkannya. Sungai itu kurir kecil yang tak pernah libur, dan laut adalah gudangnya.
+
+## c08_outro — Outro loop (84–90 dtk)
+
+- Kata: **16** · estimasi **7 dtk**
+- Visual: Kopi melambai di tepi sungai; transisi ke `<AudiraOutro>` 2–3 dtk terakhir.
+
+> Ini sains dari Audira. Lain kali melihat sungai mengalir ke laut, ingat: dia sedang mengantar garam.
+
+## Catatan naskah
+
+- Kalimat terakhir ("sungai mengalir ke laut") menyambung ke kalimat pertama hook ("Semua sungai mengalir ke laut") supaya video di-loop.
+- Teaser episode berikutnya tidak di VO; pindah ke caption / komentar pin.
+- Angka umur/waktu tinggal garam tidak dipakai (tidak terverifikasi, lihat RESEARCH_REPORT). VO hanya "waktu yang sangat lama".
+- "Satu kilo air laut ≈ 35 gram garam" = salinitas 35 per seribu berat (#2). Bukan per liter.
+- Brand di suara: "Audira" di outro.
 
 ## Total
 
-- **199 kata** ≈ **83 dtk**
+- **198 kata** ≈ **80–85 dtk** VO + outro card ≈ 88 dtk film @140–150 WPM

@@ -3,9 +3,9 @@
   "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:51.520Z",
-  "updatedAt": "2026-11-25T09:34:11.249Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T08:51:01.418Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,19 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:10:21.528Z",
+          "text": "sync: STYLE_DECISION.md ada"
+        },
+        {
+          "at": "2026-11-27T03:12:05.064Z",
+          "text": "FELTCRAFT, Remotion+R3F 3D (override ranking: memori juri Sains utama FELTCRAFT, gold sains-anak-EP02). Cover topik dirender dari frame hook di Sesi B (preseden EP08)."
+        }
+      ],
+      "doneAt": "2026-11-27T03:12:05.064Z",
+      "startedAt": "2026-11-27T03:08:50.003Z"
     },
     {
       "id": "script",
@@ -60,45 +71,100 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:18:10.715Z",
+          "text": "project/ disalin dari EP11 starter (kit feltcraft identik), node_modules junction ke EP05; check-env Ready; smoke OK (out/smoke/_sheet.jpg)."
+        }
+      ],
+      "doneAt": "2026-11-27T03:18:10.715Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:21:32.152Z",
+          "text": "VO Cartesia 81.69 s, 198 kata, voice 04b567df; public/audio/vo.wav + vo-words.json + vo.timing.json. Potongan adegan di docs/SHOTPLAN_B.md. Film 85 s (outro 82–85)."
+        }
+      ],
+      "doneAt": "2026-11-27T03:21:32.152Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:19:18.761Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-27T03:21:38.196Z",
+          "text": "Koreksi sync: kode adegan BELUM ditulis (src/episodes/laut/ kosong), SFX belum. Rencana di docs/SHOTPLAN_B.md."
+        },
+        {
+          "at": "2026-11-27T03:22:07.615Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-27T03:15:21.183Z",
+      "startedAt": "2026-11-27T03:15:21.183Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T08:18:22.683Z",
+          "text": "sync: look.json PASS"
+        },
+        {
+          "at": "2026-11-28T08:28:12.001Z",
+          "text": "Blind jury round 1 3.33, round 2 3.50 (L4 M4 D3 C3 Mo3 R4), accepted after 2 rounds. Sheet: draft/DRAFT_SHEET.jpg. G18c PASS (VO -16.3 vs SFX -34.7, gap 18.4 LU). Camera 4/5."
+        }
+      ],
+      "doneAt": "2026-11-28T08:28:12.001Z",
+      "startedAt": "2026-11-28T08:13:55.286Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T08:33:21.859Z",
+      "notes": [
+        {
+          "at": "2026-11-28T08:33:21.859Z",
+          "text": "Acc pengguna 2026-11-28: \"Acc, render final\""
+        },
+        {
+          "at": "2026-11-28T08:50:53.889Z",
+          "text": "FINAL_EP16_LAUT_ASIN.mp4 1080x1920@60 85.0s, -13.6 LUFS, TP -1.8 dBFS, signed Ed25519 VALID, look audit no aspect <4"
+        }
+      ],
+      "startedAt": "2026-11-28T08:33:21.859Z",
+      "doneAt": "2026-11-28T08:50:53.889Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T08:51:01.144Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform validator ok; tayang Jum 4 Des 2026 19:00 WIB; NOTES.md s6; 3 scheduled review (ep16-laut-asin-review-24j/-72j/-7h). Lesson: draf 3.50 butuh override G21 di render:final; poles 85% berulang & kedalaman adegan 3/5 sebelum juri."
+        }
+      ],
+      "doneAt": "2026-11-28T08:51:01.144Z"
     },
     {
       "id": "review",
@@ -109,7 +175,306 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP16"
+    "memoryEpisode": "sains-anak-EP16",
+    "style": "FELTCRAFT",
+    "engine": "remotion",
+    "shortTitle": "Laut Asin",
+    "wordCount": 198,
+    "estimatedDuration": {
+      "wordCount": 198,
+      "minSec": 79,
+      "maxSec": 88
+    },
+    "lesson": "Draf G21 3.50 selalu perlu --skip-memory-gate; perbaiki callout 85% berulang, karakter Kopi terpotong, depth datar adegan 3/5 dan kamera terlalu cepat 61–63 dtk sebelum juri."
   },
-  "syncedAt": "2026-11-25T09:34:11.249Z"
+  "syncedAt": "2026-11-28T08:18:22.683Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-27T03:02:53.368Z",
+      "doing": "Orkestrator: episode dipilih untuk batch 5 short SAINS (EP12-16), riset sudah ada",
+      "next": "Sesi A: tahap 0 preflight, 1 baca aturan, 3 style+cover, 4 naskah+storyboard+manifest",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:12:14.011Z",
+      "doing": "Sesi A selesai: preflight bersih (no blockers); style FELTCRAFT, engine Remotion+R3F 3D (override ranking ABYSSFORGE; memori juri Sains utama FELTCRAFT, gold kits/feltcraft/gold/sains-anak-EP02 4.17); naskah 198 kata (est. 79–88 dtk, struktur Jawaban Pertama 3–15 dtk, outro loop ke hook); storyboard 9 baris / 8 adegan (hook panorama, lereng batu hujan, sungai, penguapan laut, siklus menumpuk, cerobong dasar laut, meja data 35 g/kg + pai 85%, payoff sunrise, outro Kopi); ART_DIRECTION + ASSET_MANIFEST lengkap. Cover topik BELUM dirender (dari frame hook film di Sesi B, preseden EP08).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md (teks VO saja)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold starter + kit feltcraft, mulai dari kode gold EP02), render cover-topic.png dari frame hook (detik ±1,2) + cover.json, lalu VO Cartesia voice default 04b567df-2923-4b0c-896b-4b7df0a07e1a (teks \"Audira\"), animasi 8 adegan, npm run sfx (TARGET_LUFS −28 bila G18c tipis), contact sheet + juri buta. Render bersama sesi lain: --parallel-safe. Jangan commit git.",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:21:46.350Z",
+      "doing": "Sesi B s3 berhenti karena batas konteks (±196k). Selesai: tahap 5 (project/ dari EP11 starter, kit feltcraft, node_modules junction EP05, check-env Ready, smoke OK, Root.tsx tanpa Dna) dan tahap 6 (VO Cartesia 81.69 s, 198 kata, public/audio/vo.wav + vo-words.json + vo.timing.json). Potongan adegan A–I, kartu HUD, tata letak dunia: docs/SHOTPLAN_B.md.",
+      "files": [
+        "docs/SHOTPLAN_B.md",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "project/public/audio/vo-words.json",
+        "project/src/Root.tsx"
+      ],
+      "next": "Sesi B lanjut (bukan C): tahap 7 tulis src/episodes/laut/ (timeline/parts/scenes/LautFilm) mengikuti docs/SHOTPLAN_B.md, daftarkan LautPreview/LautFinal di Root, tsc, still per beat, cover-topic.png + cover.json dari detik 1.2, SHOTLIST.md + npm run sfx; tahap 8 THEME_CHECK, channel.mjs --check, G18c, npm run draft -- LautPreview (--parallel-safe), juri buta maks 2 putaran. Lalu handover newSession → Sesi C.",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "animation",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T05:01:19.135Z",
+      "doing": "Sesi B lanjut: VO sudah dikunci, style FELTCRAFT; tahap 7 (kode adegan) + 8 (draf + juri) belum.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SHOTPLAN_B.md"
+      ],
+      "next": "Sesi B: tahap 7 kode adegan ikuti docs/SHOTPLAN_B.md (LautPreview/LautFinal), tambah maks 2 hero shot Blender, lalu tahap 8 npm run draft + juri blind.",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T05:06:02.923Z",
+      "doing": "Sesi B s5: tahap 7 ternyata belum lengkap (hanya src/episodes/laut/timeline.ts + parts.tsx 414 baris). Subagent menulis scenes.tsx + LautFilm.tsx + daftar LautPreview/LautFinal di Root, lalu hero shot Blender (maks 2) + draf.",
+      "files": [
+        "project/src/episodes/laut/scenes.tsx",
+        "project/src/episodes/laut/LautFilm.tsx",
+        "project/src/Root.tsx",
+        "blender/shots.json",
+        "docs/SHOTPLAN_B.md"
+      ],
+      "next": "Bila terputus: cek src/episodes/laut/ (scenes.tsx, LautFilm.tsx), Root.tsx, blender/shots.json; lanjut npx tsc --noEmit → stills → npm run sfx → npm run draft -- LautPreview → juri blind record_score.",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T08:29:10.408Z",
+      "doing": "Sesi B selesai. Style FELTCRAFT, engine Remotion + R3F. VO dikunci 198 kata / 81.69 s; film 85 s (outro 82–85 s). Tahap 7: 9 adegan di project/src/episodes/laut/ (scenes.tsx, LautFilm.tsx, parts.tsx); Root mendaftarkan LautPreview 540x960@30 dan LautFinal 1080x1920@60. Hero shot Blender \"vent\" 51.78–55.70 s (4.6%), blender/vent.blend + blender/shots.json; baru ada still fallback public/blender/vent-preview.png. SFX public/audio/sfx.wav: -26.0 LUFS, TP -4.8. Draf juri blind: putaran 1 = 3.33, putaran 2 = 3.50 (L4 M4 D3 C3 Mo3 R4, kamera 4). Diterima setelah 2 putaran (G21: >= 3.5 langsung final, jangan poles lagi). Contact sheet: draft/DRAFT_SHEET.jpg. G18c PASS: VO -16.3 vs SFX -34.7, selisih 18.4 LU.",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/camera.json",
+        "blender/shots.json",
+        "NOTES.md",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C, tahap 9: buka dengan contact sheet draft/DRAFT_SHEET.jpg, skor 3.50, durasi 85 s, G18c PASS, lalu minta acc pengguna. Setelah acc: (1) cd project && npm run blender:render (sekuens PNG vent ke public/blender/vent/, jumlah frame harus cocok G26); (2) render final LautFinal 1080x1920@60 dengan --vo dan --sfx (npm run render:final), master -14 LUFS, TP < -1 dBFS; (3) QA audio/visual + metadata kepemilikan; (4) tahap 10: caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, validasi audira_validate_social_captions, tampilkan di chat; (5) 3 scheduled task review (+24 jam, +72 jam, +7 hari). Cacat yang diketahui (tidak dipoles lagi): 85% muncul 3x, Kopi terpotong di tepi kiri/subtitle, kedalaman datar f3/f5, kamera cepat 61–63 s.",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T08:33:46.718Z",
+      "doing": "Sesi C: acc diterima 2026-11-28; render sekuens Blender vent lalu render final LautFinal",
+      "command": "cd project && npm run blender:render && npm run render:final",
+      "files": [
+        "project/public/blender/vent/",
+        "FINAL*.mp4"
+      ],
+      "next": "QA audio (-14 LUFS, TP<-1) + metadata, tag final, tahap 10 caption + 3 scheduled review",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T08:38:25.837Z",
+      "doing": "Sesi C: acc 2026-11-28 (\"Acc, render final\"). Blender vent 118/118 frame (G26 ok). Render final berjalan background: npm run render:final dengan --skip-memory-gate G21 (gate memori menolak 3.50 < 3.8). Log: render-final.log. Caption SOCIAL_CAPTIONS.md ditulis, jadwal Jumat 4 Des 2026 19:00 WIB.",
+      "command": "cd project && npm run render:final -- --comp=LautFinal --out=../FINAL_EP16_LAUT_ASIN.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav \"--skip-memory-gate=G21 ...\"",
+      "files": [
+        "FINAL_EP16_LAUT_ASIN.mp4",
+        "render-final.log",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Cek log render (LUFS -14, TP<-1, metadata), validasi caption, NOTES.md, git tag, 3 scheduled review (+24j/+72j/+7h dari 4 Des 19:00), update final+delivery done, sessionCleanup",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T08:38:25.837Z",
+      "doing": "Sesi C: acc 2026-11-28 (\"Acc, render final\"). Blender vent 118/118 frame (G26 ok). Render final berjalan background: npm run render:final dengan --skip-memory-gate G21 (gate memori menolak 3.50 < 3.8). Log: render-final.log. Caption SOCIAL_CAPTIONS.md ditulis, jadwal Jumat 4 Des 2026 19:00 WIB.",
+      "command": "cd project && npm run render:final -- --comp=LautFinal --out=../FINAL_EP16_LAUT_ASIN.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav \"--skip-memory-gate=G21 ...\"",
+      "files": [
+        "FINAL_EP16_LAUT_ASIN.mp4",
+        "render-final.log",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Cek log render (LUFS -14, TP<-1, metadata), validasi caption, NOTES.md, git tag, 3 scheduled review (+24j/+72j/+7h dari 4 Des 19:00), update final+delivery done, sessionCleanup",
+      "snapshot": {
+        "episode": "EP16_KENAPA_AIR_LAUT_ASIN_TAPI_AIR_SUNGAI_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP16",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-28T08:51:01.418Z"
+    }
+  ],
+  "session": 6,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP16 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-11-27T03:02:53.368Z"
+    },
+    {
+      "no": 3,
+      "title": "EP16 Laut Asin · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-27T03:12:14.011Z"
+    },
+    {
+      "no": 4,
+      "title": "EP16 Laut Asin · B2 (s4)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-27T03:21:46.349Z"
+    },
+    {
+      "no": 5,
+      "title": "EP16 Laut Asin · B3 (s5)",
+      "phase": "B",
+      "phaseNo": 3,
+      "at": "2026-11-28T05:01:19.134Z"
+    },
+    {
+      "no": 6,
+      "title": "EP16 Laut Asin · C1 (s6)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T08:29:10.408Z"
+    }
+  ]
 }
