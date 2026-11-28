@@ -3,9 +3,9 @@
   "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:55.475Z",
-  "updatedAt": "2026-11-25T09:34:15.923Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T17:53:51.613Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:37:22.380Z",
+          "text": "FELTCRAFT, Remotion + R3F. Dipilih AI (klaim batch 2026-11-28). Cover topik dibuat di Sesi B bersama scaffold. Acc render final dibuka di muka (NOTES.md)."
+        }
+      ],
+      "doneAt": "2026-11-28T10:37:22.380Z"
     },
     {
       "id": "script",
@@ -60,45 +66,106 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.201Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-28T12:14:35.225Z",
+          "text": "project/ = salinan studio seri (node_modules junction); comps Ep53Cover/Ep53Preview/Ep53Final; FELTCRAFT R3F, src/episodes/hendra"
+        }
+      ],
+      "doneAt": "2026-11-28T12:14:35.225Z",
+      "startedAt": "2026-11-28T10:44:22.244Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.201Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-11-28T12:15:07.035Z",
+          "text": "VO Cartesia dikunci 93.96 s (audio/vo.wav + vo-words.json), film 96.9 s dengan outro 2.9 s. Di atas target 92 s, diterima."
+        }
+      ],
+      "doneAt": "2026-11-28T12:15:07.035Z",
+      "startedAt": "2026-11-28T10:45:03.005Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:45:34.201Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-28T12:25:07.166Z",
+          "text": "Ep53Preview/Ep53Final 96,9 dtk (VO 93,96 + outro 2,9), 8 adegan FELTCRAFT. Poles: backdrop shade 0.6, vignette fokus subjek, wool repeat 5x3/7x5, kamera ahsan mundur. Look audit semua aspek ≥4 (lighting/material/depth/composition 5), camera clip 49–67 dtk motion 4/5. Bahan draf: draft/contact-sheet.png, draft/clip.mp4, draft/THEME_CHECK.md 8/8."
+        }
+      ],
+      "doneAt": "2026-11-28T12:25:07.166Z",
+      "startedAt": "2026-11-28T10:44:21.637Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:28:26.782Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final)"
+        },
+        {
+          "at": "2026-11-28T17:37:59.060Z",
+          "text": "Juri r1 3.17, r2 3.50 (L3 M3 D4 C3 Mo5 R3) → diterima 3.50 setelah 2 putaran. Kalender F6 dipercepat 61.7–62.5 s."
+        }
+      ],
+      "doneAt": "2026-11-28T17:37:59.060Z",
+      "startedAt": "2026-11-28T12:24:44.539Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T17:45:20.183Z",
+      "notes": [
+        {
+          "at": "2026-11-28T17:45:20.183Z",
+          "text": "Acc di muka pengguna 2026-11-28 (kutipan NOTES.md): \"buatkan 5 video short ... smua otomatis termausk rendernya ... all aprove\". Render final mulai sesi C."
+        },
+        {
+          "at": "2026-11-28T17:53:48.206Z",
+          "text": "FINAL_EP53.mp4 96.9 s 1080x1920@60, -13.9 LUFS TP -1.9 dBFS, signature VALID, outro AUDIRA OK. Skor final 3.50 (G21)."
+        }
+      ],
+      "startedAt": "2026-11-28T17:45:20.183Z",
+      "doneAt": "2026-11-28T17:53:48.206Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:53:51.613Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform lolos validator; tayang Jum 4 Des 2026 19.00–20.40 WIB; 3 scheduled task review (ep53-hendra-review-24h/72h/7d: 5, 7, 11 Des 19.30 WIB); NOTES.md terisi."
+        }
+      ],
+      "doneAt": "2026-11-28T17:53:51.613Z"
     },
     {
       "id": "review",
@@ -109,7 +176,178 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP53"
+    "memoryEpisode": "sejarah-sepak-bola-EP53",
+    "style": "FELTCRAFT",
+    "engine": "remotion",
+    "shortTitle": "Hendra Setiawan",
+    "wordCount": 198,
+    "finalApprovedUpfront": true,
+    "estimatedDuration": {
+      "wordCount": 198,
+      "minSec": 85,
+      "maxSec": 99
+    },
+    "voDuration": 93.96
   },
-  "syncedAt": "2026-11-25T09:34:15.923Z"
+  "syncedAt": "2026-11-28T17:28:26.782Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T10:38:20.275Z",
+      "doing": "Sesi A selesai: riset + SCRIPT.md (198 kata, estimasi 85–99 dtk) + storyboard + art direction sudah ada; style FELTCRAFT (Remotion + R3F 3D) dipilih AI & diklaim di _style/STYLE_CLAIMS_2026-11-28.md; STYLE_DECISION.md terisi (mustApply memory: Finish DOCUMENTARY_WARM exposure 0.82 env 0.25 ao, wol skala besar repeat 2-4 bump 2.5, key #FFDCA8 castShadow, rim light, hindari navy gelap & hijau-di-hijau, objek di luar pita karaoke y1280-1470, counter mendarat ≤1.5 dtk sebelum VO). Acc render final DIBUKA DI MUKA (kutipan di NOTES.md) — tahap 9 langsung render. shortTitle 'Hendra Setiawan'.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi B: mulai tahap setup — scaffold Remotion dari kit F:/AUDIRA-SKILL-MOTION/kits/feltcraft (komposisi FeltcraftPreview 540x960@30 / FeltcraftFinal 1080x1920@60, ikuti pola proyek episode seri sebelumnya mis. EP52), VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a (tulis 'Audira' bukan AUDIRA di teks TTS), 6+ adegan felt (lapangan flanel, kok pompom, trofi kain, tangga ranking bantal flanel, kartu angka kertas-jahit; pemain boneka wol tanpa wajah realistis, tanpa logo BWF/IOC), callout kinetik tiap angka/tahun, SFX, npm run draft, THEME_CHECK ≥6 baris, juri blind maks 2 putaran. Sebelum render berat cek tasklist (≥2 render aktif → tunggu).",
+      "snapshot": {
+        "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sejarah-sepak-bola-EP53",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:40:02.816Z",
+      "doing": "Sesi B s2: produksi tahap 5–8 didelegasikan ke subagent (konteks utama ±130k). Temuan: docs/STORYBOARD.md & ART_DIRECTION.md masih template placeholder, docs/ASSET_MANIFEST.md tidak ada → ditulis ulang di tahap 5. Studio seri (AUDIRA_SEJARAH_SEPAK_BOLA_2026/studio) dipakai bersama sesi EP54–57 → EP53 pakai proyek mandiri EP53/project dari kit feltcraft.",
+      "files": [
+        "docs/SCRIPT.md",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "project/"
+      ],
+      "next": "Tahap 5 setup (EP53/project dari F:/AUDIRA-SKILL-MOTION/kits/feltcraft), tahap 6 VO, 7 adegan+SFX, 8 draf+juri, lalu handover newSession ke Sesi C.",
+      "snapshot": {
+        "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sejarah-sepak-bola-EP53",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T17:38:09.324Z",
+      "doing": "Sesi B selesai: style FELTCRAFT, Remotion + R3F 3D, proyek mandiri EPDIR/project (kode src/episodes/hendra/, comps Ep53Preview/Ep53Final/Ep53Cover, 6 GLB di public/models/ep53). VO Cartesia 93.96 s (+outro 2.9 s = film ±96.9 s). SFX audio/sfx.wav −40.5 LUFS vs VO −27.4 → G18c 13.1 LU OK. Draf: juri r1 3.17, r2 3.50 (L3 M3 D4 C3 Mo5 R3) → diterima 3.50 setelah 2 putaran (jangan poles lagi, jangan ganti style). Contact sheet terbaik draft/contact-sheet.png (r1 di contact-sheet-r1.png). Setelah juri r2: kalender F6 dipercepat (scenes.tsx:635, 2002→2021 di 61.7–62.5 s). Gerbang final SUDAH dibuka di muka oleh pengguna (kutipan di NOTES.md, data.finalApprovedUpfront true) → tahap 9 render langsung.",
+      "command": "node scripts/render-final.mjs --comp=Ep53Final --out=out/FINAL_EP53.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav --title=\"Statistik Hendra Setiawan\" --slug=ep53-hendra-setiawan",
+      "files": [
+        "draft/contact-sheet.png",
+        "NOTES.md",
+        "project/scripts/render-final.mjs",
+        "docs/SCRIPT.md (caption saja)",
+        "research/SOURCE_REGISTER.md (caption saja)"
+      ],
+      "next": "Sesi C: tahap 9 update final approved true (acc di muka), render final background (cwd EPDIR/project): node scripts/render-final.mjs --comp=Ep53Final --out=out/FINAL_EP53.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav --title=\"Statistik Hendra Setiawan\" --slug=ep53-hendra-setiawan ; QA G18 (−14 LUFS, TP < −1 dBFS), record_score final; tahap 10 caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, validator, 3 scheduled task review (+24h/+72h/+7d), commit file episode saja tanpa push.",
+      "snapshot": {
+        "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sejarah-sepak-bola-EP53",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T17:45:23.437Z",
+      "doing": "Sesi C: render final FINAL_EP53.mp4 di background (gate final approved, acc di muka)",
+      "command": "cd project && node scripts/render-final.mjs --comp=Ep53Final --out=out/FINAL_EP53.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav --title=\"Statistik Hendra Setiawan\" --slug=ep53-hendra-setiawan",
+      "files": [
+        "project/out/FINAL_EP53.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "QA G18 (−14 LUFS, TP < −1), record_score final, caption 6 platform + validator, 3 scheduled task, NOTES/STATUS, commit file episode saja",
+      "snapshot": {
+        "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sejarah-sepak-bola-EP53",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 3,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP53 Hendra Setiawan · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T10:38:20.275Z"
+    },
+    {
+      "no": 3,
+      "title": "EP53 Hendra Setiawan · C1 (s3)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T17:38:09.324Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T17:45:23.437Z",
+    "doing": "Sesi C: render final FINAL_EP53.mp4 di background (gate final approved, acc di muka)",
+    "command": "cd project && node scripts/render-final.mjs --comp=Ep53Final --out=out/FINAL_EP53.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav --title=\"Statistik Hendra Setiawan\" --slug=ep53-hendra-setiawan",
+    "files": [
+      "project/out/FINAL_EP53.mp4",
+      "SOCIAL_CAPTIONS.md",
+      "NOTES.md"
+    ],
+    "next": "QA G18 (−14 LUFS, TP < −1), record_score final, caption 6 platform + validator, 3 scheduled task, NOTES/STATUS, commit file episode saja",
+    "snapshot": {
+      "episode": "EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "FELTCRAFT",
+      "memoryEpisode": "sejarah-sepak-bola-EP53",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": true,
+          "status": "in_progress"
+        }
+      },
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP53_STATISTIK_HENDRA_SETIAWAN_YANG_BIKIN_LEG/audio/vo.wav",
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }
