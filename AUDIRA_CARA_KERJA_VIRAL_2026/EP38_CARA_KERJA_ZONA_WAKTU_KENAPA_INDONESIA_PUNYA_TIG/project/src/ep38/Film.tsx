@@ -6,7 +6,7 @@ import { manropeReady } from "../core/type/fonts";
 import { AudiraOutro } from "../brand/AudiraOutro";
 import { AudiraSignature } from "../brand/AudiraSignature";
 import { SCENES, CALLOUTS, XFADE, OUTRO_SECONDS, FILM_SECONDS, type Callout } from "./timing";
-import { SCENE_MAP } from "./scenes";
+import { SCENE_MAP, dollyMove } from "./scenes";
 import { C, ease, ramp } from "./pieces";
 import words from "../../public/audio/vo-words.json";
 
@@ -35,7 +35,10 @@ const CalloutView: React.FC<{ c: Callout; t: number }> = ({ c, t }) => {
   if (t < c.t || t > c.until) return null;
   const pop = spring({ frame: (t - c.t) * fps, fps, config: { damping: 13, stiffness: 190, mass: 0.8 } });
   const out = 1 - ramp(t, c.until - 0.25, c.until);
-  const x = c.x ?? 540;
+  // Paper cards are pinned to the diorama: they ride the stage dolly's truck (x only, so the top safe zone holds).
+  // The scene the card was pinned in (at c.t) keeps carrying it, so a card never jumps at a scene seam.
+  const sc = [...SCENES].reverse().find((s) => c.t >= s.start) ?? SCENES[0];
+  const x = (c.x ?? 540) + dollyMove(t - sc.start, sc.id.toLowerCase()).x;
   const base: React.CSSProperties = {
     position: "absolute", left: x, top: c.y, whiteSpace: "nowrap", fontFamily: "Anton", color: C.ink,
     background: "#FFF6E6", borderRadius: 12, opacity: out * Math.min(1, pop * 1.6),
@@ -113,7 +116,7 @@ export const Ep38Stage: React.FC<{ t: number; withText?: boolean }> = ({ t, with
     })}
     <Fiber />
     <div style={{ position: "absolute", inset: 0, mixBlendMode: "soft-light", background: "radial-gradient(ellipse 75% 55% at 24% 16%, rgba(255,236,190,0.75) 0%, rgba(255,236,190,0) 70%), linear-gradient(140deg, rgba(0,0,0,0) 45%, rgba(50,28,14,0.45) 100%)" }} />
-    <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 58%, rgba(70,40,22,0.24) 100%)" }} />
+    <div style={{ position: "absolute", inset: 0, background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 58%, rgba(70,40,22,0.34) 100%)" }} />
     {withText ? CALLOUTS.map((c, i) => <CalloutView key={i} c={c} t={t} />) : null}
     {withText ? <Karaoke t={t} /> : null}
   </>
@@ -129,7 +132,10 @@ export const Ep38Film: React.FC = () => {
       <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 1920, transform: `scale(${width / 1080})`, transformOrigin: "0 0", overflow: "hidden" }}>
         <Ep38Stage t={t} />
       </div>
-      <AudiraOutro seconds={OUTRO_SECONDS} />
+      {/* Extra push-in + drift on the outro card (on top of its own 0.97→1.03) so the last seconds keep moving (G13). */}
+      <div style={{ position: "absolute", inset: 0, transform: `translate(${-ease(ramp(t, FILM_SECONDS - OUTRO_SECONDS, FILM_SECONDS)) * 1.7}%,0) scale(${1 + 0.07 * ease(ramp(t, FILM_SECONDS - OUTRO_SECONDS, FILM_SECONDS))})` }}>
+        <AudiraOutro seconds={OUTRO_SECONDS} />
+      </div>
       <AudiraSignature seed="zonawaktu-ep38" color="#24160A" opacity={0.85} />
     </AbsoluteFill>
   );

@@ -7,7 +7,21 @@ import { C, P, PaperDefs, Layered, Mountain, LightPool, Rays, Figure, blob, circ
 
 export type SceneProps = { t: number; lt: number };
 
-const Frame: React.FC<{ children: React.ReactNode; bg: [string, string]; id: string; vig?: number }> = ({ children, bg, id, vig = 0.42 }) => (
+// Stage dolly on top of each scene's own cam: a slow push/pull (±5.5 %) with a lateral truck a quarter period
+// out of phase, so zoom and pan never stop together and no second reads as parked (G13 camera gate).
+const DOLLY_P = 7;
+export const dollyMove = (lt: number, id: string) => {
+  const k = Number(id.slice(1)) || 1;
+  const ph = (2 * Math.PI * lt) / DOLLY_P + k * 1.3;
+  const dir = k % 2 ? 1 : -1;
+  return { s: 1.03 + 0.055 * Math.sin(ph), x: dir * 46 * Math.cos(ph), y: 16 * Math.sin(ph * 0.5) };
+};
+const dolly = (lt: number, id: string) => {
+  const m = dollyMove(lt, id);
+  return cam(m.s, 540, 900, m.x, m.y, 0);
+};
+
+const Frame: React.FC<{ children: React.ReactNode; bg: [string, string]; id: string; vig?: number; lt?: number }> = ({ children, bg, id, vig = 0.58, lt = 0 }) => (
   <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
     <PaperDefs />
     <defs>
@@ -17,26 +31,26 @@ const Frame: React.FC<{ children: React.ReactNode; bg: [string, string]; id: str
         <stop offset="0" stopColor={bg[0]} />
         <stop offset="0.75" stopColor={bg[1]} />
       </linearGradient>
-      <radialGradient id={`vig-${id}`} cx="0.5" cy="0.44" r="0.75">
-        <stop offset="0.5" stopColor="#3A2614" stopOpacity="0" />
+      <radialGradient id={`vig-${id}`} cx="0.44" cy="0.42" r="0.78">
+        <stop offset="0.46" stopColor="#3A2614" stopOpacity="0" />
         <stop offset="1" stopColor="#3A2614" stopOpacity={vig} />
       </radialGradient>
     </defs>
     <rect width={1080} height={1920} fill={`url(#bg-${id})`} />
-    {children}
+    <g transform={dolly(lt, id)}>{children}</g>
     <defs>
       <radialGradient id={`key-${id}`} cx="0.12" cy="0.08" r="0.85">
-        <stop offset="0" stopColor="#FFF4DE" stopOpacity="0.5" />
-        <stop offset="0.45" stopColor="#FFE9C2" stopOpacity="0.12" />
-        <stop offset="1" stopColor="#FFE9C2" stopOpacity="0" />
+        <stop offset="0" stopColor="#FFC977" stopOpacity="0.9" />
+        <stop offset="0.5" stopColor="#FFC977" stopOpacity="0.25" />
+        <stop offset="1" stopColor="#FFC977" stopOpacity="0" />
       </radialGradient>
       <linearGradient id={`fall-${id}`} x1="0.1" y1="0.05" x2="0.95" y2="1">
-        <stop offset="0.5" stopColor="#2A1608" stopOpacity="0" />
-        <stop offset="1" stopColor="#2A1608" stopOpacity="0.34" />
+        <stop offset="0.42" stopColor="#6A3C1C" stopOpacity="0" />
+        <stop offset="1" stopColor="#6A3C1C" stopOpacity="0.6" />
       </linearGradient>
     </defs>
-    <rect width={1080} height={1920} fill={`url(#key-${id})`} />
-    <rect width={1080} height={1920} fill={`url(#fall-${id})`} />
+    <rect width={1080} height={1920} fill={`url(#key-${id})`} style={{ mixBlendMode: "soft-light" }} />
+    <rect width={1080} height={1920} fill={`url(#fall-${id})`} style={{ mixBlendMode: "multiply" }} />
     <rect width={1080} height={1920} fill={`url(#vig-${id})`} />
   </svg>
 );
@@ -45,17 +59,11 @@ const cam = (s: number, ox: number, oy: number, tx = 0, ty = 0, rot = 0) =>
   `translate(${ox + tx},${oy + ty}) rotate(${rot}) scale(${s}) translate(${-ox},${-oy})`;
 const sway = (t: number, a = 1) => Math.sin(t * 0.7) * 0.5 * a;
 
-/** Cream haze sheet between BG and MG. */
+/** BG recess: warm multiply tint between BG and MG, so the far layer sits darker and the MG pops (no cream wash). */
 const Haze: React.FC<{ op?: number; y?: number }> = ({ op = 0.4, y = 0 }) => (
-  <rect x={-100} y={y} width={1280} height={2100} fill={C.cream} opacity={op} />
+  <rect x={-100} y={y - 500} width={1280} height={2600} fill="#B48C62" opacity={op * 0.7} style={{ mixBlendMode: "multiply" }} />
 );
-
-/** Sharp paper diorama ground (two parallax strips, trees, tufts) filling the lower band, plus blurred FG corners (DOF). */
-const groundPath = (y: number, amp: number, seed: number) => {
-  let d = `M-260,2100 L-260,${y}`;
-  for (let x = -260; x <= 1340; x += 30) d += ` L${x},${(y + Math.sin(x / 190 + seed) * amp + Math.sin(x / 71 + seed * 2.1) * amp * 0.35).toFixed(1)}`;
-  return d + " L1340,2100Z";
-};
+/** Paper trees and tufts (used by the per-scene foreground). */
 const Tree: React.FC<{ x: number; y: number; s: number; col: string; seed: number }> = ({ x, y, s, col, seed }) => (
   <g transform={`translate(${x},${y}) scale(${s})`}>
     <Layered depth={0.8} draw={(c) => (
@@ -70,29 +78,98 @@ const Tree: React.FC<{ x: number; y: number; s: number; col: string; seed: numbe
 const Tuft: React.FC<{ x: number; y: number; col: string }> = ({ x, y, col }) => (
   <P d={`M${x - 26},${y} L${x - 14},${y - 54} L${x - 4},${y - 8} L${x + 6},${y - 66} L${x + 14},${y - 6} L${x + 28},${y - 46} L${x + 30},${y}Z`} fill={col} depth={0.5} />
 );
-const DOF: React.FC<{ t: number; col?: string; seed?: number }> = ({ t, col = C.grassDk, seed = 1 }) => {
-  const back = Math.sin(t * 0.9 + seed) * 26;
-  const front = Math.sin(t * 0.9 + seed) * 52;
+/** Per-scene sharp foreground props in the bottom corners (below the caption plate), deepest shadows in frame.
+ * Each scene gets its own set, so the bottom of the frame never repeats; slow parallax drift keeps it alive. */
+type ForeKind = "shore" | "desk" | "rails" | "ruler" | "pages" | "meadow";
+const Pencil: React.FC<{ len?: number; col?: string }> = ({ len = 420, col = C.wita }) => (
+  <g>
+    <P d={`M0,-16 L${len},-16 L${len},16 L0,16Z`} fill={col} depth={1.5} />
+    <path d={`M0,-16 L${len},-16 L${len},-5 L0,-5Z`} fill="#FFF3DA" opacity={0.35} />
+    <P d={`M${len},-16 L${len + 70},0 L${len},16Z`} fill="#E9C9A0" depth={1.5} noShadow />
+    <path d={`M${len + 48},-5 L${len + 70},0 L${len + 48},5Z`} fill={C.inkP} />
+    <P d={rect(-46, -16, 46, 32)} fill="#C9C3C4" depth={1.5} noShadow />
+    <P d={rect(-86, -16, 40, 32)} fill="#E79A9A" depth={1.5} noShadow />
+  </g>
+);
+const Fore: React.FC<{ t: number; kind: ForeKind }> = ({ t, kind }) => {
+  const dx = Math.sin(t * 0.9) * 22;
   return (
-    <g>
-      <g transform={`translate(${back},0)`}>
-        <P d={groundPath(1585, 26, seed)} fill={mix(col, "#F3E3C0", 0.45)} depth={0.9} />
-        <Tree x={150 + (seed % 3) * 40} y={1612} s={0.85} col={mix(col, "#ffffff", 0.12)} seed={seed + 2} />
-        <Tree x={900 - (seed % 4) * 30} y={1600} s={0.7} col={col} seed={seed + 6} />
-      </g>
-      <g transform={`translate(${front},0)`}>
-        <P d={groundPath(1712, 34, seed + 4)} fill={col} depth={1.1} />
-        <Tuft x={300} y={1730} col={mix(col, "#000000", 0.15)} />
-        <Tuft x={690} y={1722} col={mix(col, "#ffffff", 0.1)} />
-        <Tree x={1010} y={1760} s={1.05} col={mix(col, "#000000", 0.1)} seed={seed + 11} />
-      </g>
-      <g filter="url(#pdof)">
-        <path d={blob(230, seed + 3, 12, 0.22, 1.1, 0.75)} transform={`translate(${-20 + Math.sin(t * 0.6) * 10},1900)`} fill={mix(col, "#000000", 0.25)} />
-        <path d={blob(240, seed + 17, 12, 0.22, 1.1, 0.75)} transform={`translate(${1100 + Math.sin(t * 0.5) * 10},1890)`} fill={mix(col, "#000000", 0.2)} />
-      </g>
+    <g transform={`translate(${dx},0)`}>
+      {kind === "shore" ? (
+        <g>
+          <g transform="translate(70,1830)"><P d={blob(120, 3, 11, 0.2, 1.2, 0.7)} fill="#8E8A9E" depth={1.6} /></g>
+          <g transform="translate(200,1885)"><P d={blob(70, 8, 10, 0.22, 1.1, 0.7)} fill="#A7A2B4" depth={1.6} /></g>
+          <Tuft x={270} y={1820} col={C.grassDk} />
+          <g transform="translate(940,1840) rotate(-12)">
+            <P d="M-70,30 Q-60,-50 0,-60 Q60,-50 70,30 Q0,10 -70,30Z" fill="#F4C9A8" depth={1.6} edge="#FFF2E2" />
+            {[-40, -15, 15, 40].map((x, i) => <path key={i} d={`M${x * 0.2},-56 L${x},22`} stroke="#C98E6A" strokeWidth={4} />)}
+          </g>
+          <Tuft x={830} y={1860} col={C.grass} />
+        </g>
+      ) : null}
+      {kind === "desk" ? (
+        <g>
+          <g transform="translate(-40,1790) rotate(-9)"><Pencil len={380} col={C.wit} /></g>
+          <g transform="translate(900,1800) rotate(14)">
+            <P d={rect(-110, -70, 220, 150)} fill="#FBF5E8" depth={1.4} />
+            <path d="M-80,-30 L80,-30 M-80,0 L60,0 M-80,30 L70,30" stroke={C.sea} strokeWidth={4} opacity={0.6} />
+          </g>
+          <g transform="translate(760,1700)"><P d={circle(0, 0, 18)} fill={C.wit} depth={1.2} /></g>
+        </g>
+      ) : null}
+      {kind === "rails" ? (
+        <g>
+          {[0, 1, 2, 3, 4, 5].map((i) => (
+            <g key={i} transform={`translate(${-60 + i * 230},1830) skewX(-18)`}><P d={rect(-80, -26, 160, 52)} fill={mix(C.wood, "#000000", 0.08)} depth={1.3} /></g>
+          ))}
+          <P d={rect(-200, 1774, 1500, 18)} fill={C.iron} depth={1.4} />
+          <P d={rect(-200, 1862, 1500, 18)} fill={C.iron} depth={1.4} />
+        </g>
+      ) : null}
+      {kind === "ruler" ? (
+        <g>
+          <g transform="translate(-60,1820) rotate(-6)">
+            <P d={rect(0, -38, 560, 76)} fill="#EED9A8" depth={1.5} />
+            {Array.from({ length: 18 }, (_, i) => <rect key={i} x={20 + i * 30} y={-38} width={3} height={i % 2 ? 18 : 30} fill={C.inkP} opacity={0.7} />)}
+          </g>
+          <g transform="translate(940,1790)">
+            <P d={circle(0, 0, 74)} fill={C.inkP} depth={1.5} />
+            <P d={circle(0, 0, 60)} fill="#FBF5E8" noShadow />
+            <path d="M0,-50 L12,0 L0,50 L-12,0Z" fill={C.wit} />
+            <path d="M0,50 L12,0 L-12,0Z" fill={C.sea} />
+          </g>
+        </g>
+      ) : null}
+      {kind === "pages" ? (
+        <g>
+          {[0, 1, 2].map((i) => (
+            <g key={i} transform={`translate(${110 + i * 26},${1830 - i * 14}) rotate(${-14 + i * 7})`}>
+              <P d={rect(-120, -80, 240, 160)} fill={i === 2 ? "#FBF5E8" : mix("#FBF5E8", C.wita, 0.18 * (2 - i))} depth={1.3} />
+            </g>
+          ))}
+          <g transform="translate(960,1760) rotate(-32)"><Pencil len={300} col={C.wib} /></g>
+        </g>
+      ) : null}
+      {kind === "meadow" ? (
+        <g>
+          <g transform="translate(-30,1850)"><P d={blob(150, 21, 11, 0.2, 1.3, 0.55)} fill={C.grassDk} depth={1.5} /></g>
+          <Tuft x={170} y={1800} col={C.grass} />
+          <Tree x={1000} y={1880} s={0.9} col={C.grassDk} seed={33} />
+          <g transform="translate(870,1860)"><P d={blob(90, 27, 10, 0.2, 1.3, 0.6)} fill={C.grass} depth={1.5} /></g>
+        </g>
+      ) : null}
     </g>
   );
 };
+
+/** Desk/table surface from y down: planks with grain, lit from the left. */
+const Desk: React.FC<{ y: number; col?: string }> = ({ y, col = C.wood }) => (
+  <g>
+    <P d={rect(-200, y, 1480, 2200 - y)} fill={col} depth={0.8} />
+    {[0, 1, 2, 3, 4, 5, 6].map((i) => <path key={`p${i}`} d={`M-200,${y + 90 + i * 110} L1280,${y + 84 + i * 110}`} stroke={mix(col, "#000000", 0.3)} strokeWidth={3} opacity={0.5} />)}
+    {[0, 1, 2, 3, 4, 5, 6].map((i) => <path key={`g${i}`} d={waveLine(y + 40 + i * 110, 5, 260, i * 1.7)} stroke={mix(col, "#ffffff", 0.18)} strokeWidth={2} fill="none" opacity={0.45} />)}
+  </g>
+);
 
 const Sun: React.FC<{ x: number; y: number; r: number; col?: string }> = ({ x, y, r, col = C.wita }) => (
   <g>
@@ -275,7 +352,7 @@ export const S1: React.FC<SceneProps> = ({ t, lt }) => {
   const tx = -ease(ramp(lt, 3, 8.2)) * 70;
   const pop = (a: number) => easeOut(ramp(lt, a, a + 0.6));
   return (
-    <Frame id="s1" bg={[C.sky, C.cream]}>
+    <Frame id="s1" lt={lt} bg={[C.sky, C.cream]}>
       <g transform={cam(s, 540, 900, tx + 20, 0, sway(t))}>
         {/* left half: Sabang, low sun, sea */}
         <path d={rect(-200, 0, 740, 1920)} fill={C.dawn} opacity={0.85} />
@@ -304,15 +381,15 @@ export const S1: React.FC<SceneProps> = ({ t, lt }) => {
         {/* string between the clocks */}
         <path d={`M270,${700} Q540,${790 + Math.sin(t * 2) * 8} 810,700`} stroke={C.wit} strokeWidth={5} fill="none" strokeDasharray="14 8" opacity={pop(0.2)} />
         <g transform={`translate(270,640) scale(${0.6 + 0.4 * pop(0.2)}) rotate(${-4 + Math.sin(t * 1.3) * 2})`} opacity={pop(0.2)}>
-          <Clock r={140} hour={7 + lt * 0.004} rim={C.wib} label="SABANG" />
+          <Clock r={158} hour={7 + lt * 0.004} rim={C.wib} label="SABANG" />
         </g>
         <g transform={`translate(810,640) scale(${0.6 + 0.4 * pop(1.9)}) rotate(${4 + Math.sin(t * 1.1) * 2})`} opacity={pop(1.9)}>
-          <Clock r={140} hour={9 + lt * 0.004} rim={C.wit} label="MERAUKE" />
+          <Clock r={158} hour={9 + lt * 0.004} rim={C.wit} label="MERAUKE" />
         </g>
         <LightPool x={420} y={1120} rx={460} ry={140} col="#FFE7B0" op={0.4} />
       </g>
       <Rays x={-120} y={-80} op={0.2} col="#FFF1CC" t={t} />
-      <DOF t={t} seed={1} />
+      <Fore t={t} kind="shore" />
     </Frame>
   );
 };
@@ -326,7 +403,7 @@ export const S2: React.FC<SceneProps> = ({ t, lt }) => {
   const hourTick = ease(ramp(t, 13.9, 14.5));
   const idx = 18;
   return (
-    <Frame id="s2" bg={["#E6D8BE", C.cream]}>
+    <Frame id="s2" lt={lt} bg={["#E6D8BE", C.cream]}>
       <g filter="url(#pbg)">
         {Array.from({ length: 14 }, (_, i) => <path key={i} d={circle(hash(i) * 1080, 450 + hash(i + 5) * 900, 3 + hash(i + 9) * 4)} fill="#FBF5E8" opacity={0.7} />)}
         <g transform="translate(200,1460)"><Mountain w={900} h={320} seed={21} col="#CDB89A" cap={0} depth={0.8} /></g>
@@ -351,7 +428,7 @@ export const S2: React.FC<SceneProps> = ({ t, lt }) => {
         </g>
       </g>
       <Rays x={-120} y={-80} op={0.18} t={t} />
-      <DOF t={t} seed={4} col="#B69A72" />
+      <Fore t={t} kind="desk" />
     </Frame>
   );
 };
@@ -397,7 +474,7 @@ export const S3: React.FC<SceneProps> = ({ t, lt }) => {
   const gw = ease(ramp(t, 33.0, 33.6));
   const pins = ease(ramp(t, 31.3, 31.9));
   return (
-    <Frame id="s3" bg={["#E9D9BA", C.cream]}>
+    <Frame id="s3" lt={lt} bg={["#E9D9BA", C.cream]}>
       {/* A: station of the 1800s */}
       <g opacity={1 - mapK}>
         <g filter="url(#pbg)">
@@ -455,7 +532,7 @@ export const S3: React.FC<SceneProps> = ({ t, lt }) => {
         </g>
       </g>
       <Rays x={-120} y={-80} op={0.18} t={t} />
-      <DOF t={t} seed={7} col="#8C7356" />
+      <Fore t={t} kind="rails" />
     </Frame>
   );
 };
@@ -471,7 +548,7 @@ export const S4: React.FC<SceneProps> = ({ t, lt }) => {
   const s = 1 + 0.38 * zoomIn + lt * 0.014;
   const tint = ease(ramp(t, 36.3, 37.2));
   return (
-    <Frame id="s4" bg={["#E3D3B2", C.cream]}>
+    <Frame id="s4" lt={lt} bg={["#E3D3B2", C.cream]}>
       <g filter="url(#pbg)">
         <g transform="translate(240,640)"><Mountain w={900} h={260} seed={41} col="#CBB796" cap={0} depth={0.7} /></g>
         <g transform="translate(860,650)"><Mountain w={800} h={220} seed={43} col="#BCA988" cap={0} depth={0.7} /></g>
@@ -498,19 +575,19 @@ export const S4: React.FC<SceneProps> = ({ t, lt }) => {
             <g key={i} transform={`translate(${x + Math.sin(t + i) * 6},${y}) skewX(9) scale(0.35,0.47)`}><Boat rock={Math.sin(t * 1.5 + i) * 4} col={ZCOL[i]} /></g>
           ))}
           <g opacity={ease(ramp(t, 38.9, 39.5)) * (focus === 0 ? 1 : 0.85)}>
-            <path d={rect(186,218,268,44)} fill="#FBF5E8" opacity={1} /><text x={200} y={250} fontFamily="Anton" fontSize={30} fill={C.inkP} letterSpacing={2}>SUMATRA · JAWA</text>
+            <g transform="translate(345,300) skewX(9) scale(1,1.35)"><P d={rect(-165,-34,330,68)} fill={C.inkP} depth={0.6} edge="#FBF5E8" /><text x={0} y={17} textAnchor="middle" fontFamily="Anton" fontSize={42} fill="#FBF5E8" letterSpacing={2}>SUMATRA · JAWA</text></g>
           </g>
           <g opacity={ease(ramp(t, 44.6, 45.2)) * (focus === 1 ? 1 : 0.85)}>
-            <path d={rect(576,388,200,44)} fill="#FBF5E8" opacity={1} /><text x={590} y={420} fontFamily="Anton" fontSize={30} fill={C.inkP} letterSpacing={2}>BALI · NTT</text>
+            <g transform="translate(570,452) skewX(9) scale(1,1.35)"><P d={rect(-120,-34,240,68)} fill={C.inkP} depth={0.6} edge="#FBF5E8" /><text x={0} y={17} textAnchor="middle" fontFamily="Anton" fontSize={42} fill="#FBF5E8" letterSpacing={2}>BALI · NTT</text></g>
           </g>
           <g opacity={ease(ramp(t, 49.1, 49.7)) * (focus === 2 ? 1 : 0.85)}>
-            <path d={rect(746,368,268,44)} fill="#FBF5E8" opacity={1} /><text x={760} y={400} fontFamily="Anton" fontSize={30} fill={C.inkP} letterSpacing={2}>MALUKU · PAPUA</text>
+            <g transform="translate(765,268) skewX(9) scale(1,1.35)"><P d={rect(-165,-34,330,68)} fill={C.inkP} depth={0.6} edge="#FBF5E8" /><text x={0} y={17} textAnchor="middle" fontFamily="Anton" fontSize={42} fill="#FBF5E8" letterSpacing={2}>MALUKU · PAPUA</text></g>
           </g>
         </g>
         <LightPool x={420} y={820} rx={520} ry={220} op={0.3} />
       </g>
       <Rays x={-120} y={-80} op={0.18} t={t} />
-      <DOF t={t} seed={10} col={C.grassDk} />
+      <Fore t={t} kind="ruler" />
     </Frame>
   );
 };
@@ -527,20 +604,23 @@ export const S5: React.FC<SceneProps> = ({ t, lt }) => {
   const tx = -lt * 20 + 120;
   const rack = ease(ramp(t, 66.8, 67.6));
   return (
-    <Frame id="s5" bg={["#E6D6B6", C.cream]}>
+    <Frame id="s5" lt={lt} bg={["#E6D6B6", C.cream]}>
       <g filter="url(#pbg)">
         <g transform="translate(200,560)"><Mountain w={800} h={240} seed={51} col="#CDB898" cap={0.2} depth={0.7} /></g>
         <g transform="translate(860,560)"><Mountain w={800} h={280} seed={53} col="#BEAA88" cap={0.25} depth={0.7} /></g>
       </g>
       <Haze op={0.38} y={380} />
       <g transform={cam(s, 540, 880, tx, Math.sin(t * 0.6) * 16, sway(t, 2))}>
+        <Desk y={1270} />
         <P d={rect(60, 470, 960, 780)} fill={mix(C.sand, C.grass, 0.35)} depth={1} edge="#F6EEDC" />
         {Array.from({ length: 8 }, (_, i) => <path key={i} d={rect(60 + i * 120, 470, 120, 780)} fill={i % 2 ? "#FBF5E8" : C.inkP} opacity={0.06} />)}
         {/* China: one big block that spans five strips */}
         <g opacity={china} transform={`translate(0,${(1 - china) * -40})`} filter={rack > 0.5 ? "url(#pbg)" : undefined}>
           <P d={poly([[270, 560], [520, 520], [800, 560], [870, 650], [840, 760], [700, 800], [500, 790], [330, 740], [260, 650]])} fill={C.wit} depth={1 + china * 0.5} edge="#F3D3C6" />
-          <text x={565} y={690} textAnchor="middle" fontFamily="Anton" fontSize={64} fill="#FBF5E8" letterSpacing={3}>1 ZONA</text>
           {[0, 1, 2, 3, 4].map((k) => <rect key={k} x={290 + k * 116} y={600} width={4} height={160} fill="#FBF5E8" opacity={0.35} />)}
+        </g>
+        <g opacity={china} transform={`translate(0,${(1 - china) * -40})`}>
+          <text x={565} y={690} textAnchor="middle" fontFamily="Anton" fontSize={64} fill="#FBF5E8" stroke={C.inkP} strokeWidth={7} paintOrder="stroke" strokeLinejoin="round" letterSpacing={3}>1 ZONA</text>
         </g>
         {/* the meridian lines: straight, then bending around borders */}
         {LINE_X.map((_, i) => {
@@ -560,7 +640,7 @@ export const S5: React.FC<SceneProps> = ({ t, lt }) => {
         </g>
       </g>
       <Rays x={-120} y={-80} op={0.18} t={t} />
-      <DOF t={t} seed={13} col="#8C7356" />
+      <Fore t={t} kind="desk" />
     </Frame>
   );
 };
@@ -572,7 +652,7 @@ export const S6: React.FC<SceneProps> = ({ t, lt }) => {
   const cal = easeOut(ramp(t, 71.6, 72.3));
   const X = [220, 540, 860];
   return (
-    <Frame id="s6" bg={["#E8D7B6", C.cream]}>
+    <Frame id="s6" lt={lt} bg={["#E8D7B6", C.cream]}>
       <g filter="url(#pbg)">
         <g transform="translate(540,700)"><Mountain w={1300} h={240} seed={61} col="#CDB898" cap={0} depth={0.7} /></g>
       </g>
@@ -600,7 +680,7 @@ export const S6: React.FC<SceneProps> = ({ t, lt }) => {
         <LightPool x={460} y={980} rx={480} ry={200} op={0.3} />
       </g>
       <Rays x={-120} y={-80} op={0.18} t={t} />
-      <DOF t={t} seed={16} col={C.grassDk} />
+      <Fore t={t} kind="pages" />
     </Frame>
   );
 };
@@ -611,7 +691,7 @@ export const S7: React.FC<SceneProps> = ({ t, lt }) => {
   const merge = ease(ramp(t, 81.2, 82.6));
   const brand = easeOut(ramp(t, 85.7, 86.4)) * (1 - ease(ramp(t, 87.7, 88.2)));
   return (
-    <Frame id="s7" bg={["#E6D3AE", C.cream]}>
+    <Frame id="s7" lt={lt} bg={["#E6D3AE", C.cream]}>
       <g filter="url(#pbg)">
         <g transform="translate(200,1300)"><Mountain w={900} h={300} seed={71} col="#CBB796" cap={0} depth={0.7} /></g>
         <g transform="translate(900,1320)"><Mountain w={800} h={260} seed={73} col="#BCA988" cap={0} depth={0.7} /></g>
@@ -619,11 +699,12 @@ export const S7: React.FC<SceneProps> = ({ t, lt }) => {
       <Haze op={0.36} y={900} />
       <g transform={cam(s, 540, 860, Math.sin(t * 0.5) * 24 - lt * 4, Math.sin(t * 0.7) * 12, sway(t, 2))}>
         <Sun x={130} y={520} r={70} />
+        <Desk y={1240} col={mix(C.wood, C.sand, 0.25)} />
         <g transform={`translate(540,${lerp(760, 640, merge)}) scale(${lerp(0.95, 0.72, merge)})`}>
           <Globe id="s7" r={300} rot={60 + t * 6} tint={(i) => (i >= 6 && i <= 8 ? [C.wib, C.wita, C.wit][i - 6] : null)} />
         </g>
         <g opacity={merge}>
-          <g transform={tilt(540, 1060, 0.82)}>
+          <g transform={tilt(540, 1060, 0.9)}>
             <IndoMap lift={() => 0.25} tint={1} />
           </g>
           {[0, 1, 2].map((i) => (
@@ -639,7 +720,7 @@ export const S7: React.FC<SceneProps> = ({ t, lt }) => {
         <LightPool x={420} y={900} rx={520} ry={220} op={0.3} />
       </g>
       <Rays x={-120} y={-80} op={0.2} t={t} />
-      <DOF t={t} seed={19} col={C.grassDk} />
+      <Fore t={t} kind="meadow" />
     </Frame>
   );
 };

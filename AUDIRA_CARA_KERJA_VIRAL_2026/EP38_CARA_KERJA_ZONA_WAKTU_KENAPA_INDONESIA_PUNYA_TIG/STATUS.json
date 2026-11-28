@@ -3,8 +3,8 @@
   "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
   "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
   "createdAt": "2026-11-27T16:17:20.783Z",
-  "updatedAt": "2026-11-28T02:24:25.911Z",
-  "currentStage": "final",
+  "updatedAt": "2026-11-28T03:17:42.319Z",
+  "currentStage": "review",
   "sessionPhase": "C",
   "stages": [
     {
@@ -124,17 +124,34 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T02:40:00.829Z",
+      "notes": [
+        {
+          "at": "2026-11-28T02:40:00.829Z",
+          "text": "Acc pengguna 2026-11-28: \"Acc, render final\". Juri 3.67, durasi 91.1 s, G18c gap 13.6 LU (VO -15.9, SFX duck -29.5)."
+        },
+        {
+          "at": "2026-11-28T03:17:38.905Z",
+          "text": "FINAL_EP38_ZONA_WAKTU.mp4 1080x1920@60, 91.1s, -13.6 LUFS, TP -1.9, metadata+signature valid, outro ok. G21 diterima 3.67."
+        }
+      ],
+      "startedAt": "2026-11-28T02:40:00.829Z",
+      "doneAt": "2026-11-28T03:17:38.905Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T03:17:42.319Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform lolos validator, tayang Sel 1 Des 2026 19:00-20:40 WIB; NOTES updated; 3 scheduled review (2/4/8 Des 19:00 WIB); QUEUE + T099 [x]."
+        }
+      ],
+      "doneAt": "2026-11-28T03:17:42.319Z"
     },
     {
       "id": "review",
@@ -276,6 +293,92 @@
         "finals": [],
         "draftRounds": 0
       }
+    },
+    {
+      "at": "2026-11-28T02:40:27.932Z",
+      "doing": "Sesi C: render final Ep38Final di background (acc pengguna tercatat, G18c gap 13.6 LU)",
+      "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38",
+      "files": [
+        "FINAL_EP38_ZONA_WAKTU.mp4",
+        "NOTES.md"
+      ],
+      "next": "QA final (-14 LUFS, TP < -1, outro, metadata), lalu tahap 10 caption + validator + 3 scheduled task + QUEUE/T099 + commit",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T02:41:18.368Z",
+      "doing": "Sesi C tahap 9: acc pengguna tercatat (NOTES.md + stage final approved). Render final BELUM jalan: render-final.mjs berhenti di 2 gate. (1) memory gate: tidak ada skor juri >= 3.8 di motion memory (terbaik 3.67, G21 terima >= 3.5) -> butuh --skip-memory-gate=\"<alasan>\". (2) G13 camera gate FAIL: deadPct 11% > 5%, longestHold 2s > 1.5s, medianSpeed 0.019 < 0.04 -> butuh perbaikan rig kamera + audit:camera, atau --skip-camera-gate=\"<alasan>\". Override ditolak classifier auto mode; menunggu keputusan pengguna.",
+      "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38 [+ --skip-memory-gate / --skip-camera-gate bila pengguna setuju]",
+      "files": [
+        "NOTES.md",
+        "out/render-final.log",
+        "project/scripts/render-final.mjs"
+      ],
+      "next": "Keputusan pengguna: override 2 gate atau perbaiki kamera. Lalu render, QA (-14 LUFS, TP < -1, outro, metadata), caption 6 platform (template EP37 SOCIAL_CAPTIONS.md; jadwal Selasa 1 Des 2026 19:00 WIB, EP37 tayang Sen 30 Nov), validator, 3 scheduled task, QUEUE EP38 + T099 [x], commit.",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T03:07:12.539Z",
+      "doing": "Sesi C tahap 9: acc user \"Acc, render final\" tercatat. Camera rig diperbaiki (dolly scale+truck di scenes.tsx/Film.tsx) -> G13 lolos (parked 0, hold 0, median 0.053). User pilih \"Record score first\" lalu \"Polish lighting first\": poles lighting/material/depth/foreground per-scene (pieces.tsx, scenes.tsx, Film.tsx). Juri buta putaran 3 = 3.50, putaran 4 = 3.67 (lighting 3, material 4, depth 3, composition 3, motion 5, readability 4) — belum lolos 3.8, gate memory render-final masih blok. Lesson failed sudah dicatat.",
+      "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38",
+      "files": [
+        "project/src/ep38/scenes.tsx",
+        "project/src/ep38/pieces.tsx",
+        "project/src/ep38/Film.tsx",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/camera.json",
+        "NOTES.md"
+      ],
+      "next": "Tanya user: render final dengan --skip-memory-gate=\"G21: juri buta 4 putaran, terbaik 3.67 >= 3.5 diterima\" ATAU poles lagi (sisa kritik juri: haze beige merata, kartu datar, 45% bawah meja coklat kosong, peta S4 terpotong kanan). Setelah render: QA -14 LUFS/TP<-1/outro/metadata, captions 6 platform + validator, NOTES, 3 scheduled review, QUEUE EP38 done, T099 [x], commit file EP38.",
+      "snapshot": {
+        "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
+        "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "cara-kerja-viral-EP38",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
     }
   ],
   "session": 4,
@@ -303,20 +406,18 @@
     }
   ],
   "handover": {
-    "at": "2026-11-28T02:24:25.911Z",
-    "doing": "Sesi B selesai: style PAPERWORLD, engine Remotion 2D SVG (diorama kertas), VO Cartesia 87.91 s dikunci (202 kata), film 91.1 s (outro 2.9 s). Komposisi Ep38Preview (540x960@30) / Ep38Final (1080x1920@60) / Ep38Cover, kode project/src/ep38/ (timing.ts, scenes.tsx 7 adegan S1-S7, pieces.tsx, Film.tsx). SFX stem -28 LUFS (public/audio/sfx.wav), VO -27.5 LUFS. Draf 2 putaran juri buta: r1 3.67, r2 3.67 (L3 M4 D4 C3 Mo5 R3; self 4.17). Batas 2 putaran tercapai, terbaik 3.67 >= 3.5 -> DITERIMA langsung final, jangan poles/ganti style. Sheet draft/DRAFT_SHEET.jpg (8 frame: 1.83 diorama Sabang/Merauke 07.00->09.00; 13.67 globe 15°; 27.33 peta 1879 FLEMING 24 ZONA; 40.97 lembar WIB +7; 54.63 tiga zona SEJAK 1988; 68.3 batas berbelok INDIA +5:30; 80.13 kartu +7/+8/+9 TETAP 3; 89.7 outro). Ceilings L5 M5 D5 C5 R4 (handle 34 px), camera 5/5. Kelemahan juri tersisa (tidak dipoles): haze cream, peta terpotong tepi F3-F5, pita bukit bawah sama tiap adegan, label kecil. THEME_CHECK.md lolos. Cover: style/cover-topic.png + cover_1080x1350.png. Lesson failed dicatat. G18c BELUM diukur: render-final.mjs mengukurnya di awal (VO -27.5 vs SFX -28 stem; ducking harus memberi gap >= 12 LU).",
+    "at": "2026-11-28T03:07:12.539Z",
+    "doing": "Sesi C tahap 9: acc user \"Acc, render final\" tercatat. Camera rig diperbaiki (dolly scale+truck di scenes.tsx/Film.tsx) -> G13 lolos (parked 0, hold 0, median 0.053). User pilih \"Record score first\" lalu \"Polish lighting first\": poles lighting/material/depth/foreground per-scene (pieces.tsx, scenes.tsx, Film.tsx). Juri buta putaran 3 = 3.50, putaran 4 = 3.67 (lighting 3, material 4, depth 3, composition 3, motion 5, readability 4) — belum lolos 3.8, gate memory render-final masih blok. Lesson failed sudah dicatat.",
     "command": "cd project && npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38",
     "files": [
+      "project/src/ep38/scenes.tsx",
+      "project/src/ep38/pieces.tsx",
+      "project/src/ep38/Film.tsx",
       "draft/DRAFT_SHEET.jpg",
-      "draft/THEME_CHECK.md",
-      "draft/DRAFT_REPORT.json",
-      "style/cover-topic.png",
-      "project/scripts/render-final.mjs",
-      "docs/SCRIPT.md",
-      "research/SOURCE_REGISTER.md",
+      "draft/camera.json",
       "NOTES.md"
     ],
-    "next": "Sesi C tahap 9: buka dengan contact sheet draft/DRAFT_SHEET.jpg, skor juri terbaik 3.67 (2 putaran), durasi 91.1 s (VO 87.91 s), hasil G18c, lalu tunggu acc pengguna (update stage final approved:true setelah acc). Perintah render final (cwd project/): npm run render:final -- --comp=Ep38Final --out=../FINAL_EP38_ZONA_WAKTU.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga\" --slug=zona-waktu --ep=EP38. Bila G18c gagal (gap < 12 LU), turunkan SFX dulu (npm run sfx) sebelum render. Lalu QA (-14 LUFS, TP < -1 dBFS, outro AUDIRA, metadata), tahap 10 caption 6 platform + jadwal + label AI (validator), 3 scheduled task review. Setelah final: tandai baris EP38 selesai di AUDIRA_CARA_KERJA_VIRAL_2026/QUEUE_EP36-40.md dan tandai T099 [x] di F:/AUDIRA-ALL-SKILL/channel-topics/audira-explained/topics.md. Rule 15: tanpa wajah/logo/landmark nyata, angka layar cocok source register. Commit hanya file EP38.",
+    "next": "Tanya user: render final dengan --skip-memory-gate=\"G21: juri buta 4 putaran, terbaik 3.67 >= 3.5 diterima\" ATAU poles lagi (sisa kritik juri: haze beige merata, kartu datar, 45% bawah meja coklat kosong, peta S4 terpotong kanan). Setelah render: QA -14 LUFS/TP<-1/outro/metadata, captions 6 platform + validator, NOTES, 3 scheduled review, QUEUE EP38 done, T099 [x], commit file EP38.",
     "snapshot": {
       "episode": "EP38_CARA_KERJA_ZONA_WAKTU_KENAPA_INDONESIA_PUNYA_TIG",
       "topic": "Cara Kerja Zona Waktu: Kenapa Indonesia Punya Tiga",
@@ -325,8 +426,8 @@
       "currentStage": "final",
       "gates": {
         "final": {
-          "approved": false,
-          "status": "pending"
+          "approved": true,
+          "status": "in_progress"
         }
       },
       "voPath": null,

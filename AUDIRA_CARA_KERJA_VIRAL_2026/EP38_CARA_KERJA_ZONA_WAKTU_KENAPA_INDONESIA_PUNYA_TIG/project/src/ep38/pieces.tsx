@@ -32,40 +32,50 @@ export const mix = (hex: string, to: string, k: number) => {
   return "#" + a.map((v, i) => Math.round(v + (b[i] - v) * k).toString(16).padStart(2, "0")).join("");
 };
 
-export const SHADOW = "rgba(38,28,62,.34)";
-export const CONTACT = "rgba(30,20,50,.30)";
+export const SHADOW = "rgba(44,24,14,.50)";
+export const CONTACT = "rgba(34,18,10,.46)";
 
 export const PaperDefs: React.FC = () => (
   <defs>
-    <filter id="pshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="7" /></filter>
-    <filter id="pcontact" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.5" /></filter>
+    <filter id="pshadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8" /></filter>
+    <filter id="pcontact" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="2.2" /></filter>
     <filter id="psoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22" /></filter>
     <filter id="pglow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="14" /></filter>
     <linearGradient id="plight" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stopColor="#FFF4DC" stopOpacity="0.5" />
-      <stop offset="0.45" stopColor="#fff" stopOpacity="0" />
-      <stop offset="1" stopColor="#1A1030" stopOpacity="0.36" />
+      <stop offset="0" stopColor="#FFE9BE" stopOpacity="0.55" />
+      <stop offset="0.42" stopColor="#fff" stopOpacity="0" />
+      <stop offset="1" stopColor="#2A1408" stopOpacity="0.42" />
     </linearGradient>
+    {/* cardstock fibre: one noise tile, reused as a pattern fill on every paper face */}
+    <filter id="pgrainf" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9 0.22" numOctaves={3} seed={11} />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.30  0 0 0 0 0.20  0 0 0 0 0.12  0 0 0 1.4 -0.62" />
+    </filter>
+    <pattern id="pgrain" width={260} height={260} patternUnits="userSpaceOnUse">
+      <rect width={260} height={260} filter="url(#pgrainf)" />
+    </pattern>
   </defs>
 );
 
-/** One paper card: long cast shadow + contact shadow + cut edge + face + light gradient + lit rim. */
+/** One paper card: long cast shadow + contact shadow + cut edge + face + fibre + light gradient + lit rim / shade rim. */
 export const P: React.FC<{ d: string; fill: string; edge?: string; depth?: number; light?: boolean; noShadow?: boolean; opacity?: number }> = ({ d, fill, edge, depth = 1, light = true, noShadow, opacity }) => (
   <g opacity={opacity}>
-    {noShadow ? null : <path d={d} fill={SHADOW} transform={`translate(${44 * depth},${56 * depth})`} filter="url(#pshadow)" />}
-    {noShadow ? null : <path d={d} fill={CONTACT} transform={`translate(${6 * depth},${8 * depth})`} filter="url(#pcontact)" />}
-    <path d={d} fill={edge ?? mix(fill, "#ffffff", 0.5)} transform={`translate(${3 * depth},${4 * depth})`} />
+    {noShadow ? null : <path d={d} fill={SHADOW} transform={`translate(${30 * depth + 10},${40 * depth + 12})`} filter="url(#pshadow)" />}
+    {noShadow ? null : <path d={d} fill={CONTACT} transform={`translate(${6 * depth + 2},${8 * depth + 3})`} filter="url(#pcontact)" />}
+    <path d={d} fill={edge ?? mix(fill, "#ffffff", 0.5)} transform={`translate(${3 * depth + 1.5},${4 * depth + 2})`} />
     <path d={d} fill={fill} />
+    <path d={d} fill="url(#pgrain)" opacity={0.55} />
     {light ? <path d={d} fill="url(#plight)" /> : null}
-    {light ? <path d={d} fill="none" stroke="#FFF6E2" strokeOpacity={0.75} strokeWidth={2.6} transform="translate(-1.4,-1.8)" /> : null}
+    {light ? <path d={d} fill="none" stroke="#3A1E0E" strokeOpacity={0.28} strokeWidth={2.4} transform="translate(1.2,1.6)" /> : null}
+    {light ? <path d={d} fill="none" stroke="#FFF3DA" strokeOpacity={0.85} strokeWidth={2.6} transform="translate(-1.4,-1.8)" /> : null}
   </g>
 );
 
 /** Composite paper object: draw(null) = real colours, draw(color) = everything in that colour (shadow pass). */
 export const Layered: React.FC<{ draw: (c: string | null) => React.ReactNode; depth?: number }> = ({ draw, depth = 1 }) => (
   <g>
-    <g transform={`translate(${38 * depth},${50 * depth})`} filter="url(#pshadow)">{draw(SHADOW)}</g>
-    <g transform={`translate(${5 * depth},${7 * depth})`} filter="url(#pcontact)">{draw(CONTACT)}</g>
+    <g transform={`translate(${30 * depth + 10},${40 * depth + 12})`} filter="url(#pshadow)">{draw(SHADOW)}</g>
+    <g transform={`translate(${5 * depth + 2},${7 * depth + 3})`} filter="url(#pcontact)">{draw(CONTACT)}</g>
     <g transform={`translate(${2.5 * depth},${3.5 * depth})`} opacity={0.6}>{draw("#FFF6E6")}</g>
     {draw(null)}
   </g>
