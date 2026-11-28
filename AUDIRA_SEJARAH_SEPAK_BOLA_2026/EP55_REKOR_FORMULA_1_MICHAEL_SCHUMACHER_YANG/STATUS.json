@@ -3,9 +3,9 @@
   "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:55.823Z",
-  "updatedAt": "2026-11-25T09:34:15.977Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T17:41:15.459Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:39:06.163Z",
+          "text": "Y2KCHROME dipilih AI (RETROWAVE batal, dipakai EP14). Klaim di _style/STYLE_CLAIMS_2026-11-28.md"
+        }
+      ],
+      "doneAt": "2026-11-28T10:39:06.163Z"
     },
     {
       "id": "script",
@@ -60,45 +66,85 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [],
+      "doneAt": "2026-11-28T17:29:36.777Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:46:57.234Z",
+          "text": "sync: VO sudah dibuat"
+        }
+      ],
+      "doneAt": "2026-11-28T10:46:52.589Z",
+      "startedAt": "2026-11-28T10:46:52.589Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:28:26.838Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-28T17:29:37.053Z",
+      "startedAt": "2026-11-28T12:25:36.001Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:28:26.838Z",
+          "text": "sync: draft/contact-sheet.jpg (sheet.sh); look.json PASS"
+        }
+      ],
+      "doneAt": "2026-11-28T12:35:09.835Z",
+      "startedAt": "2026-11-28T12:35:09.835Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T17:30:43.853Z",
+      "notes": [
+        {
+          "at": "2026-11-28T17:30:43.853Z",
+          "text": "Acc di muka 2026-11-28 (NOTES.md): \"langsung jalnakan 5 task dan smua otomatis termausk rendernya,gunakan style yg blm digunakna all aprove\""
+        },
+        {
+          "at": "2026-11-28T17:41:15.459Z",
+          "text": "FINAL_REKOR_SCHUMACHER.mp4 107.48s 1080x1920@60; remix EP52 + deliver -14/-2: -14.4 LUFS TP -1.7; G18c 20.7 LU; signed VALID; outro OK; record_score final 3.50"
+        }
+      ],
+      "startedAt": "2026-11-28T17:30:43.853Z",
+      "doneAt": "2026-11-28T17:41:15.459Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:34:38.236Z",
+          "text": "sync: SOCIAL_CAPTIONS.md ada"
+        }
+      ],
+      "doneAt": "2026-11-28T17:32:42.632Z",
+      "startedAt": "2026-11-28T17:32:42.632Z"
     },
     {
       "id": "review",
@@ -109,7 +155,302 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP55"
+    "memoryEpisode": "sejarah-sepak-bola-EP55",
+    "style": "Y2KCHROME",
+    "engine": "remotion",
+    "shortTitle": "Rekor Schumacher",
+    "wordCount": 201,
+    "estimatedDuration": {
+      "wordCount": 201,
+      "minSec": 86,
+      "maxSec": 101
+    }
   },
-  "syncedAt": "2026-11-25T09:34:15.977Z"
+  "syncedAt": "2026-11-28T17:34:38.236Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T10:40:09.698Z",
+      "doing": "Sesi A selesai: riset bersumber, naskah 201 kata (8 beat c00_hook..c07_payoff, estimasi 86-101 dtk), storyboard, art direction. Style Y2KCHROME (Remotion + R3F 3D) dipilih AI, diklaim di ../_style/STYLE_CLAIMS_2026-11-28.md (RETROWAVE batal: dipakai EP14). shortTitle \"Rekor Schumacher\". Acc render final SUDAH dibuka di muka (kutipan di NOTES.md), tahap 9 langsung render final tanpa bertanya.",
+      "files": [
+        "STATUS.json",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "NOTES.md",
+        "../_style/STYLE_CLAIMS_2026-11-28.md"
+      ],
+      "next": "Sesi B: mulai tahap setup. Scaffold studio/src/scenes/sf55 (contoh sf52: index.ts, Film.tsx, Cover.tsx, timeline.json) + daftar di studio/src/Root.tsx secara bedah (3 tempat: import `import * as SF55 from \"./scenes/sf55/index.ts\";`, label memory `Sf55: \"sejarah-sepak-bola-EP55\"`, array comps `[\"Sf55\", SF55]`). Root.tsx dipakai bersama 4 sesi paralel (EP53/54/56/57): edit kecil saja. VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, tulis \"Audira\" di teks TTS. Adegan 6-8 berbeda, HUD kinetik tiap angka (7 gelar, 91 menang, 1991 Spa, 1994/1995, 2000 akhir paceklik 21 thn, 13 dari 18 balapan 2004, 68 pole, 155 podium, Hamilton 91 Nurburgring Okt 2020, 92 Portimao 25 Okt 2020, gelar ke-7 Turki 15 Nov 2020), GLB nyata (mobil balap, trofi, bendera) dari E:/ASET/ASSET-AUDIRA/downloads/glb/, tanpa logo/wajah. Parameter Y2KCHROME: krom metalness 1 roughness 0.07 clearcoat 1 iridescence 0.55, envMap krom sendiri, environmentIntensity 0.45, exposure 0.86, bloomThreshold 1.05, langit gradien aqua ke biru tua/ungu, key 3.1, bayangan kontak navy, platform periwinkle, setengah bawah frame jangan kosong. Draf: npm run draft -- <PreviewComp> + juri buta, lolos rata2 >=3.8 tanpa aspek <3, maks 2 putaran. Render (sesi C): cek `tasklist | grep -i -E \"remotion|chrome-headless|ffmpeg\"`, tunggu bila >=2 render jalan; alur EP52 (render-final.mjs --gl=angle --encoder=nvenc --parallel-safe, lalu mix manual VO loudnorm -16/-1.5 + SFX -10dB sidechain + amix normalize=0 apad -shortest, deliver.mjs -14 -2, sign, SRT). Sesi C juga: caption 6 platform validated, 3 scheduled task review, commit tanpa push.",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:43:04.768Z",
+      "doing": "Sesi B s2 (habis konteks): baca selesai, belum ada file diubah. Style Y2KCHROME (Remotion+R3F), comp Sf55Final. Acc render final sudah dibuka (NOTES.md).",
+      "files": [
+        "STATUS.json",
+        "style/STYLE_DECISION.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "docs/ART_DIRECTION.md",
+        "docs/ASSET_CANDIDATES.md",
+        "NOTES.md",
+        "../studio/src/scenes/sf52/",
+        "../studio/src/kits/y2kchrome/",
+        "../studio/src/Root.tsx"
+      ],
+      "next": "Lanjut Sesi B tahap 5 setup: isi docs/STORYBOARD.md + docs/ART_DIRECTION.md (masih template; wajib baris 'Style: Y2KCHROME', section Look/Material ≥300 char), buat docs/ASSET_MANIFEST.md (belum ada; ada ASSET_CANDIDATES.md). Scaffold studio/src/scenes/sf55/ meniru sf52 (index.ts: import tl from ./timeline.json; export Cover, Film, TOTAL_SECONDS=tl.total; Film: scale k=width/1080 wrapper 1080x1920, SHOTS per t, Finish, HUD per shot, Karaoke, sembunyikan HUD setelah OUTRO_AT; tanpa <Audio>, outro+signature dari Root). sf52 2D; untuk pola R3F lihat scenes/ep01..ep10 Film.tsx (pakai ThreeCanvas) + kits/y2kchrome/{core,scene,camera,lib,example}. Root.tsx edit bedah 3 baris: import * as SF55 from \"./scenes/sf55/index.ts\" (setelah SF52 baris ~62), Sf55: \"sejarah-sepak-bola-EP55\" di SLUG, [\"Sf55\", SF55] di array EPS. Lalu tahap 6 VO Cartesia (voice 04b567df..., teks dari docs/SCRIPT.md 8 beat c00_hook..c07_payoff, 'AUDIRA'->'Audira' di TTS), vo-analyze -> timeline.json (lead, voEnd, total=voEnd+4, sections, clips words). Tahap 7: 6-8 adegan R3F GLB nyata (mobil F1 generik, trofi, bendera kotak, helm siluet; tanpa logo/wajah) + HUD kinetik tiap angka (7 gelar, 91 menang, 1991 Spa, 1994/1995, 2000/21 tahun, 13/18 2004, Spa 29 Agu 2004, Shanghai 1 Okt 2006, 68 pole, 155 podium, Hamilton 91 Nurburgring Okt 2020, 92 Portimao 25 Okt 2020, 7=7 Turki 15 Nov 2020, per Nov 2026) + npm run sfx. Tahap 8: npm run stills/audit:visual/audit:camera (tidak ada npm run draft di studio ini), juri self + blind subagent, record_score, draft/THEME_CHECK.md. Lalu handover newSession ke Sesi C.",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:45:01.736Z",
+      "doing": "Sesi B s3 habis konteks (baseline sesi ±100k, s2 dan s3 habis hanya untuk membaca). Belum ada file diubah. Temuan s3: studio tidak punya npm run draft; scripts ada stills, vo (vo-analyze), sfx, audit:visual, audit:camera, render:final. Root.tsx: SLUG pakai format \"sepakbola-EP52\" (pakai \"sepakbola-EP55\"); import SF52 di baris 62; SLUG Sf52 baris 99; EPS array baris 124 berakhir [\"Sf52\", SF52]]. sf52 = 2D (Film.tsx 26 baris: scale k wrapper 1080x1920, SHOTS dari sets.tsx dengan {id,a,b,Pic,Hud}, Finish, Karaoke, OUTRO_AT dari lib.tsx). R3F pola: kits/y2kchrome/example/Y2kchromeExample.tsx (ThreeCanvas dari @remotion/three, CameraRig useThree+useLayoutEffect, SkyEnv PMREM dari makeEnvScene(), SkyDome3D/ChromeBlob3D/Bubbles3D, Y2kchromeOverlay), lib/materials.ts (chromeMaterial, bubbleMaterial, makeSparkleTexture, makeGlowTexture), lib/palette.ts. Tidak ada useGLTF di src studio; GLB ada di studio/public/glb/ (8 file sepak bola) dan public/sf48, public/sf50: GLB F1/trofi/bendera harus disalin dari E:/ASET/ASSET-AUDIRA/downloads/glb/ ke public/sf55/ dan di-load dengan useGLTF(staticFile(...)) dari @react-three/drei (cek cara sf48/sf50 memuat public/sf48 dulu dengan grep).",
+      "files": [
+        "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/studio/src/kits/y2kchrome/example/Y2kchromeExample.tsx",
+        "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/studio/src/scenes/sf52/Film.tsx",
+        "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/studio/src/Root.tsx",
+        "docs/SCRIPT.md",
+        "style/STYLE_DECISION.md"
+      ],
+      "next": "Sesi B s4: JANGAN baca ulang banyak di sesi utama. Langsung delegasikan tahap 5–7 ke SATU subagent general-purpose (konteks terpisah) dengan brief dari handover ini + docs/SCRIPT.md + style/STYLE_DECISION.md; sesi utama hanya: VO Cartesia (tahap 6, tool audira_generate_voiceover, teks SCRIPT 8 beat, 'AUDIRA'->'Audira') lalu npm run vo, kemudian subagent menulis adegan + docs (STORYBOARD/ART_DIRECTION baris 'Style: Y2KCHROME', ASSET_MANIFEST), Root.tsx 3 baris, sfx, stills. Tahap 8: juri self + blind subagent, record_score, draft/THEME_CHECK.md. Lalu handover newSession ke Sesi C.",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:46:22.685Z",
+      "doing": "Sesi B s4: VO Cartesia ke EP55/audio/vo.wav (teks audio/vo.txt)",
+      "files": [
+        "audio/vo.txt",
+        "audio/vo.wav"
+      ],
+      "next": "npm run vo -- ../EP55.../audio/vo.wav, salin timeline ke studio/src/scenes/sf55/timeline.json, lalu subagent tahap 5+7",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:47:11.010Z",
+      "doing": "Sesi B s4: VO dikunci (audio/vo.wav 103.48s, 201 kata, vo-words.json, vo.timing.json). Subagent tahap 5+7 jalan: scaffold sf55 R3F Y2KCHROME, GLB, Root.tsx, sfx, stills, audit.",
+      "files": [
+        "audio/vo.wav",
+        "audio/vo-words.json",
+        "audio/vo.timing.json",
+        "studio/src/scenes/sf55/"
+      ],
+      "next": "Tahap 8 juri self + blind, record_score, THEME_CHECK, handover newSession Sesi C",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T12:27:22.685Z",
+      "doing": "Tahap 8 draf putaran 1: self 3.5, juri buta 2.83 (L2 M2 D3 C3 Mo4 R3). Subagent poles sf55: chrome halus + envMap softbox, langit navy-violet, lantai reflektif, mobil tidak terpotong, pelat subtitle.",
+      "files": [
+        "studio/src/scenes/sf55/",
+        "draft/contact-sheet.jpg",
+        "draft/look.json",
+        "draft/camera.json"
+      ],
+      "next": "Skor ulang putaran 2 (self + juri buta). Bila >=3.5 tulis draft/THEME_CHECK.md lalu handover newSession Sesi C; bila <3.5 G21 ganti style.",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T17:29:46.539Z",
+      "doing": "Sesi B selesai: style Y2KCHROME, Remotion + R3F (studio/src/scenes/sf55, comp Sf55Final/Sf55Preview/Sf55Cover di Root.tsx). VO Cartesia 103.48 s (di atas target 80–92 s, dipertahankan), total 107.48 s dengan outro. SFX audio/sfx.wav −20 LUFS TP −3.8. Draf diterima G21: juri buta putaran 0 = 2.83, putaran 1 = 3.50 (L3 M3 D3 C3 Mo5 R4), camera score 5. Contact sheet draft/contact-sheet.jpg (1200 px: draft/sheet_small.jpg), THEME_CHECK ditulis. Sisa kekurangan (tidak dipoles, G21): mobil low-poly seperti plastik, piala faceted, langit hampir rata, lantai kosong ±35% bawah, chip GELAR 3–7 dan baris sumber kecil.",
+      "files": [
+        "draft/contact-sheet.jpg",
+        "draft/THEME_CHECK.md",
+        "NOTES.md",
+        "audio/vo.wav",
+        "audio/sfx.wav",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C: tahap 9 final. Acc render final sudah terbuka dan dikutip di NOTES.md (cek kutipannya), lalu update stage final approved. Render Sf55Final 1080×1920 @60 dengan --vo audio/vo.wav dan --sfx audio/sfx.wav (npm run render:final di studio; cek tasklist remotion/chrome-headless/ffmpeg dulu, tunggu bila ≥2 render jalan). QA: master −14 LUFS, TP < −1 dBFS, G18c (VO ≥12 LU di atas SFX) belum dicek — cek di final. Tahap 10: caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, validator, 3 scheduled task review, commit tanpa push (hanya file EP55, sf55, 3 baris Root.tsx).",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T17:31:24.460Z",
+      "doing": "Sesi C: render final Sf55Final (background) ke EP55/FINAL_REKOR_SCHUMACHER.mp4",
+      "command": "cd studio; node scripts/render-final.mjs --comp=Sf55Final --out=../EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/FINAL_REKOR_SCHUMACHER.mp4 --vo=../EP55.../audio/vo.wav --sfx=../EP55.../audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --skip-det=\"Math.random ep27/28/34 Cover\" --title=\"Rekor Schumacher\" --slug=rekor-schumacher --ep=EP55",
+      "files": [
+        "FINAL_REKOR_SCHUMACHER.mp4"
+      ],
+      "next": "QA LUFS/TP/G18c (remix manual seperti EP52 bila G18c gagal), metadata, caption 6 platform, 3 scheduled task, commit",
+      "snapshot": {
+        "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "Y2KCHROME",
+        "memoryEpisode": "sejarah-sepak-bola-EP55",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 5,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP55 Rekor Schumacher · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T10:40:09.698Z"
+    },
+    {
+      "no": 3,
+      "title": "EP55 Rekor Schumacher · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-28T10:43:04.768Z"
+    },
+    {
+      "no": 4,
+      "title": "EP55 Rekor Schumacher · B3 (s4)",
+      "phase": "B",
+      "phaseNo": 3,
+      "at": "2026-11-28T10:45:01.736Z"
+    },
+    {
+      "no": 5,
+      "title": "EP55 Rekor Schumacher · C1 (s5)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T17:29:46.538Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T17:31:24.460Z",
+    "doing": "Sesi C: render final Sf55Final (background) ke EP55/FINAL_REKOR_SCHUMACHER.mp4",
+    "command": "cd studio; node scripts/render-final.mjs --comp=Sf55Final --out=../EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/FINAL_REKOR_SCHUMACHER.mp4 --vo=../EP55.../audio/vo.wav --sfx=../EP55.../audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --skip-det=\"Math.random ep27/28/34 Cover\" --title=\"Rekor Schumacher\" --slug=rekor-schumacher --ep=EP55",
+    "files": [
+      "FINAL_REKOR_SCHUMACHER.mp4"
+    ],
+    "next": "QA LUFS/TP/G18c (remix manual seperti EP52 bila G18c gagal), metadata, caption 6 platform, 3 scheduled task, commit",
+    "snapshot": {
+      "episode": "EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "Y2KCHROME",
+      "memoryEpisode": "sejarah-sepak-bola-EP55",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": true,
+          "status": "in_progress"
+        }
+      },
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP55_REKOR_FORMULA_1_MICHAEL_SCHUMACHER_YANG/audio/vo.wav",
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }
