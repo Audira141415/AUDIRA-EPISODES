@@ -3,9 +3,9 @@
   "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:50.818Z",
-  "updatedAt": "2026-11-25T09:34:11.172Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T09:22:50.852Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,19 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:08:24.630Z",
+          "text": "sync: STYLE_DECISION.md ada"
+        },
+        {
+          "at": "2026-11-27T03:10:39.413Z",
+          "text": "FELTCRAFT 3D (Remotion+R3F hybrid), dipilih AI tanpa acc: kamar flanel Kopi, gelembung mimpi wol. Alt ditolak ANATOMIX (juri 3.17/3.67), DREAMCORE (juri 2.67, terlalu ganjil untuk anak). Preflight lolos tanpa blocker. Cover topik dirender di Sesi B (guard fase A)."
+        }
+      ],
+      "doneAt": "2026-11-27T03:10:39.413Z",
+      "startedAt": "2026-11-27T03:08:10.942Z"
     },
     {
       "id": "script",
@@ -60,45 +71,100 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:17:05.554Z",
+          "text": "project/ dari starter (kit feltcraft di src/kits/feltcraft), node_modules junction ke EP05; check-env Ready, smoke render OK."
+        }
+      ],
+      "doneAt": "2026-11-27T03:17:05.554Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:19:42.508Z",
+          "text": "VO Cartesia 78.72 s, 200 kata, project/public/audio/vo.wav + vo-words.json + vo.timing.json. Cut: S1 0, S2 6.8, S3 17.6, S4 25.3, S5 34.6, S6 44.6, S7 57.5, S8 65.3, S9 73.1, outro 78.8–81.6 (film 81.6 s)."
+        }
+      ],
+      "doneAt": "2026-11-27T03:19:42.508Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-27T03:19:18.631Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-27T03:22:58.505Z",
+          "text": "Kode adegan BELUM ditulis (sync salah tandai done). Rencana lengkap: project/src/episodes/mimpi/PLAN.md; timeline.ts sudah ada."
+        },
+        {
+          "at": "2026-11-27T03:23:35.729Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-28T08:33:30.504Z",
+          "text": "SHOTLIST, sfx.wav (-26 LUFS), cover-topic, Blender journal.blend siap; polish 2 putaran"
+        }
+      ],
+      "doneAt": "2026-11-28T08:33:30.504Z",
+      "startedAt": "2026-11-27T03:15:47.795Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T08:32:36.027Z",
+          "text": "sync: look.json PASS"
+        }
+      ],
+      "doneAt": "2026-11-28T08:31:13.690Z",
+      "startedAt": "2026-11-28T08:31:13.690Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T08:35:34.217Z",
+      "notes": [
+        {
+          "at": "2026-11-28T08:35:34.217Z",
+          "text": "Acc pengguna 2026-11-28: \"Acc, render final\" (draf 3.83, 81.6s, G18c 13.0 LU)"
+        },
+        {
+          "at": "2026-11-28T09:22:21.235Z",
+          "text": "FINAL out/FINAL_EP12_LUPA_MIMPI.mp4 81.62s 1080x1920@60, -13.6 LUFS TP -1.9 dBFS, G18c 12.5 LU, outro OK, metadata+Ed25519 VALID+C2PA. Override: kamera G13 (median 0.037, acc user), channel (template news comp)."
+        }
+      ],
+      "startedAt": "2026-11-28T08:35:34.217Z",
+      "doneAt": "2026-11-28T09:22:21.235Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T09:22:50.852Z",
+          "text": "SOCIAL_CAPTIONS.md validated (6 platform, jadwal Rab 2 Des 19:00–20:40 WIB, label AI), NOTES.md, 3 scheduled review task (24h/72h/7d), tag sains-ep12-final."
+        }
+      ],
+      "doneAt": "2026-11-28T09:22:50.852Z"
     },
     {
       "id": "review",
@@ -109,7 +175,290 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP12"
+    "memoryEpisode": "sains-anak-EP12",
+    "style": "FELTCRAFT",
+    "engine": "remotion",
+    "shortTitle": "Lupa Mimpi",
+    "tier": "hybrid"
   },
-  "syncedAt": "2026-11-25T09:34:11.172Z"
+  "syncedAt": "2026-11-28T08:32:36.027Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-27T03:02:52.477Z",
+      "doing": "Orkestrator: episode dipilih untuk batch 5 short SAINS (EP12-16), riset sudah ada",
+      "next": "Sesi A: tahap 0 preflight, 1 baca aturan, 3 style+cover, 4 naskah+storyboard+manifest",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:10:51.336Z",
+      "doing": "Sesi A selesai: preflight lolos (no blocker); style FELTCRAFT, engine Remotion + R3F 3D tier hybrid (diorama flanel kit: Kopi si rubah wol bertopi tidur sebagai pemimpi, gelembung mimpi wol yang terurai jadi benang = lupa; props GLB jam dinding/meja/rak/buku/lampu dibungkus felt). Alt ditolak ANATOMIX, DREAMCORE. Naskah final 200 kata (~80–86 dtk), 9 scene S1 Hook kamar → S2 otak berlaci ±2 MENIT → S3 kota malam REM+NREM → S4 jendela berembun SLEEP INERTIA → S5 kasur kembar 18 vs 18 → S6 tikus hipotalamus 2019 BELUM TERBUKTI → S7 pamidangan 1983 Crick & Mitchison DUGAAN → S8 payoff buku mimpi AUDIRA (1 DIAM 2 PEJAM 3 TULIS) → S9 outro loop. Cover topik BELUM dirender (guard fase A) — render di Sesi B dari frame hook. Finish DOCUMENTARY_WARM exp 0.82 env 0.25 ao, tanpa hdri. Malam = backdrop biru-ungu menengah #7B78C4, bukan navy. Kopi di atas y 1235 (pita karaoke). Gold referensi: F:/AUDIRA-SKILL-MOTION/kits/feltcraft/gold/sains-anak-EP02/. Render paralel dengan EP13–16: pakai --parallel-safe. Channel SAINS @AudiraSains, AudiraOutro code=SAINS, AudiraSignature seed sains-anak-EP12. Jangan commit git.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md (teks VO saja)",
+        "docs/ART_DIRECTION.md (bila perlu palet/cahaya)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold project/ dari starter + kit FELTCRAFT, check-env, smoke), lalu VO Cartesia (teks VO docs/SCRIPT.md, tulis \"Audira\"), cover topik, animasi 9 scene + SFX, draf contact sheet + juri buta (maks 2 putaran).",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:23:09.562Z",
+      "doing": "Sesi B bagian 1 (s3) selesai di batas token: tahap 5 (project/ dari starter, kit feltcraft di src/kits/feltcraft, node_modules = junction ke EP05/project/node_modules, SERIES.json starter dihapus, npm run channel → SAINS @AudiraSains, check-env Ready, smoke OK) dan tahap 6 (VO Cartesia 78.72 s, 200 kata, public/audio/vo.wav + vo-words.json + vo.timing.json; cut S1 0 · S2 6.8 · S3 17.6 · S4 25.3 · S5 34.6 · S6 44.6 · S7 57.5 · S8 65.3 · S9 73.1 · outro card 78.7–81.6, film 81.6 s). Tahap 7 baru mulai: src/episodes/mimpi/timeline.ts sudah ada; rencana kode lengkap di src/episodes/mimpi/PLAN.md.",
+      "files": [
+        "project/src/episodes/mimpi/PLAN.md",
+        "project/src/episodes/mimpi/timeline.ts",
+        "project/public/audio/vo-words.json",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md"
+      ],
+      "next": "Sesi B lanjutan (B2): tahap 7 — tulis parts.tsx, scenes.tsx, Hud.tsx, MimpiFilm.tsx + daftarkan MimpiPreview/MimpiFinal di Root.tsx mengikuti PLAN.md (pola EP11 dna/), typecheck, still per beat, cover topik style/cover-topic.png dari frame hook, docs/SHOTLIST.md + npm run sfx (G18c ≥12 LU); lalu tahap 8 contact sheet + draft/THEME_CHECK.md + audit:visual + juri buta (maks 2 putaran). Di akhir B: handover newSession → Sesi C.",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "animation",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-27T03:26:21.551Z",
+      "doing": "Sesi B2 (s4) tahap 7: menulis kode episode src/episodes/mimpi (felt.tsx disalin dari EP14 memori/felt.tsx + diperluas: Fox bertopi/mata pejam/earScale; parts.tsx, scenes.tsx, Hud.tsx, MimpiFilm.tsx, Root.tsx)",
+      "files": [
+        "project/src/episodes/mimpi/felt.tsx",
+        "project/src/episodes/mimpi/parts.tsx",
+        "project/src/episodes/mimpi/scenes.tsx",
+        "project/src/episodes/mimpi/Hud.tsx",
+        "project/src/episodes/mimpi/MimpiFilm.tsx",
+        "project/src/Root.tsx"
+      ],
+      "next": "typecheck → stills 9 beat (MimpiPreview) → poles → cover-topic.png → SHOTLIST + sfx + G18c → tahap 8",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T04:57:43.642Z",
+      "doing": "Batch 5 short SAINS_ANAK (2026-11-28): pengguna minta selesaikan sampai final, tambah hero shot Blender",
+      "next": "Sesi B lanjutan tahap 7–8 + hero shot Blender (maks 2, blender/shots.json), lalu sesi C",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T05:00:32.015Z",
+      "doing": "Sesi B s5: kode adegan EP12 BELUM ADA selain src/episodes/mimpi/felt.tsx (materi/parts flanel, 575 baris) + timeline.ts. Subagent menulis MimpiFilm.tsx, scenes.tsx, Hud.tsx, daftar MimpiPreview/MimpiFinal di Root.tsx (pola EP11 dna/), mengikuti PLAN.md.",
+      "files": [
+        "project/src/episodes/mimpi/PLAN.md",
+        "project/src/episodes/mimpi/felt.tsx",
+        "project/src/episodes/mimpi/timeline.ts",
+        "project/src/Root.tsx"
+      ],
+      "next": "typecheck → stills 9 beat MimpiPreview → poles → hero shot Blender (maks 2, blender/shots.json, BlenderPlate) → cover-topic.png → SHOTLIST + npm run sfx + G18c → npm run draft -- MimpiPreview + juri blind record_score",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T08:33:41.123Z",
+      "doing": "Sesi B selesai. Style FELTCRAFT, Remotion + R3F (komposisi MimpiPreview/MimpiFinal, project/src/episodes/mimpi/). VO dikunci 78.72s, film 81.6s (outro 78.72–81.6). SFX project/public/audio/sfx.wav 81.6s -26 LUFS. G18c manual LOLOS: VO -16.3 LUFS vs SFX ducked -29.3 = gap 13.0 LU (>=12). Draf juri buta: putaran 1 3.67, putaran 2 3.83 LOLOS (lighting 4, material 4, depth 4, composition 3, motion 5, readability 3); contact sheet terbaik draft/DRAFT_SHEET.jpg (putaran 2), THEME_CHECK.md 8 baris semua ya. Catatan juri sisa (opsional, bukan blocker): lantai bawah kosong, boneka kedua terpotong kanan di adegan dua ranjang 34.6-44.6, papan hijau di atas felt hijau kontras rendah, F6 ram sulam metafora lemah tanpa suara, @AudiraSains 34px (AudiraOutro tanpa prop font size). Blender hero shot \"journal\" (blender/journal.blend, shots.json, 65.3s 3.3s, cycles 96, opaque) sudah dibangun dan disetujui, render sequence headless npm run blender:render BARU setelah acc tahap 9 (bridge dipakai bersama: buka .blend sendiri, pakai path absolut). Cover style/cover-topic.png ada.",
+      "files": [
+        "STATUS.json (audira_episode_status get)",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/DRAFT_REPORT.json",
+        "blender/shots.json",
+        "docs/SCRIPT.md (hanya tahap 10)",
+        "research/SOURCE_REGISTER.md (hanya tahap 10)"
+      ],
+      "next": "Sesi C tahap 9: tampilkan ke pengguna contact sheet draft/DRAFT_SHEET.jpg + skor juri 3.83 + durasi 81.6s + G18c gap 13.0 LU, tunggu acc. Setelah acc: update stage final approved true → npm run blender:render (shot journal) → di project/: npm run render:final -- --comp=MimpiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav → QA (-14 LUFS, TP < -1) → tahap 10 caption 6 platform + jadwal + label AI + 3 scheduled task review.",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T08:36:05.339Z",
+      "doing": "Sesi C: acc tahap 9 tercatat. Render Blender journal (99 frame cycles 96) lalu render:final MimpiFinal",
+      "command": "cd project && npm run blender:render ; npm run render:final -- --comp=MimpiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --log=error",
+      "files": [
+        "project/public/blender/journal/",
+        "FINAL*.mp4"
+      ],
+      "next": "QA -14 LUFS TP<-1, outro; tahap 10 caption 6 platform + jadwal + label AI + 3 scheduled task; tag + commit",
+      "snapshot": {
+        "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "FELTCRAFT",
+        "memoryEpisode": "sains-anak-EP12",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 6,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP12 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-11-27T03:02:52.476Z"
+    },
+    {
+      "no": 3,
+      "title": "EP12 Lupa Mimpi · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-27T03:10:51.336Z"
+    },
+    {
+      "no": 4,
+      "title": "EP12 Lupa Mimpi · B2 (s4)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-27T03:23:09.562Z"
+    },
+    {
+      "no": 5,
+      "title": "EP12 Lupa Mimpi · B3 (s5)",
+      "phase": "B",
+      "phaseNo": 3,
+      "at": "2026-11-28T04:57:43.642Z"
+    },
+    {
+      "no": 6,
+      "title": "EP12 Lupa Mimpi · C1 (s6)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T08:33:41.123Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-28T08:36:05.339Z",
+    "doing": "Sesi C: acc tahap 9 tercatat. Render Blender journal (99 frame cycles 96) lalu render:final MimpiFinal",
+    "command": "cd project && npm run blender:render ; npm run render:final -- --comp=MimpiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --log=error",
+    "files": [
+      "project/public/blender/journal/",
+      "FINAL*.mp4"
+    ],
+    "next": "QA -14 LUFS TP<-1, outro; tahap 10 caption 6 platform + jadwal + label AI + 3 scheduled task; tag + commit",
+    "snapshot": {
+      "episode": "EP12_KENAPA_KITA_LUPA_MIMPI_BEGITU_BANGUN_TID",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": "FELTCRAFT",
+      "memoryEpisode": "sains-anak-EP12",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": true,
+          "status": "in_progress"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }

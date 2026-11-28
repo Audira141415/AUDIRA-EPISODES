@@ -1,69 +1,95 @@
-# Naskah — Kenapa Kita Lupa Mimpi Begitu Bangun Tidur
+# Naskah — Kenapa Kita Lupa Mimpi Begitu Bangun Tidur (EP12)
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
-> Short: 190–210 kata @135–150 WPM.
+Style: FELTCRAFT
 
-## c00_hook — Hook
+> Final tahap 4 (2026-11-27). Struktur 6 tahap revisi 2026-11-27: Hook → Jawaban Pertama (tanpa blok konteks) → Pengembangan → Penjelasan → Payoff → Outro yang menyambung ke hook (loop).
+> Teks TTS menulis "Audira" (bukan AUDIRA). Angka ditulis sebagai kata supaya Cartesia melafalkan benar.
+> Estimasi @140–150 WPM (2,33–2,5 kata/dtk). Waktu final dikunci oleh VO di Sesi B.
+
+## c00_hook — Hook (0–5 dtk)
 
 - Kata: **12** · estimasi **5 dtk**
-- Visual: Anak kecil siluet tanpa wajah terbangun di kasur, gelembung mimpi penuh gambar (awan, ikan terbang) memudar jadi asap. HUD: tanda tanya besar.
+- Visual: Kopi si rubah wol terbangun di kasur flanel; gelembung mimpi wol (ikan terbang, awan pompom) di atas kepalanya terurai jadi benang dan melayang pergi. Teks pertanyaan besar di frame 0.
 
 > Semalam kamu mimpi seru banget. Begitu bangun, hilang! Ke mana mimpinya pergi?
 
-## c01_intro — Intro
+## c01_jawaban — Jawaban Pertama (5–16 dtk)
 
-- Kata: **30** · estimasi **13 dtk**
-- Visual: Otak 3D transparan tampak samping; garis dua jalur muncul bergantian, tanda REM dan NREM, kedua berisi ikon bulan/mimpi.
+- Kata: **27** · estimasi **11 dtk**
+- Visual: Masuk ke otak flanel; laci "INGATAN PANJANG" dan jam dinding felt. Gelembung mimpi mengantre di depan laci, jarum jam baru bergerak sedikit, laci menutup, gelembung pecah. HUD: ±2 MENIT.
+- Sumber: #4 (Vallat dkk. 2017, usulan ±2 menit).
 
-> Tenang, otakmu tidak rusak. Peneliti menemukan mimpi muncul bukan cuma saat tidur REM, tapi juga saat tidur nyenyak. Jadi mimpimu banyak, hanya sedikit yang tersimpan. Di sini AUDIRA bantu jelaskan.
+> Ternyata mimpimu tidak dihapus. Mimpi itu tidak pernah sempat disimpan! Peneliti di Prancis menduga otak harus terjaga sekitar dua menit supaya mimpi masuk ingatan jangka panjang.
 
-## c02 — Bab 1 — Butuh dua menit terjaga
-
-- Kata: **31** · estimasi **13 dtk**
-- Visual: Jam dinding berputar 2 menit di atas otak; ikon gelembung mimpi bergeser masuk ke lemari 'ingatan panjang'. HUD callout: ±2 menit.
-
-> Pertama, ingatan baru butuh waktu untuk disimpan. Peneliti Prancis menduga otak harus terjaga sekitar dua menit supaya mimpi masuk ingatan jangka panjang. Kalau kamu cuma terbangun sebentar, mimpinya tidak sempat tersimpan.
-
-## c03 — Bab 2 — Otak masih mengantuk
-
-- Kata: **24** · estimasi **10 dtk**
-- Visual: Layar kaca berembun di depan otak; tangan siluet mengusap, gambar mimpi buyar lagi. Label: sleep inertia.
-
-> Kedua, otak yang baru bangun masih setengah mengantuk. Namanya sleep inertia. Otak belum bekerja penuh, jadi mimpi gampang buyar seperti gambar di kaca berembun.
-
-## c04 — Bab 3 — Pengingat mimpi berbeda
+## c02_nrem — Pengembangan 1 (16–26 dtk)
 
 - Kata: **23** · estimasi **10 dtk**
-- Visual: Dua otak berdampingan: satu antena besar menangkap gelombang suara, satu antena kecil; garis tidur patah-patah dengan 'bangun sebentar'. HUD: dua kelompok, 18 vs 18 orang.
+- Visual: Kota flanel malam hari (biru-ungu menengah); dari tiap jendela rumah keluar gelembung mimpi. Garis tidur dijahit sebagai bendera bunting, dua bendera: REM dan NREM, keduanya berisi ikon bulan. HUD: REM + NREM.
+- Sumber: #2 (Siclari dkk. 2017).
 
-> Ketiga, ada orang yang memang lebih mudah mengingat mimpi. Otak mereka lebih peka terhadap suara, dan lebih sering terbangun sebentar di tengah malam.
+> Padahal kamu bermimpi jauh lebih banyak dari yang kamu kira. Mimpi muncul bukan cuma saat tidur REM, tapi juga saat tidur nyenyak.
 
-## c05 — Bab 4 — Sel saraf melupakan
+## c03_inersia — Pengembangan 2 (26–35 dtk)
 
-- Kata: **24** · estimasi **10 dtk**
-- Visual: Zoom ke hipotalamus pada otak tikus kartun; sel MCH berpendar, kirim sinyal ke hipokampus, bola ingatan mengecil. HUD: hipotalamus, tikus, REM.
+- Kata: **21** · estimasi **9 dtk**
+- Visual: Jendela kecil berbingkai jahitan, kacanya berembun (panel flanel opak abu-biru); di baliknya gambar mimpi wol buram. Kopi bertopi tidur menguap, cakarnya mengusap kaca, gambar buyar lagi. HUD: SLEEP INERTIA.
+- Sumber: #3 (Vallat, Nicolas, Ruby 2020).
 
-> Keempat, mungkin otak sengaja melupakan. Pada tikus, sel saraf di hipotalamus aktif saat tidur REM dan membantu melupakan ingatan. Pada manusia, ini belum terbukti.
+> Masalah kedua: otak yang baru bangun masih setengah mengantuk. Namanya sleep inertia. Mimpi jadi gampang buyar, seperti gambar di kaca berembun.
 
-## c06 — Penjelasan — Dugaan Crick & Mitchison
+## c04_beda — Pengembangan 3 (35–48 dtk)
 
-- Kata: **18** · estimasi **8 dtk**
-- Visual: Jaring sambungan saraf; sambungan kusut memudar, jaring jadi rapi. HUD: 1983 dan dua nama ilmuwan sebagai kartu teks tanpa foto.
+- Kata: **30** · estimasi **12 dtk**
+- Visual: Dua kasur flanel berdampingan. Kiri: Kopi dengan telinga besar menangkap gelombang suara benang, terbangun duduk lama (jam di atasnya berputar); kanan: rubah kedua tidur pulas. HUD: 18 vs 18 orang, "LEBIH PEKA SUARA".
+- Sumber: #4, #5 (Vallat dkk. 2017; Eichenlaub dkk. 2014).
 
-> Ilmuwan Francis Crick dan Graeme Mitchison juga menduga mimpi melemahkan sambungan otak yang tidak perlu. Itu masih dugaan.
+> Lalu kenapa temanmu ingat mimpinya tiap pagi? Dalam satu penelitian kecil, delapan belas orang pengingat mimpi otaknya lebih peka suara, dan lebih sering terbangun cukup lama di malam hari.
 
-## c07_payoff — Payoff + outro
+## c05_tikus — Penjelasan 1 (48–61 dtk)
 
-- Kata: **29** · estimasi **12 dtk**
-- Visual: Anak siluet bangun pelan, duduk, menulis di buku mimpi; halaman penuh gambar. Outro kartu AUDIRA, Created by Agus Dwi R.
+- Kata: **31** · estimasi **13 dtk**
+- Visual: Tikus flanel tidur di sarang benang; zoom ke kepala, tombol kancing "hipotalamus" berpendar, benang sinyal menjalar ke kuda laut felt "hipokampus", bola ingatan wol mengecil. Cap jahit "BELUM TERBUKTI PADA MANUSIA". HUD: 2019 · TIKUS · HIPOTALAMUS.
+- Sumber: #1 (Izawa dkk., Science 2019).
 
-> Jadi, mimpi hilang bukan karena kamu kurang pintar. Otakmu sedang sibuk beres-beres. Mau ingat lebih banyak? Bangun pelan-pelan, diam sebentar, lalu ceritakan mimpimu. Ikuti AUDIRA untuk sains seru lainnya!
+> Ada juga kemungkinan otak sengaja melupakan. Tahun dua ribu sembilan belas, peneliti menemukan sel saraf di hipotalamus tikus aktif saat tidur REM dan membantu melupakan ingatan. Pada manusia, ini belum terbukti.
+
+## c06_crick — Penjelasan 2 (61–70 dtk)
+
+- Kata: **22** · estimasi **9 dtk**
+- Visual: Jaring benang kusut di pamidangan (ring sulam); jarum rajut menyisir, simpul yang tidak perlu terlepas, jaring jadi rapi. Dua kartu nama teks (tanpa foto). HUD: 1983 · CRICK & MITCHISON · DUGAAN.
+- Sumber: #6 (Crick & Mitchison, Nature 1983).
+
+> Jauh sebelumnya, tahun seribu sembilan ratus delapan puluh tiga, Francis Crick dan Graeme Mitchison menduga tidur bermimpi melemahkan sambungan otak yang tidak perlu.
+
+## c07_payoff — Visual Payoff (70–79 dtk)
+
+- Kata: **20** · estimasi **8 dtk**
+- Visual: Kembali ke kamar Kopi, pagi keemasan. Kopi duduk diam, mata terpejam, lalu menulis di buku mimpi flanel bersampul jahitan "AUDIRA"; halaman terisi gambar ikan terbang dan awan. HUD langkah: 1 DIAM · 2 PEJAM · 3 TULIS.
+- Sumber: saran praktis turunan #4 (bukan klaim sumber).
+
+> Jadi mau ingat lebih banyak? Begitu bangun, jangan langsung loncat. Diam sebentar, pejamkan mata, lalu tulis atau ceritakan mimpimu.
+
+## c08_outro — Outro loop (79–86 dtk)
+
+- Kata: **17** · estimasi **7 dtk**
+- Visual: Kamera mundur, seluruh kamar diorama di meja kerajinan; langit di jendela jadi malam lagi, gelembung mimpi baru mulai terbentuk di atas Kopi. Kartu outro AUDIRA 2–3 dtk terakhir.
+
+> Coba besok pagi, lalu ceritakan di komentar. Audira tunggu, karena malam ini kamu pasti mimpi seru lagi.
 
 ## Opsi hook lain
 
-1. Mimpimu 'dihapus' otak tiap pagi. Beneran, atau cuma kamu yang lupa?
+1. Mimpimu "dihapus" otak tiap pagi. Beneran, atau cuma kamu yang lupa?
 2. Kamu bermimpi tiap malam, tapi cuma ingat sedikit. Ini penyebabnya.
+
+## Catatan akurasi
+
+- ±2 menit = usulan penulis (Vallat 2017), dinarasikan "menduga".
+- 18 vs 18 = sampel kecil, dinarasikan "satu penelitian kecil".
+- Lupa aktif (MCH) hanya pada tikus, dan bukan khusus mimpi: "Pada manusia, ini belum terbukti."
+- Crick–Mitchison = hipotesis: "menduga".
+- Tidak ada klaim khusus anak.
+- Teaser episode berikutnya pindah ke caption/komentar pin.
 
 ## Total
 
-- **191 kata** ≈ **81 dtk**
+- **200 kata** ≈ **80–86 dtk** @140–150 WPM (target 190–210 kata).
