@@ -3,9 +3,9 @@
   "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:56.000Z",
-  "updatedAt": "2026-11-25T09:34:16.028Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-28T17:58:41.710Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:38:33.510Z",
+          "text": "BRONZEFORGE Remotion+R3F, dipilih AI; acc render final dibuka di muka (NOTES.md)"
+        }
+      ],
+      "doneAt": "2026-11-28T10:38:33.510Z"
     },
     {
       "id": "script",
@@ -60,45 +66,93 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:41:54.957Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-28T10:41:55.849Z",
+          "text": "project/ di-scaffold: node F:/AUDIRA-SKILL-MOTION/new-project.mjs project --kit=bronzeforge (kit punya project sendiri, node_modules ikut)."
+        }
+      ],
+      "doneAt": "2026-11-28T10:41:55.849Z",
+      "startedAt": "2026-11-22T16:43:32.726Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:49:10.582Z",
+          "text": "VO Cartesia terkunci 87.11 s, 180 kata (naskah dipendekkan dari 95.9 s). project/public/audio/vo.wav + vo-words.json (+ salinan audio/). Project di-scaffold ulang dari starter (scaffold kit standalone salah → _project_chronicle_scaffold)."
+        }
+      ],
+      "doneAt": "2026-11-28T10:49:10.582Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T10:41:54.957Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-28T10:41:46.712Z",
+      "startedAt": "2026-11-28T10:41:46.712Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:28:26.866Z",
+          "text": "sync: draft/contact-sheet.jpg (sheet.sh); look.json PASS"
+        },
+        {
+          "at": "2026-11-28T17:30:05.480Z",
+          "text": "Draf 6 juri buta putaran 2 LOLOS rata 4.0 (L4 M4 D3 C4 R4 Mo5); putaran 1 = 3.50. Contact sheet draft/contact-sheet.jpg. VO 87.11 dtk, film 90.2 dtk."
+        }
+      ],
+      "doneAt": "2026-11-28T17:30:05.480Z",
+      "startedAt": "2026-11-28T12:39:51.791Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T17:58:38.458Z",
+      "notes": [
+        {
+          "at": "2026-11-28T17:58:38.458Z",
+          "text": "Acc di muka pengguna 2026-11-28 (NOTES.md): \"smua otomatis termausk rendernya ... all aprove\". FINAL_ATLET_TAK_DIAKUI.mp4 90.2s 5412f 60fps, -13.7 LUFS TP -1.9, G18c 16.5 LU, metadata + Ed25519 VALID + C2PA, deliver GREEN"
+        }
+      ],
+      "doneAt": "2026-11-28T17:58:38.458Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T17:44:30.591Z",
+          "text": "sync: SOCIAL_CAPTIONS.md ada"
+        }
+      ],
+      "doneAt": "2026-11-28T17:41:48.302Z",
+      "startedAt": "2026-11-28T17:41:48.302Z"
     },
     {
       "id": "review",
@@ -109,7 +163,184 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP56"
+    "memoryEpisode": "sejarah-sepak-bola-EP56",
+    "style": "BRONZEFORGE",
+    "engine": "remotion",
+    "shortTitle": "Atlet Tak Diakui",
+    "wordCount": 202,
+    "estimatedDuration": {
+      "wordCount": 202,
+      "minSec": 87,
+      "maxSec": 101
+    }
   },
-  "syncedAt": "2026-11-25T09:34:16.028Z"
+  "syncedAt": "2026-11-28T17:44:30.591Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-28T10:38:42.120Z",
+      "doing": "Sesi A selesai: style BRONZEFORGE (Remotion+R3F 3D, kit F:/AUDIRA-SKILL-MOTION/kits/bronzeforge; diklaim di _style/STYLE_CLAIMS_2026-11-28.md), naskah 202 kata 8 beat (c00–c07: Sohn Kee-chung Berlin 1936, Dong-A Ilbo dibredel, Jesse Owens lift barang, Peter Norman 1968, pengakuan 1976/1988/2012), estimasi 84–92 dtk. Peta adegan per beat ada di STYLE_DECISION.md. BRONZEFORGE belum punya skor juri: wajib metalness 1 + HDRI warmStudio, satu subjek di tengah, tanpa wajah/orang nyata/monumen nyata. Acc render final SUDAH dibuka di muka (kutipan di NOTES.md) — tahap 9 langsung render.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_CANDIDATES.md",
+        "docs/SCRIPT.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion dari kit bronzeforge), lalu VO Cartesia (target 80–92 dtk; bila >92 pendekkan naskah), adegan multi-scene + GLB nyata dari E:/ASET/ASSET-AUDIRA/downloads/glb/, sfx, draf npm run draft + juri buta. Render paralel: cek tasklist remotion/chrome-headless/ffmpeg, tunggu bila ≥2 render jalan.",
+      "snapshot": {
+        "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BRONZEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP56",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T10:41:58.409Z",
+      "doing": "Sesi B: setup selesai (project/ dari kit bronzeforge). Subagent mengerjakan VO Cartesia + adegan 8 beat + sfx + npm run draft.",
+      "files": [
+        "project/",
+        "audio/",
+        "draft/",
+        "docs/STORYBOARD.md"
+      ],
+      "next": "Cek hasil subagent: audio/vo.wav (80–92 dtk), komposisi EP56 di project/src, draft/contact-sheet.jpg; lalu juri buta record_score; lalu sessionBoundary ke sesi C.",
+      "snapshot": {
+        "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BRONZEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP56",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-28T17:30:48.310Z",
+      "doing": "Sesi B selesai. Style BRONZEFORGE, engine Remotion + R3F 3D (kit bronzeforge). VO Cartesia 87.11 dtk (project/public/audio/vo.wav), film 90.2 dtk termasuk outro 3.0 dtk. SFX 42 cue (project/sfx/cues/ep56.py → project/public/audio/sfx.wav, -28.5 LUFS, TP -8.9), VO ±16.5 LU di atas SFX (G18c aman). 8 adegan GLB: podium bendera asing 0–5.4, lintasan Berlin 5.4–17.6, globe verdigris + bibit ek 17.6–29.8, koran lingkaran dicoret 29.8–37.3, 4 medali + lift + telegram 37.3–49.4, podium 1968 + lencana + kursi kosong 49.4–64.5, rel tahun 1976/1988/2012 + bintang + obor + palu 64.5–82.0, plinth AUDIRA + outro 82.0–90.2. Draf 6: juri buta putaran 1 = 3.50, putaran 2 = 4.0 LOLOS (L4 M4 D3 C4 R4 Mo5). Contact sheet draft/contact-sheet.jpg. Acc render final SUDAH diberikan di muka (kutipan di NOTES.md: \"buatkan 5 video short ... smua otomatis termausk rendernya ... all aprove\") — jangan tanya pengguna.",
+      "command": "cd project && npm run render:final (komposisi EP56Final, --vo public/audio/vo.wav --sfx public/audio/sfx.wav) lalu npm run qa:gate && npm run deliver",
+      "files": [
+        "draft/contact-sheet.jpg",
+        "draft/DRAFT_REPORT.json",
+        "project/src/scenes/ep56/",
+        "project/public/audio/vo.wav",
+        "project/public/audio/sfx.wav",
+        "NOTES.md",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C: tahap 9 render final komposisi EP56Final (1080x1920@60) di project/ dengan --vo dan --sfx, background; cek dulu tasklist render paralel (maks 2). Poles opsional sebelum final (kecil): S5 ±54 dtk figur perak hampir putih → envMapIntensity ±0.8; kepala figur S5 menyentuh kartu \"1968 · PERAK\" dan figur ke-3 terpotong kanan → target kamera y ±1.2; chip S3 \"BIBIT EK\" terbaca aneh. Lalu qa:gate G18 (-14 LUFS, TP < -1, VO ≥12 LU di atas SFX), isi draft/THEME_CHECK.md bila render_batch menolak (G22), tahap 10 caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, validasi audira_validate_social_captions, NOTES.md, 3 scheduled task review (+24j/+72j/+7h), commit hanya file episode tanpa push.",
+      "snapshot": {
+        "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BRONZEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP56",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T17:38:37.763Z",
+      "doing": "Sesi C: render final EP56Final (poles S5 env 0.8 + kamera y1.2 dist+0.4, chip S3 \"BENDERA DITUTUPI POHON EK\" sudah, typecheck ep56 bersih)",
+      "command": "cd project && npm run render:final -- --comp=EP56Final --out=../FINAL_ATLET_TAK_DIAKUI.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --parallel-safe (log ../out/render-final.log)",
+      "files": [
+        "project/src/scenes/ep56/World.tsx",
+        "project/src/scenes/ep56/rig.ts",
+        "project/src/scenes/ep56/Hud.tsx",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "npm run qa:gate -- ../FINAL_ATLET_TAK_DIAKUI.mp4 lalu npm run deliver -- ../FINAL_ATLET_TAK_DIAKUI.mp4; caption 6 platform, NOTES, 3 scheduled task, STATUS final+delivery, commit",
+      "snapshot": {
+        "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BRONZEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP56",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T17:38:37.763Z",
+      "doing": "Sesi C: render final EP56Final (poles S5 env 0.8 + kamera y1.2 dist+0.4, chip S3 \"BENDERA DITUTUPI POHON EK\" sudah, typecheck ep56 bersih)",
+      "command": "cd project && npm run render:final -- --comp=EP56Final --out=../FINAL_ATLET_TAK_DIAKUI.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --parallel-safe (log ../out/render-final.log)",
+      "files": [
+        "project/src/scenes/ep56/World.tsx",
+        "project/src/scenes/ep56/rig.ts",
+        "project/src/scenes/ep56/Hud.tsx",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "npm run qa:gate -- ../FINAL_ATLET_TAK_DIAKUI.mp4 lalu npm run deliver -- ../FINAL_ATLET_TAK_DIAKUI.mp4; caption 6 platform, NOTES, 3 scheduled task, STATUS final+delivery, commit",
+      "snapshot": {
+        "episode": "EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BRONZEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP56",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP56_KISAH_TRAGIS_ATLET_OLIMPIADE_YANG_MENANG/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-28T17:58:41.710Z"
+    }
+  ],
+  "session": 3,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP56 Atlet Tak Diakui · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-28T10:38:42.120Z"
+    },
+    {
+      "no": 3,
+      "title": "EP56 Atlet Tak Diakui · C1 (s3)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T17:30:48.309Z"
+    }
+  ]
 }
