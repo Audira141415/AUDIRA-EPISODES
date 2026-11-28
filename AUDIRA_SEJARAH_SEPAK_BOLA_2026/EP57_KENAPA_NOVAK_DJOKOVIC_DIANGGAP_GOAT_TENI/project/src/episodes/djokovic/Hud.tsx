@@ -1,11 +1,11 @@
-// EP57 Djokovic — DATAPHYSICAL kinetic HUD: dark panel chips with an orange left border, keyed to VO word times
+// EP57 Djokovic — TOYDIORAMA kinetic HUD: dark ink chips with a coral left border and honey labels, keyed to VO word times
 // (public/audio/vo-words.json). Max 2 chips at once, numbers >= 140 px, all inside y 280–800 (1080x1920 space),
 // so the caption band (y 1290–1540) keeps the empty plinth face. Karaoke plate at y 1300.
 import React, { useMemo } from "react";
 import { AbsoluteFill, spring } from "remotion";
 import { useFormat } from "../../core/film/format.ts";
 import { DISPLAY, displayFontsReady } from "../../core/type/displayFonts.ts";
-import { DATAPHYSICAL_PALETTE as P } from "../../kits/dataphysical/lib/palette.ts";
+import { TOYDIORAMA_PALETTE as P } from "../../kits/toydiorama/lib/palette.ts";
 import rawWords from "../../../public/audio/vo-words.json";
 import { DJOKOVIC_SECONDS, OUTRO_SECONDS, lerp, ramp } from "./timeline.ts";
 
@@ -13,6 +13,7 @@ displayFontsReady();
 
 const TEXT = "#ECEFF4";
 const ACCENT = "#FF7A3D";
+const CHIP_TEXT = "#FAF6EE";
 
 type Chip = { at: number; until: number; label: string; big: (t: number) => string; slot: 0 | 1; size?: number };
 const n = (t: number, to: number, a: number, b: number) => String(Math.round(lerp(0, to, ramp(t, a, b))));
@@ -62,14 +63,14 @@ const ChipView: React.FC<{ c: Chip; t: number; fps: number; sc: number }> = ({ c
         opacity: Math.min(1, k) * out,
         transform: `translateX(${(left ? -1 : 1) * (1 - Math.min(1, k)) * 60 * sc}px) scale(${0.9 + 0.1 * k})`,
         transformOrigin: left ? "left top" : "right top",
-        background: "rgba(14,15,18,0.82)",
-        borderLeft: `${6 * sc}px solid ${P.focalOrange}`,
+        background: "rgba(14,20,29,0.94)",
+        borderLeft: `${6 * sc}px solid ${P.propRibbon}`,
         padding: `${14 * sc}px ${30 * sc}px ${8 * sc}px`,
         textAlign: left ? "left" : "right",
       }}
     >
-      <div style={{ fontFamily: DISPLAY.grotesk, fontWeight: 700, fontSize: 38 * sc, letterSpacing: 3 * sc, color: P.brassGold, whiteSpace: "nowrap" }}>{c.label}</div>
-      <div style={{ fontFamily: DISPLAY.condensed, fontSize: (c.size ?? 160) * sc, lineHeight: 1.04, color: TEXT, whiteSpace: "nowrap", textShadow: `0 ${4 * sc}px ${18 * sc}px rgba(0,0,0,0.55)` }}>
+      <div style={{ fontFamily: DISPLAY.grotesk, fontWeight: 700, fontSize: 38 * sc, letterSpacing: 3 * sc, color: P.propPrimary, whiteSpace: "nowrap" }}>{c.label}</div>
+      <div style={{ fontFamily: DISPLAY.condensed, fontSize: (c.size ?? 160) * sc, lineHeight: 1.04, color: CHIP_TEXT, whiteSpace: "nowrap", textShadow: `0 ${4 * sc}px ${18 * sc}px rgba(0,0,0,0.55)` }}>
         {c.big(t)}
       </div>
     </div>

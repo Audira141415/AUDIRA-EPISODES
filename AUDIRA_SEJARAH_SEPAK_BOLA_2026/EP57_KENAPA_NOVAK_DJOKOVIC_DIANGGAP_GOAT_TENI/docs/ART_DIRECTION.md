@@ -1,39 +1,20 @@
-# Art Direction — `Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris` (`<STYLE>`)
+# ART_DIRECTION — EP57 Djokovic GOAT (TOYDIORAMA)
 
-Style: <STYLE>  <!-- G21: ID style aktif (sama dengan STATUS.json data.style). Ganti style = tulis ulang file ini. -->
+## Konsep
+Satu panggung teater mainan dari kayu walnut dengan tirai merah dan lampu kaki (footlights). Tujuh set dekor berganti mengikuti beat VO. Tokoh = figur mainan (ToyPerson) dengan wajah bulat generik, bukan wajah orang nyata. Tidak ada logo turnamen, sponsor, atau federasi.
 
-> Standar EP01 Makkah. Minimum: Idea + Look + Material (per objek hero) + Palet + Tipografi + Cahaya per chapter + Aturan penggambaran. Pipeline guard blokir jika < 300 chars atau tanpa section Look/Material.
+## Identitas visual
+- Warna: palet `TOYDIORAMA_PALETTE`. Djokovic = baju biru gelap (LOOK_DJOK), Federer = krem pucat (LOOK_FED), Nadal = oranye madu (LOOK_NAD). Emas piala #D9A93A-ish.
+- Material: plastik mainan (toyPlastic), clay untuk gedung, kertas untuk label (PaperTag krem #E6DBC4), kain untuk bunting.
+- Cahaya: Rig per set = spot hangat utama (power ±90–105, angle 0.45–0.52), rim lemah (±14) dari belakang, ambient 0.26, footlight point 1.1. Fog FogExp2 0.028 warna BG #141017. Vinyet radial.
+- Kedalaman: foreground lensa (bola tenis, kotak, piala blur) dari `LensForeground`, panggung tengah, tirai belakang.
 
-## Idea
-<Satu kalimat konsep spasial: "satu objek/meja/dunia yang ..." — semua chapter hidup di dunia ini.>
+## Tipografi & HUD
+- Chip kinetik: latar tinta gelap, border kiri koral, label madu (grotesk 38 px), angka condensed 128–180 px, teks #FAF6EE. Slot kiri y300, slot kanan y560. Maks 2 chip.
+- Karaoke y1300, plat gelap, kata aktif #FF7A3D.
+- Top 236 px bersih. Bottom 380 px tanpa info penting.
 
-## Look
-- **Stage:** <deskripsi set utama: warna, floor, fog, edge>
-- **Floors and stations:** <material lantai, detail per chapter station>
-- **Lighting:** <key/fill/rim, HDRI, envIntensity, exposure, grade profile>
-- **Light by chapter:** <mood per bab — tidak boleh satu setting flat untuk semua>
-
-## Materials
-- **<Objek hero 1>:** <material type, tekstur/bump/normal, clearcoat/sheen, detail close-up>
-- **<Objek hero 2>:** <...>
-- **<Objek hero 3>:** <...>
-- **Close-up detail:** <daftar prop kecil yang perlu detail di close-up>
-
-## Palette
-| Token | Hex | Kegunaan |
-|---|---|---|
-| primary | #NNNNNN | <kegunaan> |
-| secondary | #NNNNNN | <kegunaan> |
-| accent | #NNNNNN | <kegunaan> |
-| bg | #NNNNNN | <kegunaan> |
-
-## Typography (<Font>, bundled)
-- **Chapter card:** <ukuran, weight, letter-spacing>
-- **Callout:** <ukuran, style kartu>
-- **Caption 9:16:** <ukuran, warna aktif, bounce, word gap>
-- **Caption 16:9:** <ukuran, band style>
-
-## Depiction rules
-- <Apa yang TIDAK boleh ditampilkan — terutama konten sensitif/religi>
-- <Apa yang boleh dan bagaimana — siluet, titik, label, bukan wajah>
-- <Bagaimana AUDIRA muncul di dunia 3D — satu kali, di mana>
+## Larangan
+- Wajah nyata, logo nyata (Wimbledon, ATP, Olimpiade), bendera resmi berlogo.
+- Teks terpotong tepi frame.
+- Partikel/kubus polos sebagai visual utama.

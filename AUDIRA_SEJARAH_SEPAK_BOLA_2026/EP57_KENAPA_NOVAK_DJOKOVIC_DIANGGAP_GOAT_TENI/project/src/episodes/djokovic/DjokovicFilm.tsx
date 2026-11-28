@@ -1,6 +1,7 @@
-// EP57 "Kenapa Novak Djokovic Dianggap GOAT Tenis" — AUDIRA Sport Facts, DATAPHYSICAL finish (APPLE_STUDIO_CLEAN),
+// EP57 "Kenapa Novak Djokovic Dianggap GOAT Tenis" — AUDIRA Sport Facts, TOYDIORAMA finish (DOCUMENTARY_WARM),
 // Remotion + R3F. Audio master clock: public/audio/vo.wav (84.70 s) at offset 0; film 87.7 s incl. 3 s outro card.
-// One walnut plinth in an aluminium-column studio; seven dioramas rise out of it on the VO beats (timeline.ts).
+// One walnut toy-theatre stage with footlights; seven scenery sets swap at the VO beats (timeline.ts) behind a short dip.
+// Camera: eye level (y 1.85), distance 8.0–9.4, fov 32, one gentle dolly/truck per scene, a new angle at every cut.
 import React from "react";
 import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
 import { FilmScene, type FilmShot } from "../../core/scene/FilmScene.tsx";
@@ -10,109 +11,80 @@ import { Voiceover } from "../../core/film/Voiceover.tsx";
 import { DISPLAY } from "../../core/type/displayFonts.ts";
 import { AudiraOutro } from "../../brand/AudiraOutro.tsx";
 import { AudiraSignature } from "../../brand/AudiraSignature.tsx";
+import { TOYDIORAMA_PALETTE as P } from "../../kits/toydiorama/lib/palette.ts";
 import { Hud, Karaoke } from "./Hud.tsx";
-import { Beograd, Cases, Data, Duopoly, Hook, LensForeground, Lights, Payoff, Plinth, Rise, Studio, Wimbledon } from "./parts.tsx";
-import { DJOKOVIC_SECONDS, OUTRO_SECONDS, SCENES, glide, lerp, ramp } from "./timeline.ts";
+import { Beograd, Cases, Data, Duopoly, Hook, LensForeground, Payoff, Stage, Wimbledon } from "./parts.tsx";
+import { DJOKOVIC_SECONDS, SCENES, OUTRO_SECONDS, glide, lerp, sceneAt, type SceneId } from "./timeline.ts";
 
 export { DJOKOVIC_SECONDS };
 
-const BG = "#232428";
+const BG = "#141017";
+const CAM_Y = 1.85;
 
-// Orbit keys: az (deg), distance, elevation above target, target y, fov. Continuous, never parked.
-type Key = { t: number; az: number; d: number; el: number; ty?: number; fov?: number; tx?: number };
-const KEYS: Key[] = [
-  { t: 0, az: -18, d: 8.2, el: 1.9 },
-  { t: 3.5, az: -8, d: 7.2, el: 1.5 },
-  { t: 7.96, az: 4, d: 7.0, el: 1.7, tx: -0.35 },
-  { t: 11, az: 12, d: 6.8, el: 2.0, tx: -0.35 },
-  { t: 14.3, az: 20, d: 7.3, el: 2.4 },
-  { t: 18, az: 10, d: 7.0, el: 2.6 },
-  { t: 22.99, az: -6, d: 6.6, el: 3.0 },
-  { t: 26.5, az: -14, d: 7.4, el: 1.4, ty: 1.15 },
-  { t: 30.28, az: -22, d: 7.0, el: 1.2, ty: 1.15 },
-  { t: 34, az: -10, d: 7.0, el: 2.0 },
-  { t: 38.2, az: 2, d: 6.4, el: 1.8 },
-  { t: 43.33, az: 14, d: 6.8, el: 2.2, ty: 0.6 },
-  { t: 47, az: 10, d: 5.4, el: 1.6, ty: 0.62 },
-  { t: 52.5, az: 2, d: 5.2, el: 1.5, ty: 0.62 },
-  { t: 56.88, az: -4, d: 7.2, el: 2.6 },
-  { t: 60, az: -14, d: 7.6, el: 1.8 },
-  { t: 66, az: -4, d: 7.0, el: 1.6 },
-  { t: 73.11, az: 10, d: 7.4, el: 2.0 },
-  { t: 77, az: 18, d: 6.6, el: 1.7 },
-  { t: 82, az: 6, d: 6.2, el: 1.9 },
-  { t: DJOKOVIC_SECONDS, az: -2, d: 7.6, el: 2.3 },
-];
-
-export const shotAt = (t: number): FilmShot & { focus: number } => {
-  let i = KEYS.findIndex((k) => k.t > t) - 1;
-  if (i < 0) i = t < KEYS[0].t ? 0 : KEYS.length - 2;
-  const a = KEYS[i];
-  const b = KEYS[i + 1];
-  const k = glide((t - a.t) / (b.t - a.t));
-  const az = (lerp(a.az, b.az, k) * Math.PI) / 180;
-  const d = lerp(a.d, b.d, k);
-  const el = lerp(a.el, b.el, k);
-  const ty = lerp(a.ty ?? 0.75, b.ty ?? 0.75, k);
-  const fov = lerp(a.fov ?? 32, b.fov ?? 32, k);
-  // tx: lateral truck (target and camera together) to clear the left HUD chips
-  const tx = lerp(a.tx ?? 0, b.tx ?? 0, k);
-  const target = [tx, ty, 0] as const;
-  // focus on the target height: the cases file now stands upright at ty, so the stamp stays sharp
-  const fy = ty;
-  return { pos: [tx + d * Math.sin(az), ty + el, d * Math.cos(az)], target, fov, focus: Math.hypot(d, el + ty - fy) };
+// Per scene: azimuth from/to (deg), distance from/to, target x from/to, target y. Dolly + truck only.
+type Move = { az: [number, number]; d: [number, number]; tx: [number, number]; ty: number };
+const MOVES: Record<SceneId, Move> = {
+  c00: { az: [-18, -8], d: [9.4, 8.2], tx: [0.2, -0.25], ty: 0.75 },
+  c01: { az: [15, 5], d: [9.0, 8.0], tx: [0.0, 0.4], ty: 0.85 },
+  c02: { az: [-26, -14], d: [9.4, 8.1], tx: [-0.2, 0.3], ty: 0.8 },
+  c03: { az: [22, 11], d: [9.2, 8.0], tx: [-0.3, 0.3], ty: 0.9 },
+  c04: { az: [-11, 1], d: [9.4, 8.0], tx: [-0.25, 0.25], ty: 0.75 },
+  c05: { az: [28, 16], d: [9.2, 8.0], tx: [0.25, -0.25], ty: 0.8 },
+  c06: { az: [-22, -6], d: [9.2, 8.1], tx: [-0.4, 0.45], ty: 0.8 },
+  c07: { az: [12, 2], d: [9.4, 8.1], tx: [0.2, -0.2], ty: 0.85 },
 };
 
+export const shotAt = (t: number): FilmShot & { focus: number } => {
+  const sc = sceneAt(t);
+  const m = MOVES[sc.id];
+  const k = glide((t - sc.start) / (sc.end - sc.start));
+  const az = (lerp(m.az[0], m.az[1], k) * Math.PI) / 180;
+  const d = lerp(m.d[0], m.d[1], k);
+  const tx = lerp(m.tx[0], m.tx[1], k);
+  const ty = m.ty;
+  return {
+    pos: [tx + d * Math.sin(az), CAM_Y, d * Math.cos(az)],
+    target: [tx, ty, 0],
+    fov: 32,
+    focus: Math.hypot(d, CAM_Y - ty),
+  };
+};
+
+// set changes ride on a short dip at each diorama change (hook c00 to c01 keeps the set, so it is a straight cut)
 const CUTS = SCENES.slice(2).map((s) => s.start);
 
-export const DjokovicStage: React.FC<{ t: number; frame: number; withText?: boolean }> = ({ t, frame }) => {
+export const DjokovicStage: React.FC<{ t: number; frame: number }> = ({ t, frame }) => {
   const shot = shotAt(t);
-  const golden = ramp(t, 73.1, 74.2);
-  const fade = Math.max(0, ...CUTS.map((c) => 1 - Math.abs(t - c) / 0.18));
+  const d = sceneAt(t).d;
+  const fade = Math.max(0, ...CUTS.map((c) => 1 - Math.abs(t - c) / 0.2));
   return (
     <FilmScene
       frame={frame}
       shot={shot}
       background={BG}
-      profile={COLOR_PROFILES.APPLE_STUDIO_CLEAN}
-      hdri="studio"
+      profile={COLOR_PROFILES.DOCUMENTARY_WARM}
+      hdri="warmStudio"
       exposure={1}
       envIntensity={0.55}
       ao
       focus={shot.focus}
-      aperture={0.004}
-      maxBlur={0.02}
+      aperture={0.006}
+      maxBlur={0.025}
       near={0.05}
-      far={120}
-      fade={fade * 0.75}
+      far={60}
+      fade={fade * 0.85}
       fadeColor={BG}
     >
-      <fogExp2 attach="fog" args={[BG, 0.018]} />
-      <Lights golden={golden} />
-      <Studio golden={golden} />
-      <Plinth />
-      <Rise d="hook" t={t}>
-        <Hook t={t} />
-      </Rise>
-      <Rise d="beograd" t={t}>
-        <Beograd t={t} />
-      </Rise>
-      <Rise d="duopoly" t={t}>
-        <Duopoly t={t} />
-      </Rise>
-      <Rise d="wimbledon" t={t}>
-        <Wimbledon t={t} />
-      </Rise>
-      <Rise d="cases" t={t}>
-        <Cases t={t} />
-      </Rise>
-      <Rise d="data" t={t}>
-        <Data t={t} />
-      </Rise>
-      <Rise d="payoff" t={t}>
-        <Payoff t={t} />
-      </Rise>
-      <LensForeground pos={shot.pos} target={shot.target} fov={shot.fov ?? 32} />
+      <fogExp2 attach="fog" args={[BG, 0.028]} />
+      <Stage set={d} />
+      {d === "hook" && <Hook t={t} />}
+      {d === "beograd" && <Beograd t={t} />}
+      {d === "duopoly" && <Duopoly t={t} />}
+      {d === "wimbledon" && <Wimbledon t={t} />}
+      {d === "cases" && <Cases t={t} />}
+      {d === "data" && <Data t={t} />}
+      {d === "payoff" && <Payoff t={t} />}
+      <LensForeground pos={shot.pos} target={shot.target} set={d} />
     </FilmScene>
   );
 };
@@ -125,8 +97,8 @@ export const DjokovicFilm: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: BG }}>
       <Voiceover src="audio/vo.wav" offset={0} />
       <DjokovicStage t={t} frame={frame} />
-      {/* radial vignette: pulls the eye to the set, darkens the column forest at the edges */}
-      <AbsoluteFill style={{ background: "radial-gradient(ellipse 75% 60% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)", pointerEvents: "none" }} />
+      {/* soft theatre vignette: keeps the eye on the lit stage */}
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 80% 62% at 50% 50%, rgba(0,0,0,0) 58%, rgba(10,6,8,0.5) 100%)", pointerEvents: "none" }} />
       <Hud t={t} fps={fps} />
       <Karaoke t={t} />
       <AudiraSignature seed="sportfacts-EP57" outroSeconds={OUTRO_SECONDS} code="SPORTFACTS" />
@@ -135,17 +107,17 @@ export const DjokovicFilm: React.FC = () => {
   );
 };
 
-/** Cover still: the 24 column breaking the acrylic plate (hook at 2.2 s) + title. No faces, no logos. */
+/** Cover still: the toy court with the shelf of 24 gold cups (hook at 2.2 s) + title. No faces, no logos. */
 export const DjokovicCover: React.FC = () => {
   const sc = useFormat().scale;
   return (
     <AbsoluteFill style={{ backgroundColor: BG }}>
       <DjokovicStage t={2.2} frame={132} />
       <div style={{ position: "absolute", left: 60 * sc, right: 60 * sc, top: 280 * sc, display: "flex", flexDirection: "column", gap: 14 * sc }}>
-        <div style={{ alignSelf: "flex-start", fontFamily: DISPLAY.grotesk, fontWeight: 700, fontSize: 44 * sc, letterSpacing: 4 * sc, color: "#D2B07A", background: "rgba(14,15,18,0.82)", borderLeft: `${6 * sc}px solid #D4521C`, padding: `${8 * sc}px ${22 * sc}px` }}>
+        <div style={{ alignSelf: "flex-start", fontFamily: DISPLAY.grotesk, fontWeight: 700, fontSize: 44 * sc, letterSpacing: 4 * sc, color: P.propPrimary, background: "rgba(14,20,29,0.94)", borderLeft: `${6 * sc}px solid ${P.propRibbon}`, padding: `${8 * sc}px ${22 * sc}px` }}>
           AUDIRA SPORT FACTS
         </div>
-        <div style={{ fontFamily: DISPLAY.condensed, fontSize: 150 * sc, lineHeight: 1.0, color: "#ECEFF4", textShadow: `0 ${6 * sc}px ${24 * sc}px rgba(0,0,0,0.6)` }}>
+        <div style={{ fontFamily: DISPLAY.condensed, fontSize: 150 * sc, lineHeight: 1.0, color: "#FAF6EE", textShadow: `0 ${6 * sc}px ${24 * sc}px rgba(0,0,0,0.7)` }}>
           24 GELAR,
           <br />
           <span style={{ color: "#FF7A3D" }}>TAPI DIBENCI?</span>
