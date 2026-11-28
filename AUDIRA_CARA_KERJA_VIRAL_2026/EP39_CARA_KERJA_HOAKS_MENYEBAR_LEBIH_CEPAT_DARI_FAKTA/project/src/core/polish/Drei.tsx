@@ -95,7 +95,16 @@ export const SceneText: React.FC<
     if (synced.current === key) return;
     const h = delayRender(`SceneText "${children}"`, { timeoutInMilliseconds: 60000 });
     pending.current = h;
+    // troika's sync() skips its callback when the mesh has nothing left to sync (seen mid-segment in a
+    // sequential render: the hold then timed out the whole render). Release after 8 s regardless.
+    const fallback = setTimeout(() => {
+      if (pending.current === h) {
+        pending.current = null;
+        continueRender(h);
+      }
+    }, 8000);
     return () => {
+      clearTimeout(fallback);
       if (pending.current === h) {
         pending.current = null;
         continueRender(h);

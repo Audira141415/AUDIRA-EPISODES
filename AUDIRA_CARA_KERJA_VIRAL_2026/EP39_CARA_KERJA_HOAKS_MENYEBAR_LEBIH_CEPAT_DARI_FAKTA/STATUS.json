@@ -3,9 +3,9 @@
   "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
   "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
   "createdAt": "2026-11-27T16:17:21.042Z",
-  "updatedAt": "2026-11-28T02:32:01.366Z",
-  "currentStage": "final",
-  "sessionPhase": "B",
+  "updatedAt": "2026-11-28T03:08:49.235Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -132,17 +132,35 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-28T03:08:49.235Z",
+      "notes": [
+        {
+          "at": "2026-11-28T02:40:05.278Z",
+          "text": "Acc pengguna 2026-11-28: \"Acc, render\". G18c gap 18.4 LU."
+        },
+        {
+          "at": "2026-11-28T03:08:49.235Z",
+          "text": "FINAL_EP39_HOAKS_CEPAT.mp4 5430f 1080x1920@60, -13.6 LUFS, TP -2 dBFS, metadata + C2PA valid, outro AUDIRA ok. Acc pengguna 2026-11-28 \"Acc, render\". Part 39 sempat hang (SceneText delayRender) — fix fallback 8 s di Drei.tsx."
+        }
+      ],
+      "startedAt": "2026-11-28T02:40:05.278Z",
+      "doneAt": "2026-11-28T03:08:49.235Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-28T02:44:23.295Z",
+          "text": "sync: SOCIAL_CAPTIONS.md ada"
+        }
+      ],
+      "doneAt": "2026-11-28T02:41:37.628Z",
+      "startedAt": "2026-11-28T02:41:37.628Z"
     },
     {
       "id": "review",
@@ -164,7 +182,7 @@
       "maxSec": 88
     }
   },
-  "syncedAt": "2026-11-28T01:52:06.509Z",
+  "syncedAt": "2026-11-28T02:44:23.295Z",
   "handoverLog": [
     {
       "at": "2026-11-28T01:48:30.869Z",
@@ -219,9 +237,93 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-11-28T02:32:34.511Z",
+      "doing": "Sesi B selesai: scaffold, VO Cartesia 87.45 s (199 kata, speed 0.92), 7 adegan BROADCASTFORGE Remotion+R3F (src/scenes/hoaks/World.tsx + Hud.tsx, comp HoaksPreview/HoaksFinal/HoaksCover), SFX public/audio/sfx.wav, film 90.5 s. Draf juri: R1 4/3/4/3/5/2 = 3.50 (terbaik), R2 3/3/3/3/3/2 = 2.83 (kamera audit tidak ikut karena --clip=off; kamera terukur 5/5 di R1 klip 40-58 s). Tool: diterima 3.50 setelah 2 putaran, langsung final, jangan poles/ganti style. Sheet: draft/DRAFT_SHEET.jpg. Commit 44ba13d1. Catatan: render klip berurutan bisa hang di adegan hukum (SceneText delayRender); bila hang, naikkan --timeout.",
+      "command": "cd project && npm run render:final -- --comp=HoaksFinal --out=../FINAL_EP39_HOAKS_CEPAT.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta\" --slug=hoaks-cepat --ep=EP39",
+      "files": [
+        "STATUS.json (handover)",
+        "draft/DRAFT_SHEET.jpg",
+        "project/scripts/render-final.mjs",
+        "docs/SCRIPT.md (caption saja)",
+        "research/SOURCE_REGISTER.md (caption saja)"
+      ],
+      "next": "Sesi C tahap 9: buka dengan draft/DRAFT_SHEET.jpg, skor juri 3.50, durasi 90.5 s (VO 87.45 s), hasil G18c (dicetak di awal render:final), lalu tunggu acc pengguna (update stage final approved:true setelah acc). Render (cwd project/): npm run render:final -- --comp=HoaksFinal --out=../FINAL_EP39_HOAKS_CEPAT.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta\" --slug=hoaks-cepat --ep=EP39 (cek flag di scripts/render-final.mjs). QA -14 LUFS, TP < -1 dBFS, outro AUDIRA, metadata. Tahap 10: caption 6 platform + jadwal WIB + label AI (validator), 3 scheduled task review. Setelah final: tandai EP39 selesai di AUDIRA_CARA_KERJA_VIRAL_2026/QUEUE_EP36-40.md dan centang T087 di F:/AUDIRA-ALL-SKILL/channel-topics/audira-explained/topics.md. Rule 15: tanpa wajah/logo nyata, angka layar cocok SOURCE_REGISTER.",
+      "snapshot": {
+        "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+        "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP39",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T02:40:05.621Z",
+      "doing": "Sesi C: render final FINAL_EP39_HOAKS_CEPAT.mp4 (acc sudah, approved true)",
+      "command": "cd project && npm run render:final -- --comp=HoaksFinal --out=../FINAL_EP39_HOAKS_CEPAT.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta\" --slug=hoaks-cepat --ep=EP39 (resume aman: segmen tersimpan)",
+      "files": [
+        "FINAL_EP39_HOAKS_CEPAT.mp4"
+      ],
+      "next": "QA final, caption 6 platform + validasi, 3 scheduled task, tandai QUEUE_EP36-40 + T087",
+      "snapshot": {
+        "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+        "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP39",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-28T02:42:06.562Z",
+      "doing": "Sesi C: render final berjalan (rerun dengan --skip-memory-gate G21, log draft/render_final.log). Caption SOCIAL_CAPTIONS.md lolos validator (jadwal Rabu 2 Des 2026 19:00 WIB). 3 scheduled task ep39-hoaks-review-24h/72h/7d dibuat.",
+      "command": "cd project && npm run render:final -- --comp=HoaksFinal --out=../FINAL_EP39_HOAKS_CEPAT.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta\" --slug=hoaks-cepat --ep=EP39 --skip-memory-gate=\"G21: juri terbaik 3.50 setelah 2 putaran\"",
+      "files": [
+        "FINAL_EP39_HOAKS_CEPAT.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "draft/render_final.log"
+      ],
+      "next": "QA final (−14 LUFS, TP < −1, outro, metadata), stage final+delivery done, tandai QUEUE_EP36-40 + T087, commit file sendiri, sessionCleanup",
+      "snapshot": {
+        "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
+        "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
+        "style": "BROADCASTFORGE",
+        "memoryEpisode": "cara-kerja-viral-EP39",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
     }
   ],
-  "session": 2,
+  "session": 3,
   "sessionLog": [
     {
       "no": 2,
@@ -229,32 +331,41 @@
       "phase": "B",
       "phaseNo": 1,
       "at": "2026-11-28T01:48:30.869Z"
+    },
+    {
+      "no": 3,
+      "title": "EP39 Hoaks Cepat · C1 (s3)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-28T02:32:34.511Z"
     }
   ],
   "handover": {
-    "at": "2026-11-28T01:53:01.804Z",
-    "doing": "Sesi B: tahap 5 selesai (project/ dari starter, junction node_modules). Tahap 6 VO Cartesia dari audio/vo.txt (199 kata), speed 0.92 seperti EP37.",
+    "at": "2026-11-28T02:42:06.562Z",
+    "doing": "Sesi C: render final berjalan (rerun dengan --skip-memory-gate G21, log draft/render_final.log). Caption SOCIAL_CAPTIONS.md lolos validator (jadwal Rabu 2 Des 2026 19:00 WIB). 3 scheduled task ep39-hoaks-review-24h/72h/7d dibuat.",
+    "command": "cd project && npm run render:final -- --comp=HoaksFinal --out=../FINAL_EP39_HOAKS_CEPAT.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 --gl=vulkan --encoder=nvenc --title=\"Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta\" --slug=hoaks-cepat --ep=EP39 --skip-memory-gate=\"G21: juri terbaik 3.50 setelah 2 putaran\"",
     "files": [
-      "audio/vo.txt",
-      "project/public/audio/vo.wav",
-      "project/public/audio/vo-words.json"
+      "FINAL_EP39_HOAKS_CEPAT.mp4",
+      "SOCIAL_CAPTIONS.md",
+      "draft/render_final.log"
     ],
-    "next": "Kunci VO (project/public/audio/vo.wav + vo-words.json), npm run vo, lalu tulis adegan src/scenes/hoaks/ (pola EP37 kapal) + Root comp HoaksPreview/HoaksFinal/HoaksCover.",
+    "next": "QA final (−14 LUFS, TP < −1, outro, metadata), stage final+delivery done, tandai QUEUE_EP36-40 + T087, commit file sendiri, sessionCleanup",
     "snapshot": {
       "episode": "EP39_CARA_KERJA_HOAKS_MENYEBAR_LEBIH_CEPAT_DARI_FAKTA",
       "topic": "Cara Kerja Hoaks Menyebar Lebih Cepat dari Fakta",
       "style": "BROADCASTFORGE",
       "memoryEpisode": "cara-kerja-viral-EP39",
-      "currentStage": "voice",
+      "currentStage": "final",
       "gates": {
         "final": {
-          "approved": false,
-          "status": "pending"
+          "approved": true,
+          "status": "in_progress"
         }
       },
       "voPath": null,
       "draftScores": [],
-      "finals": []
+      "finals": [],
+      "draftRounds": 0
     }
   }
 }
