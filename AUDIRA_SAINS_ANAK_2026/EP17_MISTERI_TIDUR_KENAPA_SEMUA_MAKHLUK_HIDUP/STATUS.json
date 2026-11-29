@@ -3,9 +3,9 @@
   "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:51.691Z",
-  "updatedAt": "2026-11-29T04:11:50.540Z",
-  "currentStage": "final",
-  "sessionPhase": "B",
+  "updatedAt": "2026-11-29T05:03:57.614Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -119,17 +119,34 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-29T04:41:57.552Z",
+      "notes": [
+        {
+          "at": "2026-11-29T04:41:57.552Z",
+          "text": "Acc di muka pengguna 2026-11-29 (NOTES.md): \"patuhi aturan mcp jgn melangkahi dan approve sampai vidoe jadi\". Gerbang dibuka di sesi C; juri 3.83 LOLOS, look.json OK."
+        },
+        {
+          "at": "2026-11-29T05:03:38.277Z",
+          "text": "FINAL_MISTERI_TIDUR.mp4: 5910 frame 1080x1920@60, -13.6 LUFS, TP -2.1 dBFS, G18c 14.8 LU, look audit OK. Metadata ditulis via remux (render lupa --title/--slug), sign Ed25519 + C2PA VALID, deliver GREEN."
+        }
+      ],
+      "startedAt": "2026-11-29T04:41:57.552Z",
+      "doneAt": "2026-11-29T05:03:38.277Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T05:03:57.341Z",
+          "text": "Caption 6 platform validator ok, tayang Sab 5 Des 2026 19:00 WIB; 3 scheduled review (6/8/12 Des 19:30 WIB); deliver GREEN, sign + C2PA VALID. Lesson PLUSHFORGE dicatat."
+        }
+      ],
+      "doneAt": "2026-11-29T05:03:57.341Z"
     },
     {
       "id": "review",
@@ -296,9 +313,128 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-11-29T04:13:45.675Z",
+      "doing": "Sesi B selesai (commit 5e9fa4a3): VO Cartesia 94.8s dikunci (film 98.5s incl outro), style PLUSHFORGE Remotion+R3F (exposure 0.85, env 0.35, AO, hdri warmStudio), 8 adegan + outro, 32 HUD card, karaoke y1290. Juri buta R1 2.83 → R2 L4 M4 D4 C3 Mo5 R3 avg 3.83 LOLOS. look.json OK (R4 karena @AudiraSains 34px di AudiraOutro), camera.json skor 5, THEME_CHECK 8/8. G18c estimasi: VO -16 LUFS vs SFX efektif -30 LUFS + ducking ≈14 LU (belum diukur di mix final).",
+      "command": "cd project && npm run render:final",
+      "files": [
+        "STATUS.json (handover)",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/compare.jpg",
+        "draft/look.json",
+        "NOTES.md",
+        "docs/SCRIPT.md (caption saja)",
+        "research/SOURCE_REGISTER.md (caption saja)"
+      ],
+      "next": "Sesi C tahap 9: gerbang acc — tampilkan draft/DRAFT_SHEET.jpg + draft/compare.jpg, skor juri 3.83, durasi 98.5s, G18c estimasi 14 LU; acc di muka tercatat di NOTES.md. Lalu di project/: npm run render:final (background, --vo --sfx, -14 LUFS, TP < -1), QA + ukur G18c nyata. Tahap 10: caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, audira_validate_social_captions, 3 scheduled task review. Poles opsional bila sempat: F7 payoff tampak punggung beruang, F1 ubur-ubur kecil.",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T04:41:57.845Z",
+      "doing": "Sesi C: render final TidurFinal (npm run render:final, background)",
+      "command": "cd project && npm run render:final",
+      "files": [
+        "FINAL*.mp4",
+        "NOTES.md",
+        "SOCIAL_CAPTIONS.md"
+      ],
+      "next": "QA final + ukur G18c nyata, lalu tahap 10 caption 6 platform + validator + 3 scheduled task review",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T04:44:11.811Z",
+      "doing": "Sesi C: render final berjalan di background (66 part, parallel-safe, log out/render-final.log) → ../FINAL_MISTERI_TIDUR.mp4. G18c nyata pre-mix: VO -15.9 LUFS, SFX ducked -30.7, gap 14.8 LU (OK). SOCIAL_CAPTIONS.md selesai, validator ok, tayang Sabtu 5 Des 2026 19:00 WIB. 3 scheduled task review dibuat (audira-sains-ep17-review-24h/72h/7d: 6, 8, 12 Des 19:30 WIB). Acc final tercatat (approved true).",
+      "command": "cd project && npm run render:final -- --comp=TidurFinal --out=../FINAL_MISTERI_TIDUR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --parallel-safe",
+      "files": [
+        "FINAL_MISTERI_TIDUR.mp4",
+        "out/render-final.log",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Bila render selesai: cek ekor log (LUFS -14, TP < -1, QA), update stage final done + delivery done (lesson), NOTES.md ringkas sesi C, commit hanya file EP17. Bila render mati: jalankan ulang perintah yang sama (render:final melewati part yang sudah ada).",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T04:44:11.811Z",
+      "doing": "Sesi C: render final berjalan di background (66 part, parallel-safe, log out/render-final.log) → ../FINAL_MISTERI_TIDUR.mp4. G18c nyata pre-mix: VO -15.9 LUFS, SFX ducked -30.7, gap 14.8 LU (OK). SOCIAL_CAPTIONS.md selesai, validator ok, tayang Sabtu 5 Des 2026 19:00 WIB. 3 scheduled task review dibuat (audira-sains-ep17-review-24h/72h/7d: 6, 8, 12 Des 19:30 WIB). Acc final tercatat (approved true).",
+      "command": "cd project && npm run render:final -- --comp=TidurFinal --out=../FINAL_MISTERI_TIDUR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --parallel-safe",
+      "files": [
+        "FINAL_MISTERI_TIDUR.mp4",
+        "out/render-final.log",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Bila render selesai: cek ekor log (LUFS -14, TP < -1, QA), update stage final done + delivery done (lesson), NOTES.md ringkas sesi C, commit hanya file EP17. Bila render mati: jalankan ulang perintah yang sama (render:final melewati part yang sudah ada).",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-29T05:03:57.614Z"
     }
   ],
-  "session": 3,
+  "session": 4,
   "sessionLog": [
     {
       "no": 2,
@@ -313,37 +449,13 @@
       "phase": "B",
       "phaseNo": 2,
       "at": "2026-11-29T02:58:23.068Z"
+    },
+    {
+      "no": 4,
+      "title": "EP17 Misteri Tidur · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-29T04:13:45.675Z"
     }
-  ],
-  "handover": {
-    "at": "2026-11-29T03:58:10.826Z",
-    "doing": "Tahap 8 putaran 2/2 PLUSHFORGE: subagen poles (otak bersih + hidra G22, set per adegan, rat/kid plush, kartu tidak tutup AUDIRA) lalu npm run draft -- TidurPreview. Juri putaran 1 = 2.83 (L3 M3 D3 C2 Mo4 R2), dicatat record_score jury.",
-    "files": [
-      "project/src/episodes/tidur/scenes.tsx",
-      "project/src/episodes/tidur/parts.tsx",
-      "project/src/episodes/tidur/TidurFilm.tsx",
-      "project/src/Root.tsx",
-      "project/sfx/cues/auto.py",
-      "SHOTLIST.md",
-      "draft/DRAFT_SHEET.jpg",
-      "draft/THEME_CHECK.md"
-    ],
-    "next": "Juri buta putaran 2 (qa/jury.md di F:/AUDIRA-EPISODES/.claude/skills/audira-motion/qa/jury.md) → record_score. ≥3.8 lolos; ≥3.5 tanpa aspek <2.5 near-pass DITERIMA; <3.5 G21 ganti style (BACKROOMS lalu FILMNOIR/MISTISFORGE). Lalu sessionBoundary → sesi C.",
-    "snapshot": {
-      "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
-      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": "PLUSHFORGE",
-      "memoryEpisode": "sains-anak-EP17",
-      "currentStage": "draft",
-      "gates": {
-        "final": {
-          "approved": false,
-          "status": "pending"
-        }
-      },
-      "voPath": null,
-      "draftScores": [],
-      "finals": []
-    }
-  }
+  ]
 }
