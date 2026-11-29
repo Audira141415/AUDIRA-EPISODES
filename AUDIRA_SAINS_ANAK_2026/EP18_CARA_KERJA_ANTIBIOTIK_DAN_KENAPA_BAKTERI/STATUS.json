@@ -3,9 +3,9 @@
   "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:51.868Z",
-  "updatedAt": "2026-11-25T09:34:11.286Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-29T03:40:42.261Z",
+  "currentStage": "draft",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,9 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [],
+      "doneAt": "2026-11-29T02:55:14.806Z"
     },
     {
       "id": "script",
@@ -60,29 +61,58 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T02:58:07.545Z",
+          "text": "project/ disalin dari EP16 (tanpa node_modules/out/models/blender/audio/episodes); node_modules = junction ke EP05; kit NEKAT disalin ke src/kits/nekat (+ public/nekat Lilita, public/fonts PlusJakartaSans); GLB bottle/sink/doctor di public/models/; brand SAINS svg di public/brand/; folder src/episodes/antibiotik kosong, Root.tsx masih milik EP16 (Laut) → ganti di tahap 7."
+        }
+      ],
+      "doneAt": "2026-11-29T02:58:07.545Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T03:01:44.399Z",
+          "text": "Cartesia VO 93.57s, 203 kata, dikunci sebagai master clock (public/audio/vo.wav + vo-words.json). Film 96s, outro 93-96."
+        }
+      ],
+      "doneAt": "2026-11-29T03:01:44.399Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T02:58:48.002Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-29T03:16:03.908Z",
+          "text": "AntibiotikFilm NEKAT: 8 adegan, 35 kartu kinetik, counter BAKTERI KEBAL ×1→×128, chip LEVEL 1–4, GLB bottle/doctor/sink, sfx.wav -26 LUFS 20 suara, cover style/cover-topic.png"
+        }
+      ],
+      "doneAt": "2026-11-29T03:16:03.908Z",
+      "startedAt": "2026-11-27T03:15:21.183Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "in_progress",
+      "notes": [
+        {
+          "at": "2026-11-29T03:40:42.261Z",
+          "text": "NEKAT juri buta 2 putaran: 3.00 (r1, tercatat 2.83) dan 3.00 (r2). Di bawah 3.5 → G21 ganti style ke CHARACTERFLOW (cadangan NEGERI). Ulang tahap 4 docs style, VO 93.57s tetap."
+        }
+      ],
+      "startedAt": "2026-11-29T03:40:42.261Z"
     },
     {
       "id": "final",
@@ -109,7 +139,80 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP18"
+    "memoryEpisode": "sains-anak-EP18",
+    "style": "NEKAT",
+    "engine": "remotion",
+    "shortTitle": "Antibiotik"
   },
-  "syncedAt": "2026-11-25T09:34:11.286Z"
+  "syncedAt": "2026-11-29T02:58:48.002Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-29T02:55:24.873Z",
+      "doing": "Sesi A selesai: style NEKAT (AI, approved yes), engine remotion (Remotion+R3F). Kit NEKAT dipakai hanya sebagai resep look clay + tata bahasa counter \"BAKTERI KEBAL ×N\" (director kit maks ±45 dtk, tidak dipakai). Naskah 203 kata (~86 dtk), 8 chapter c00–c07, TTS memakai \"Audira\". STORYBOARD 6 stasiun di meja lab clay: S1 cawan petri (hook 2019·1,27 juta; LEVEL1 Fleming 1928/Nobel 1945), S2 tembok bata dinding sel (penisilin), S3 lapangan koloni (mutan oranye ×2×4×8), S4 jembatan plasmid + enzim gunting (×64), S5 papan data 1 dari 6 · WHO 2023 + Fleming 1945, S6 tameng resep dokter + wastafel GLB, lalu outro SAINS. GLB: doctor-d49de0 (opsional), prop/scrub-sink-station-3cefec, ultra/bottle-ca0f79. Palet bakteri #4F8EF7, mutan #FF8A2B, bahaya #E2574C, bg #EAF4EC; font Lilita One + Plus Jakarta Sans. Acc di muka pengguna 2026-11-29 dicatat di NOTES.md (membuka gerbang tahap 9). Cadangan G21: CHARACTERFLOW lalu NEGERI. Cover topik dirender di Sesi B dari frame hook.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md (teks VO saja)",
+        "F:/AUDIRA-SKILL-MOTION/kits/nekat/KIT.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion+R3F ala EP16 project/src/{core,episodes,kits,scenes,brand}), lalu VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, adegan + SFX, draf npm run draft + juri buta.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NEKAT",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP18 Antibiotik · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-29T02:55:24.873Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-29T02:55:24.873Z",
+    "doing": "Sesi A selesai: style NEKAT (AI, approved yes), engine remotion (Remotion+R3F). Kit NEKAT dipakai hanya sebagai resep look clay + tata bahasa counter \"BAKTERI KEBAL ×N\" (director kit maks ±45 dtk, tidak dipakai). Naskah 203 kata (~86 dtk), 8 chapter c00–c07, TTS memakai \"Audira\". STORYBOARD 6 stasiun di meja lab clay: S1 cawan petri (hook 2019·1,27 juta; LEVEL1 Fleming 1928/Nobel 1945), S2 tembok bata dinding sel (penisilin), S3 lapangan koloni (mutan oranye ×2×4×8), S4 jembatan plasmid + enzim gunting (×64), S5 papan data 1 dari 6 · WHO 2023 + Fleming 1945, S6 tameng resep dokter + wastafel GLB, lalu outro SAINS. GLB: doctor-d49de0 (opsional), prop/scrub-sink-station-3cefec, ultra/bottle-ca0f79. Palet bakteri #4F8EF7, mutan #FF8A2B, bahaya #E2574C, bg #EAF4EC; font Lilita One + Plus Jakarta Sans. Acc di muka pengguna 2026-11-29 dicatat di NOTES.md (membuka gerbang tahap 9). Cadangan G21: CHARACTERFLOW lalu NEGERI. Cover topik dirender di Sesi B dari frame hook.",
+    "files": [
+      "style/STYLE_DECISION.md",
+      "docs/STORYBOARD.md",
+      "docs/ASSET_MANIFEST.md",
+      "docs/ART_DIRECTION.md",
+      "docs/SCRIPT.md (teks VO saja)",
+      "F:/AUDIRA-SKILL-MOTION/kits/nekat/KIT.md"
+    ],
+    "next": "Sesi B: mulai tahap setup (scaffold Remotion+R3F ala EP16 project/src/{core,episodes,kits,scenes,brand}), lalu VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, adegan + SFX, draf npm run draft + juri buta.",
+    "snapshot": {
+      "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": "NEKAT",
+      "memoryEpisode": "sains-anak-EP18",
+      "currentStage": "setup",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }

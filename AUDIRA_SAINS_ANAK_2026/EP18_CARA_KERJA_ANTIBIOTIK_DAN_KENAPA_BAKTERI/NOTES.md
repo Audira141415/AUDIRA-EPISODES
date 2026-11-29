@@ -18,3 +18,13 @@
 | 24j | | | | |
 | 72j | | | | |
 | 7h | | | | |
+
+## Acc di muka pengguna (2026-11-29)
+
+> "patuhi aturan mcp jgn melangkahi dan approve sampai vidoe jadi"
+
+Membuka gerbang tahap 9 (render final). Gerbang juri buta, look.json, audio G18 dan caption tetap berlaku.
+
+## Sesi A (2026-11-29)
+- Style NEKAT (dipilih AI), engine Remotion + R3F; kit dipakai sebagai resep look + tata bahasa counter xN, bukan director (kit maks ~45 dtk).
+- Naskah 203 kata (~86 dtk), tidak dipadatkan; teks TTS memakai "Audira".

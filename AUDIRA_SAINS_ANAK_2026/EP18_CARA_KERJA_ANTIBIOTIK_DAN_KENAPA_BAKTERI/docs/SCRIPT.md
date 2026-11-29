@@ -1,6 +1,6 @@
 # Naskah — Cara Kerja Antibiotik dan Kenapa Bakteri Semakin Kebal
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
+> FINAL tahap 4 (2026-11-29), style NEKAT. 203 kata VO (~86 dtk). "Audira" ditulis begini untuk TTS; layar tetap AUDIRA.
 > Short: 190–210 kata @135–150 WPM.
 
 ## c00_hook — Hook
@@ -8,7 +8,7 @@
 - Kata: **26** · estimasi **11 dtk**
 - Visual: Layar gelap, bakteri 3D membesar; HUD "1,27 juta" muncul di samping bakteri yang menolak tetesan obat.
 
-> Tahun 2019, kuman yang kebal obat menewaskan 1,27 juta orang. Obatnya ada, tapi kumannya sudah tahu cara selamat. Ini cerita AUDIRA tentang perang yang tidak terlihat.
+> Tahun 2019, kuman yang kebal obat menewaskan 1,27 juta orang. Obatnya ada, tapi kumannya sudah tahu cara selamat. Ini cerita Audira tentang perang yang tidak terlihat.
 
 ## c01_intro — Intro
 
@@ -57,7 +57,7 @@
 - Kata: **25** · estimasi **11 dtk**
 - Visual: Bakteri oranye terjepit di antara tameng "resep dokter" dan "cuci tangan"; lalu kartu outro AUDIRA.
 
-> Jadi yang kebal bukan kita, tapi bakterinya. Obat baru masih sedikit. Pakai antibiotik hanya dengan resep dokter, dan cuci tangan. Ikuti AUDIRA untuk sains berikutnya.
+> Jadi yang kebal bukan kita, tapi bakterinya. Obat baru masih sedikit. Pakai antibiotik hanya dengan resep dokter, dan cuci tangan. Ikuti Audira untuk sains berikutnya.
 
 ## Opsi hook lain
 
