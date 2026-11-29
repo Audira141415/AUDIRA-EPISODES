@@ -1,6 +1,8 @@
 # Naskah — Misteri Tidur: Kenapa Semua Makhluk Hidup Harus Tidur
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
+Style: PLUSHFORGE
+
+> FINAL tahap 4 (2026-11-29). VO = 207 kata. Teks TTS (display/spoken, "Audira") di `docs/script-lines.json`; salin ke `project/script-lines.json` saat scaffold.
 > Short: 190–210 kata @135–150 WPM.
 
 ## c00_hook — Hook

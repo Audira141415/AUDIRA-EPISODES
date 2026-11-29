@@ -3,9 +3,9 @@
   "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:51.691Z",
-  "updatedAt": "2026-11-25T09:34:11.268Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-29T04:11:50.540Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T02:50:47.338Z",
+          "text": "PLUSHFORGE dipilih AI (kamar tidur boneka kain, cocok anak + tema tidur). Engine Remotion+R3F. Cadangan G21: BACKROOMS, FILMNOIR/MISTISFORGE."
+        }
+      ],
+      "doneAt": "2026-11-29T02:50:47.338Z"
     },
     {
       "id": "script",
@@ -60,29 +66,54 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T02:58:14.786Z",
+          "text": "project/ disalin dari EP16 (tanpa episodes/laut, audio, blender, models besar); node_modules symlink ke EP05; 6 GLB disalin ke public/models/polyfork (AssetModel id=nama file); script-lines.json di project/; Root.tsx dibersihkan dari Laut."
+        }
+      ],
+      "doneAt": "2026-11-29T02:58:14.786Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T03:01:16.693Z",
+          "text": "VO Cartesia dikunci 94.80 s, 224 kata timing (vo-words.json). Film 98.5 s = VO + outro 95.3–98.5. Potongan: hook 0–7.7, intro 7.7–17.3, ubur 17.3–33.4, tikus 33.4–44.8, burung 44.8–54.55, otak 54.55–65.85, ingatan 65.85–85.98, payoff 85.98–95.3, outro."
+        }
+      ],
+      "doneAt": "2026-11-29T03:01:16.693Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T02:58:47.957Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-29T02:57:36.911Z",
+      "startedAt": "2026-11-29T02:57:36.911Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T04:11:50.540Z",
+          "text": "Juri buta PLUSHFORGE: R1 2.83 → R2 3.83 LOLOS (L4 M4 D4 C3 Mo5 R3). look.json OK (ceil L5 M5 D5 C5 R4), camera 5. THEME_CHECK 8/8 ya. SFX stem -26 LUFS; G18c estimasi 14 LU (VO -16 vs SFX efektif -30), diukur saat render final."
+        }
+      ],
+      "doneAt": "2026-11-29T04:11:50.540Z"
     },
     {
       "id": "final",
@@ -109,7 +140,210 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP17"
+    "memoryEpisode": "sains-anak-EP17",
+    "style": "PLUSHFORGE",
+    "engine": "remotion",
+    "shortTitle": "Misteri Tidur",
+    "fallbackStyles": [
+      "BACKROOMS",
+      "FILMNOIR",
+      "MISTISFORGE"
+    ],
+    "voSeconds": 94.8,
+    "filmSeconds": 98.5,
+    "juryBest": 3.83,
+    "juryRounds": 2
   },
-  "syncedAt": "2026-11-25T09:34:11.268Z"
+  "syncedAt": "2026-11-29T02:58:47.958Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-29T02:55:07.716Z",
+      "doing": "Sesi A selesai (tahap 0–4). Style PLUSHFORGE, engine Remotion 4 + R3F. Naskah final 207 kata (est. 83–92 dtk). Docs fase A lengkap: STYLE_DECISION, ART_DIRECTION, STORYBOARD (c00–c07 + outro), ASSET_MANIFEST, SCRIPT final, docs/script-lines.json (display AUDIRA / spoken Audira, angka ditulis kata). Acc di muka pengguna dicatat di NOTES.md: \"patuhi aturan mcp jgn melangkahi dan approve sampai vidoe jadi\".",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/script-lines.json",
+        "NOTES.md"
+      ],
+      "next": "Sesi B · Produksi, mulai tahap 5 setup:\n1. Scaffold project/ seperti EP16 (Remotion + R3F + kit PLUSHFORGE `F:/AUDIRA-SKILL-MOTION/kits/PLUSHFORGE`). Salin docs/script-lines.json ke project/.\n2. Tahap 6 VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, lalu kunci.\n3. Tahap 7 adegan c00–c07 + SFX. GLB: animal/moon-jellyfish-0fa43c, animal/rat-base, animal/owl-base, prop/bed-6e10e8, prop/bedside-table-740c6b, character/kid-in-a-bedsheet-f9c403. Material plushMaps/feltMaps. Memory params: APPLE_STUDIO_CLEAN, exposure 0.85, env 0.35, AO, hdri warmStudio.\n4. Tahap 8 `npm run draft` + juri buta. G21 fallback: BACKROOMS lalu FILMNOIR/MISTISFORGE. Jangan pakai style yang dilarang (lihat STYLE_DECISION).",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T02:58:23.068Z",
+      "doing": "Sesi B s2: tahap 5 setup selesai lalu context guard (baseline konteks besar) memaksa pindah sesi.",
+      "files": [
+        "project/src/Root.tsx",
+        "project/script-lines.json",
+        "project/public/models/polyfork/",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md"
+      ],
+      "next": "Lanjut Sesi B tahap 6 VO lalu 7–8. Detail scaffold: project/ = salinan EP16/project (scripts, sfx tanpa cues, src tanpa episodes/laut, public brand/fonts/hdri/textures); node_modules symlink ke EP05/project/node_modules; Root.tsx sudah bersih dari Laut — tambahkan Composition TidurPreview/TidurFinal (PRESETS). GLB ada di project/public/models/polyfork/ (moon-jellyfish-0fa43c, rat-base, owl-base, bed-6e10e8, bedside-table-740c6b, kid-in-a-bedsheet-f9c403) → pakai <AssetModel id=\"rat-base\" .../> lalu timpa material dengan plushMaps/feltMaps dari src/kits/plushforge/lib/fabric.ts. Template film: salin pola EP16/project/src/episodes/laut (LautFilm.tsx: FilmScene + HudCard + Subtitle y=1290 + Voiceover + AudiraOutro + AudiraSignature; timeline.ts helper spline/glide/pop) ke src/episodes/tidur/. Kit scene: src/kits/plushforge/scene/Bedroom3D.tsx, Plush3D.tsx. Params memory: APPLE_STUDIO_CLEAN, exposure 0.85, env 0.35, AO, hdri warmStudio. VO: audira_generate_voiceover dari project/script-lines.json (spoken), outputPath project/public/audio/vo.wav, wordsPath project/public/audio/vo-words.json, lalu npm run vo. AudiraOutro code=\"SAINS\", signature @AudiraSains, bordir AUDIRA di bantal. Draft: npm run draft -- TidurPreview, juri buta record_score.",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T03:00:19.514Z",
+      "doing": "Sesi B s3: tahap 6 VO Cartesia dari script-lines.json spoken → project/public/audio/vo.wav + vo-words.json",
+      "files": [
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json"
+      ],
+      "next": "npm run vo, kunci VO, tulis src/episodes/tidur/timeline.ts, lalu adegan (pola EP16 laut: LautFilm/parts/scenes/timeline)",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T03:03:09.285Z",
+      "doing": "Sesi B s3: VO dikunci 94.80 s; src/episodes/tidur/timeline.ts ditulis (SCENES + CUE dari vo-words.json, film 98.5 s, outro 95.3). Tahap 7 adegan dioper ke subagent: TidurFilm.tsx/parts.tsx/scenes.tsx pola EP16 laut, Composition TidurPreview/TidurFinal, sfx cues, lalu npm run draft -- TidurPreview.",
+      "files": [
+        "project/src/episodes/tidur/timeline.ts",
+        "project/public/audio/vo.wav",
+        "project/public/audio/vo-words.json",
+        "project/public/audio/vo.timing.json"
+      ],
+      "next": "Bila src/episodes/tidur/TidurFilm.tsx belum ada atau tsc gagal: lanjutkan tahap 7 (pola EP16/project/src/episodes/laut). Lalu tahap 8: npm run draft -- TidurPreview, juri buta subagent (qa/jury.md) → record_score judge jury style PLUSHFORGE.",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T03:58:10.826Z",
+      "doing": "Tahap 8 putaran 2/2 PLUSHFORGE: subagen poles (otak bersih + hidra G22, set per adegan, rat/kid plush, kartu tidak tutup AUDIRA) lalu npm run draft -- TidurPreview. Juri putaran 1 = 2.83 (L3 M3 D3 C2 Mo4 R2), dicatat record_score jury.",
+      "files": [
+        "project/src/episodes/tidur/scenes.tsx",
+        "project/src/episodes/tidur/parts.tsx",
+        "project/src/episodes/tidur/TidurFilm.tsx",
+        "project/src/Root.tsx",
+        "project/sfx/cues/auto.py",
+        "SHOTLIST.md",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/THEME_CHECK.md"
+      ],
+      "next": "Juri buta putaran 2 (qa/jury.md di F:/AUDIRA-EPISODES/.claude/skills/audira-motion/qa/jury.md) → record_score. ≥3.8 lolos; ≥3.5 tanpa aspek <2.5 near-pass DITERIMA; <3.5 G21 ganti style (BACKROOMS lalu FILMNOIR/MISTISFORGE). Lalu sessionBoundary → sesi C.",
+      "snapshot": {
+        "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PLUSHFORGE",
+        "memoryEpisode": "sains-anak-EP17",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 3,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP17 Misteri Tidur · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-29T02:55:07.715Z"
+    },
+    {
+      "no": 3,
+      "title": "EP17 Misteri Tidur · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-29T02:58:23.068Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-29T03:58:10.826Z",
+    "doing": "Tahap 8 putaran 2/2 PLUSHFORGE: subagen poles (otak bersih + hidra G22, set per adegan, rat/kid plush, kartu tidak tutup AUDIRA) lalu npm run draft -- TidurPreview. Juri putaran 1 = 2.83 (L3 M3 D3 C2 Mo4 R2), dicatat record_score jury.",
+    "files": [
+      "project/src/episodes/tidur/scenes.tsx",
+      "project/src/episodes/tidur/parts.tsx",
+      "project/src/episodes/tidur/TidurFilm.tsx",
+      "project/src/Root.tsx",
+      "project/sfx/cues/auto.py",
+      "SHOTLIST.md",
+      "draft/DRAFT_SHEET.jpg",
+      "draft/THEME_CHECK.md"
+    ],
+    "next": "Juri buta putaran 2 (qa/jury.md di F:/AUDIRA-EPISODES/.claude/skills/audira-motion/qa/jury.md) → record_score. ≥3.8 lolos; ≥3.5 tanpa aspek <2.5 near-pass DITERIMA; <3.5 G21 ganti style (BACKROOMS lalu FILMNOIR/MISTISFORGE). Lalu sessionBoundary → sesi C.",
+    "snapshot": {
+      "episode": "EP17_MISTERI_TIDUR_KENAPA_SEMUA_MAKHLUK_HIDUP",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": "PLUSHFORGE",
+      "memoryEpisode": "sains-anak-EP17",
+      "currentStage": "draft",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }
