@@ -3,9 +3,9 @@
   "episode": "EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:56.538Z",
-  "updatedAt": "2026-11-25T09:34:16.093Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-29T23:38:25.412Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:33:34.715Z",
+          "text": "TIMEFORGE remotion, museum waktu perunggu, 9 stasiun"
+        }
+      ],
+      "doneAt": "2026-11-29T13:33:38.016Z"
     },
     {
       "id": "script",
@@ -60,29 +66,65 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:36:43.569Z",
+          "text": "sync: proyek render sudah disiapkan"
+        }
+      ],
+      "doneAt": "2026-11-22T16:43:41.539Z",
+      "startedAt": "2026-11-22T16:43:41.539Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:38:04.865Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-11-29T18:08:09.190Z",
+          "text": "VO r2 dikunci 95.79s (Cartesia 3 takes, speed 0.94; ending dipecah titik, tempo max 1.21x di kutipan Jim—diterima). -16 LUFS di project/public/audio/vo.wav. Cut snap: 8.43,18.43,27.81,37.82,50.04,62.03,76.90,87.93. Scaffold diperbaiki: full starter disalin + npm install (lock starter tak sinkron), smoke OK."
+        }
+      ],
+      "doneAt": "2026-11-29T18:08:09.190Z",
+      "startedAt": "2026-11-29T13:37:04.102Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T23:25:52.727Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-29T18:26:42.258Z",
+      "startedAt": "2026-11-29T18:26:42.258Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T23:25:52.727Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): diversity 29.5 < 30; frame f2607.png crushLo 3% > 2%. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-11-29T23:38:25.411Z",
+          "text": "Jury round 1 LOLOS 3.83 (L4 M4 D3 C3 Mo5 R4). Sheet: draft/DRAFT_SHEET.jpg. look ceilings all ≥4, camera 5/5. G18c gap 17.6 LU PASS. Cover audit LOLOS (SSIM 0.75). THEME_CHECK 8/8 ya."
+        }
+      ],
+      "doneAt": "2026-11-29T23:38:25.411Z",
+      "startedAt": "2026-11-29T18:25:55.533Z"
     },
     {
       "id": "final",
@@ -109,7 +151,145 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP59"
+    "memoryEpisode": "sejarah-sepak-bola-EP59",
+    "style": "TIMEFORGE",
+    "engine": "remotion",
+    "shortTitle": "Redmond Olimpiade",
+    "wordCount": 196,
+    "estimatedDuration": {
+      "wordCount": 196,
+      "minSec": 84,
+      "maxSec": 98
+    }
   },
-  "syncedAt": "2026-11-25T09:34:16.093Z"
+  "syncedAt": "2026-11-29T23:25:52.727Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-29T13:34:00.436Z",
+      "doing": "Sesi A selesai: riset 7 sumber (Redmond Barcelona 3 Agu 1992, semifinal 400 m heat 1, DNF; R1 45.03, QF 45.02; 8 operasi, mundur Seoul 1988 90 dtk sebelum start; hamstring robek ~150 m; ayah Jim menerobos keamanan; 65.000 penonton; Jim pembawa obor London 2012, wafat Okt 2022 usia 81). Naskah final 196 kata (c00_hook..c07_payoff, akhir 'Ini Audira.'). Style TIMEFORGE, engine remotion (R3F), konsep museum waktu perunggu: 9 stasiun pedestal (S1 jatuh, S2 papan skor, S3 klinik+jam Seoul, S4 45,03, S5 hamstring+tandu, S6 tribun+ayah, S7 finis+DNF, S8 obor+memoriam, S9 hero monumen), satu stasiun terlihat per shot. Patung perunggu GLB outfield-player-2b742a, metalness 0.9. Best params DOCUMENTARY_WARM, exposure 1, env 0.55, AO, warmStudio. Acc render final sudah diberikan di muka (dicatat NOTES.md).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md (teks VO saja)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion+R3F kit TIMEFORGE), lalu VO Cartesia (voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, ~85 dtk), adegan 9 stasiun + SFX, npm run draft + juri buta (maks 2 putaran; LOLOS ≥3.8 atau near-pass ≥3.5).",
+      "snapshot": {
+        "episode": "EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TIMEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP59",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T13:37:16.247Z",
+      "doing": "Sesi B s2 (cut di ambang konteks, baseline sistem besar): tahap 5 scaffold SELESAI — project/ dibuat via `node F:/AUDIRA-SKILL-MOTION/new-project.mjs project --kit=timeforge`; `npm ci` dijalankan di background (cek project/node_modules lengkap, ulangi `npm ci` bila belum, lalu `npm run check-env` + `npm run smoke`). Tahap 6 VO: audio/vo.wav + audio/vo-words.json dibuat Cartesia voice 04b567df, 98.86 dtk, 196 kata, teks = naskah final SCRIPT.md (akhir 'Ini Audira.'). PERINGATAN tempo: chunk 'Yang orang ingat dari Barcelona bukan juaranya, tapi ayah dan anak yang finis bersama' 1.45x lebih cepat dari median — dengarkan/cek vo-words; bila terdengar terburu, regen VO dengan takes:3 (atau pisah kalimat itu dengan titik) sebelum dikunci. Belum: npm run vo, normalize −16 LUFS, salin ke project/public/audio.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "audio/vo.wav",
+        "audio/vo-words.json",
+        "project/"
+      ],
+      "next": "Sesi B lanjutan (tahap 6 selesaikan → 7 → 8): kunci VO (cek chunk cepat), `npm run vo -- public/audio/vo.wav`, snap cut ke batas kata (python F:/AUDIRA-SKILL-MOTION/scripts/snap_vo_cuts.py), bangun 9 stasiun museum waktu perunggu TIMEFORGE (STORYBOARD.md) + SHOTLIST.md + `npm run sfx` (G18c VO ≥12 LU di atas SFX), lalu `npm run draft -- <PreviewCompId>` + juri buta record_score (LOLOS ≥3.8 tanpa aspek <3; near-pass ≥3.5 tanpa <2.5; maks 2 putaran/style; G21 ganti style, DILARANG VOXELVERSE/BATIKFORGE/TACTICBOARD/FILM16). Lalu handover newSession ke sesi C.",
+      "snapshot": {
+        "episode": "EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TIMEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP59",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T18:08:11.534Z",
+      "doing": "s3 tahap 7: subagent membangun src/episodes/redmond (9 stasiun TIMEFORGE, model EP57 djokovic) + SHOTLIST + sfx",
+      "files": [
+        "project/src/episodes/redmond/",
+        "project/src/Root.tsx",
+        "docs/SHOTLIST.md"
+      ],
+      "next": "tahap 8: npm run draft -- RedmondPreview, juri buta, record_score jury",
+      "snapshot": {
+        "episode": "EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TIMEFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP59",
+        "currentStage": "animation",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 3,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP59 Redmond Olimpiade · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-29T13:34:00.435Z"
+    },
+    {
+      "no": 3,
+      "title": "EP59 Redmond Olimpiade · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-29T13:37:16.247Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-29T18:08:11.534Z",
+    "doing": "s3 tahap 7: subagent membangun src/episodes/redmond (9 stasiun TIMEFORGE, model EP57 djokovic) + SHOTLIST + sfx",
+    "files": [
+      "project/src/episodes/redmond/",
+      "project/src/Root.tsx",
+      "docs/SHOTLIST.md"
+    ],
+    "next": "tahap 8: npm run draft -- RedmondPreview, juri buta, record_score jury",
+    "snapshot": {
+      "episode": "EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "TIMEFORGE",
+      "memoryEpisode": "sejarah-sepak-bola-EP59",
+      "currentStage": "animation",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP59_MOMEN_PALING_MENGHARUKAN_DALAM_SEJARAH_O/audio/vo.wav",
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }

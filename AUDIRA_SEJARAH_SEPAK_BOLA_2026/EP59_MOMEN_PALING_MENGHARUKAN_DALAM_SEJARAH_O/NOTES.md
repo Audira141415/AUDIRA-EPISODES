@@ -18,3 +18,8 @@
 | 24j | | | | |
 | 72j | | | | |
 | 7h | | | | |
+
+## Acc gerbang render final (diberikan di muka, 2026-11-29)
+> "jalankan langsung 5 task sampai ke pembuatan video final berhasil ... setiap hand over langsung mulai jgn menunggu manual"
+
+Render final boleh langsung jalan bila juri LOLOS atau near-pass.

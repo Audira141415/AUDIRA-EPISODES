@@ -1,6 +1,6 @@
 # Naskah — Momen Paling Mengharukan dalam Sejarah Olimpiade yang Bikin Nangis
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
+> FINAL tahap 4 (2026-11-29), style TIMEFORGE. Durasi dikunci dari VO Cartesia di sesi B.
 > Short: 190–210 kata @135–150 WPM.
 
 ## c00_hook — Hook
@@ -57,7 +57,7 @@
 - Kata: **41** · estimasi **17 dtk**
 - Visual: Obor Olimpiade menyala di jalan kota London (callout "LONDON 2012 · PEMBAWA OBOR"), lalu kartu memoriam "JIM REDMOND · 2022 · 81 TAHUN". Hero shot penutup: dua siluet berangkulan di lintasan saat golden hour, kamera crane naik. Outro card AUDIRA.
 
-> Tak ada medali, tak ada waktu tercatat. Dua puluh tahun kemudian, Jim membawa obor Olimpiade London 2012. Ia wafat tahun 2022, usia delapan puluh satu. Yang orang ingat dari Barcelona bukan juaranya, tapi ayah dan anak yang finis bersama. Ini AUDIRA.
+> Tak ada medali. Tak ada waktu tercatat. Dua puluh tahun kemudian, Jim membawa obor Olimpiade London 2012. Ia wafat tahun 2022, di usia delapan puluh satu. Yang orang ingat dari Barcelona, bukan juaranya. Tapi ayah dan anak, yang finis bersama. Ini Audira.
 
 ## Opsi hook lain
 
