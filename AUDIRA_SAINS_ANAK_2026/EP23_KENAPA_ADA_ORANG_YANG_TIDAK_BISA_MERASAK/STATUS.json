@@ -3,9 +3,9 @@
   "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:52.757Z",
-  "updatedAt": "2026-11-25T09:34:11.377Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-30T19:40:09.946Z",
+  "currentStage": "final",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,15 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T14:51:21.518Z",
+          "text": "CIRCUITFORGE dipilih: saraf = jalur sirkuit alarm, Nav1.7 = gerbang/saklar, sinyal = arus ke otak. Juri 4.0 (cara-kerja-viral EP31). Alternatif CINESTORY, THERMALFORGE. Ditulis di QUEUE_5VIDEO.md."
+        }
+      ],
+      "startedAt": "2026-11-30T14:51:21.518Z",
+      "doneAt": "2026-11-30T15:03:21.604Z"
     },
     {
       "id": "script",
@@ -60,29 +67,63 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T15:10:11.299Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-30T15:10:28.336Z",
+          "text": "project/ dari starter via robocopy /XJ + junction polyfork manual ke E:/ASET glb; SERIES.json EXPLAINED salinan starter dihapus, channel SAINS @AudiraSains"
+        }
+      ],
+      "doneAt": "2026-11-30T15:10:28.336Z",
+      "startedAt": "2026-11-27T16:31:37.355Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T19:34:24.260Z",
+          "text": "VO Cartesia 94.85s dikunci, naskah dipangkas ~13 kata, timing whisper public/audio/vo-whisper.json"
+        }
+      ],
+      "doneAt": "2026-11-30T19:34:24.260Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T15:10:11.299Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-11-30T19:34:24.529Z",
+          "text": "Ep23Cipa.tsx 9 adegan CIRCUITFORGE + callout kinetik; SFX public/audio/sfx.wav 29 bunyi (docs/SHOTLIST.md); cover style/cover-topic.png"
+        }
+      ],
+      "doneAt": "2026-11-30T19:34:24.529Z",
+      "startedAt": "2026-11-27T05:18:45.019Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T19:38:59.840Z",
+          "text": "Putaran 2 juri buta LOLOS 3.83 (L4 M4 D4 C3 Mo5 R3); self 3.83. draft/DRAFT_SHEET.jpg, THEME_CHECK putaran 2 semua cocok."
+        }
+      ],
+      "doneAt": "2026-11-30T19:38:59.840Z"
     },
     {
       "id": "final",
@@ -109,7 +150,190 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP23"
+    "memoryEpisode": "sains-anak-EP23",
+    "style": "CIRCUITFORGE",
+    "engine": "remotion",
+    "shortTitle": "Tak Bisa Nyeri"
   },
-  "syncedAt": "2026-11-25T09:34:11.377Z"
+  "syncedAt": "2026-11-30T15:10:11.299Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-30T14:47:36.844Z",
+      "doing": "Antrean 5 video (_shared/QUEUE_5VIDEO.md): EP23 dimulai di sesi baru.",
+      "files": [
+        "../_shared/QUEUE_5VIDEO.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "docs/ART_DIRECTION.md"
+      ],
+      "next": "Sesi A: lanjut tahap yang belum done (style unik + cover), cek docs rule 12, lalu pindah ke sesi B.",
+      "snapshot": {
+        "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP23",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T14:51:32.331Z",
+      "doing": "Sesi A s2 (batas konteks): style CIRCUITFORGE dipilih + ditulis di _shared/QUEUE_5VIDEO.md (EP22=TERRARIUM). STATUS data: style CIRCUITFORGE, engine remotion, shortTitle \"Tak Bisa Nyeri\". Alasan: saraf=jalur PCB alarm, Nav1.7=gerbang/saklar MOSFET, sinyal=arus ke chip otak; juri 4.0 di cara-kerja-viral-EP31. Memori CIRCUITFORGE: gagal bila jadi dunia mainan; pakai komponen PCB (chip, trace, kapasitor), low-key glow, RoomEnvironment, FogExp2 0.018, finish CINEMA_TEAL_ORANGE, kamera d>=10 untuk 9:16. Alternatif: CINESTORY, THERMALFORGE. docs/SCRIPT.md sudah ada (200 kata, 8 chapter c00_hook..c07_payoff, TTS tulis \"Audira\").",
+      "files": [
+        "../_shared/QUEUE_5VIDEO.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "docs/ART_DIRECTION.md",
+        "docs/ASSET_CANDIDATES.md",
+        "style/STYLE_DECISION.md",
+        "draft/THEME_CHECK.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi A lanjutan (tahap 3-4): baca kits/circuitforge/KIT.md (alur cover); isi style/STYLE_DECISION.md (Style: CIRCUITFORGE, engine: remotion, alasan, kelemahan, alternatif, tanpa placeholder) + cover-reference; tulis ulang docs/ART_DIRECTION.md (Idea/Look/Materials/Palette/Typography/Depiction >=300 char), docs/STORYBOARD.md (>=6 baris Scene|Waktu|BG/MG/FG/HUD|Kamera|Audio, baris Style: CIRCUITFORGE), draft/THEME_CHECK.md & NOTES.md (hapus placeholder <STYLE>); buat docs/ASSET_MANIFEST.md (GLB via audira_search_assets: chip, kapasitor, otak/tangan); cover topik bila kit minta; update style done -> ikuti sessionBoundary ke sesi B.",
+      "snapshot": {
+        "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CIRCUITFORGE",
+        "memoryEpisode": "sains-anak-EP23",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:03:31.855Z",
+      "doing": "Sesi A selesai (2026-11-30): style CIRCUITFORGE (#18), engine remotion (R3F), shortTitle \"Tak Bisa Nyeri\". Naskah docs/SCRIPT.md 200 kata (~83 dtk), 8 chapter c00_hook..c07_payoff, TTS tulis \"Audira\". Metafora: saraf = jalur tembaga PCB, Nav1.7 = saklar MOSFET, sinyal sakit = pulsa amber ke chip OTAK (BGA); CIPA = gerbang terkunci, pulsa mati. Cyan = sentuh/panas/dingin tetap jalan; hijau = opioid. Storyboard 8 adegan + end + outro di satu papan PCB kontinu (stasiun SENSOR/LAB/GERBANG/OTAK/OBAT), callout 2006, 3 KELUARGA, SCN9A, NAV1.7, 2015, NALOXONE. GLB hanya aksen: stone-fire-pit-4136b0, table-candle-lantern-a7b5af, reagent-bottle-shelf-8fd723, brass-service-bell-5677fb, medicine-cabinet-a9f13d; sisanya komponen prosedural kit F:/AUDIRA-SKILL-MOTION/kits/circuitforge/. Memori wajib: RoomEnvironment PMREM 0.6, Finish CINEMA_TEAL_ORANGE exp 1 env 0.55 ao, FogExp2 #040e08 0.018 via useThree, hook dist 8 el 38, act 2-3 d>=10 fov 38-40, subtitle plate rgba(0,0,0,0.94). Hindari dunia mainan (EP01 QRIS gagal), kamera >3 hentakan/10 dtk, label terpotong. Cover topik belum: buat setelah scaffold (npm run cover, npm run audit:cover).",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion + kit circuitforge, cover topik), lalu VO Cartesia (voice 04b567df-2923-4b0c-896b-4b7df0a07e1a) dikunci, adegan + SFX, npm run draft + juri buta.",
+      "snapshot": {
+        "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CIRCUITFORGE",
+        "memoryEpisode": "sains-anak-EP23",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T19:40:09.946Z",
+      "doing": "Sesi B selesai (tahap 5–8). Style CIRCUITFORGE, engine Remotion + R3F, komposisi src/scenes/ep23/Ep23Cipa.tsx (EP23Preview/EP23Final). VO Cartesia dikunci 94,85 dtk 197 kata, offset 0, outro 2,9 dtk, film ±97,8 dtk. Draf juri buta putaran 2 LOLOS 3.83 (L4 M4 D4 C3 Mo5 R3); terlemah: sisi manusia tak tampil, label teks memikul makna F1/F2/F4, blob putih terpotong tepi kiri F1. look.json PASS, camera 5. THEME_CHECK.md semua \"ya\". G18c: VO -16.1 LUFS, SFX ter-duck -34.4 LUFS, gap 18.3 LU OK.",
+      "command": "npm run render:final -- --comp=EP23Final --out=out/FINAL_EP23.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/THEME_CHECK.md",
+        "draft/look.json",
+        "NOTES.md",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C: tahap 9 gerbang acc (tunjukkan draft/DRAFT_SHEET.jpg, skor juri 3.83, durasi ±97,8 dtk, G18c 18.3 LU, tunggu acc), lalu dari project/: npm run render:final -- --comp=EP23Final --out=out/FINAL_EP23.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav ; QA + npm run audit:cover -- <FINAL.mp4> style/cover-topic.png ; tahap 10 delivery (caption 6 platform, validasi, 3 scheduled review).",
+      "snapshot": {
+        "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CIRCUITFORGE",
+        "memoryEpisode": "sains-anak-EP23",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 5,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP23 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-11-30T14:47:36.844Z"
+    },
+    {
+      "no": 3,
+      "title": "EP23 Tak Bisa Nyeri · A3 (s3)",
+      "phase": "A",
+      "phaseNo": 3,
+      "at": "2026-11-30T14:51:32.330Z"
+    },
+    {
+      "no": 4,
+      "title": "EP23 Tak Bisa Nyeri · B1 (s4)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-30T15:03:31.855Z"
+    },
+    {
+      "no": 5,
+      "title": "EP23 Tak Bisa Nyeri · C1 (s5)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-30T19:40:09.946Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-30T19:40:09.946Z",
+    "doing": "Sesi B selesai (tahap 5–8). Style CIRCUITFORGE, engine Remotion + R3F, komposisi src/scenes/ep23/Ep23Cipa.tsx (EP23Preview/EP23Final). VO Cartesia dikunci 94,85 dtk 197 kata, offset 0, outro 2,9 dtk, film ±97,8 dtk. Draf juri buta putaran 2 LOLOS 3.83 (L4 M4 D4 C3 Mo5 R3); terlemah: sisi manusia tak tampil, label teks memikul makna F1/F2/F4, blob putih terpotong tepi kiri F1. look.json PASS, camera 5. THEME_CHECK.md semua \"ya\". G18c: VO -16.1 LUFS, SFX ter-duck -34.4 LUFS, gap 18.3 LU OK.",
+    "command": "npm run render:final -- --comp=EP23Final --out=out/FINAL_EP23.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav",
+    "files": [
+      "draft/DRAFT_SHEET.jpg",
+      "draft/THEME_CHECK.md",
+      "draft/look.json",
+      "NOTES.md",
+      "docs/SCRIPT.md",
+      "research/SOURCE_REGISTER.md"
+    ],
+    "next": "Sesi C: tahap 9 gerbang acc (tunjukkan draft/DRAFT_SHEET.jpg, skor juri 3.83, durasi ±97,8 dtk, G18c 18.3 LU, tunggu acc), lalu dari project/: npm run render:final -- --comp=EP23Final --out=out/FINAL_EP23.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav ; QA + npm run audit:cover -- <FINAL.mp4> style/cover-topic.png ; tahap 10 delivery (caption 6 platform, validasi, 3 scheduled review).",
+    "snapshot": {
+      "episode": "EP23_KENAPA_ADA_ORANG_YANG_TIDAK_BISA_MERASAK",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": "CIRCUITFORGE",
+      "memoryEpisode": "sains-anak-EP23",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }

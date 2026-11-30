@@ -59,6 +59,12 @@
 
 > Jadi rasa sakit memang menyebalkan, tapi dia penjaga yang menyelamatkan tubuhmu. Ikuti AUDIRA untuk sains lain yang bikin penasaran.
 
+## Teks VO terkunci (sesi B, Cartesia 94,85 dtk, 197 kata)
+
+> Teks yang diucapkan VO final (`project/public/audio/vo.wav`). Sumber kebenaran untuk caption tahap 10; blok per chunk di atas adalah draf.
+
+> Bayangkan tidak pernah merasakan sakit. Tangan terbakar, tulang patah, kamu tidak sadar. Kedengarannya hebat. Padahal sangat berbahaya. Halo, ini Audira. Kondisinya disebut ketidakpekaan nyeri bawaan. Orangnya lahir tanpa bisa merasakan sakit. Penyebab genetiknya baru terungkap pada 2006. Peneliti Cambridge meneliti 3 keluarga di Pakistan utara yang tidak pernah merasa sakit. Gen mereka dibandingkan, dan satu gen ternyata rusak di semuanya. Namanya SCN9A. Gen itu membuat pintu kecil bernama Nav1.7, di ujung saraf pembawa kabar sakit. Saat kulit tersayat, pintu terbuka, listrik mini mengalir, dan otak tahu: awas, sakit! Tanpa pintu itu, kabar tidak pernah sampai. Padahal sakit itu bukan musuh. Dia alarm. Anak dengan kondisi ini bisa menggigit lidahnya sampai luka, atau patah tulang tanpa sadar. Hidup mereka bisa lebih pendek. Mereka tetap bisa merasakan sentuhan, panas, dan dingin. Hanya sakitnya yang hilang. Pada 2015, peneliti London menemukan saraf tanpa Nav1.7 membuat banyak opioid alami. Obat naloxone, penahan opioid, mengurangi kebalnya. Dari sini muncul ide obat baru: menutup pintu Nav1.7. Tapi hasilnya sering lebih lemah dari harapan, karena tubuh tanpa pintu itu punya pereda nyeri alami ekstra. Jadi rasa sakit memang menyebalkan, tapi dia penjaga tubuhmu. Ikuti Audira untuk sains lain yang bikin penasaran.
+
 ## Opsi hook lain
 
 1. Ada orang yang bisa memegang api tanpa meringis. Dan itu bukan kekuatan super.
