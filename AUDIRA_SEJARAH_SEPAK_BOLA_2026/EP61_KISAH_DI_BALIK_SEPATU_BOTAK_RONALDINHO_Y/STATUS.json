@@ -3,9 +3,9 @@
   "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:56.889Z",
-  "updatedAt": "2026-11-25T09:34:16.132Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-30T09:20:42.464Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,9 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [],
+      "doneAt": "2026-11-29T13:35:57.823Z"
     },
     {
       "id": "script",
@@ -60,29 +61,62 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:45:29.695Z",
+          "text": "studio/src/scenes/ep61 scaffold (Film/Cover/World/Hud), registered Ep61 in Root.tsx"
+        }
+      ],
+      "doneAt": "2026-11-29T13:45:29.695Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:47:24.644Z",
+          "text": "VO 94.85 s (8 Cartesia clips joined, gap 0.1), total 98.85 s; c02/c05 tightened. Files: studio/public/audio/ep61/vo.wav, vo.timing.json, studio/src/scenes/ep61/timeline.json"
+        }
+      ],
+      "doneAt": "2026-11-29T13:47:24.644Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T18:14:48.219Z",
+          "text": "studio/src/scenes/ep61 (world/hud/Film/Cover), 12 shot TACTICBOARD, Root Ep61 terdaftar, typecheck ep61 bersih, SHOTLIST lint 0 red, sfx.wav 62 suara -20 LUFS; G18 mix manual VO -16.3 vs SFX -33.4 (gap 17.1 LU)"
+        }
+      ],
+      "doneAt": "2026-11-29T18:14:48.219Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T18:19:15.610Z",
+          "text": "contact sheet 12 frame + outro di draft/contact-sheet.jpg; look.json semua plafon 4 (style belum punya cover); kartu 960 digeser ke dalam frame (x ±4.4); camera.json menyusul. Juri oleh sesi induk."
+        },
+        {
+          "at": "2026-11-29T23:25:52.819Z",
+          "text": "sync: draft/contact-sheet.jpg (sheet.sh); look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f0114.png clipHi 0.3 > 0. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-11-30T09:20:42.464Z",
+          "text": "TACTICBOARD 3.17 gagal (G21) -> TOYDIORAMA r1 3.50, r2 3.67 diterima (near-pass) setelah 2 putaran. contact sheet draft/contact-sheet.jpg, look.json ceilings 5/5/5/5, camera 5."
+        }
+      ],
+      "startedAt": "2026-11-29T18:19:15.610Z",
+      "doneAt": "2026-11-30T09:20:42.464Z"
     },
     {
       "id": "final",
@@ -109,7 +143,168 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP61"
+    "memoryEpisode": "sejarah-sepak-bola-EP61",
+    "style": "TOYDIORAMA",
+    "engine": "remotion",
+    "shortTitle": "Sepatu Ronaldinho",
+    "wordCount": 207,
+    "estimatedDuration": {
+      "wordCount": 207,
+      "minSec": 89,
+      "maxSec": 104
+    },
+    "juryBest": 3.67,
+    "voSeconds": 94.85
   },
-  "syncedAt": "2026-11-25T09:34:16.132Z"
+  "syncedAt": "2026-11-29T23:25:52.819Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-29T13:32:42.159Z",
+      "doing": "Sesi A: tahap 3 style TACTICBOARD (Remotion+R3F) + tahap 4 docs (STYLE_DECISION, ART_DIRECTION, STORYBOARD, ASSET_MANIFEST, script-lines.json). Riset 12 sumber & naskah 207 kata sudah ada di docs/SCRIPT.md.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/ART_DIRECTION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/script-lines.json"
+      ],
+      "next": "Isi docs tahap 3-4 lalu handover newSession:true ke sesi B (tahap 5 scaffold studio/src/scenes/ep61, gold ref EP05 TACTICBOARD).",
+      "snapshot": {
+        "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": null,
+        "memoryEpisode": "sejarah-sepak-bola-EP61",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T13:36:07.748Z",
+      "doing": "Sesi A selesai. Style TACTICBOARD, engine Remotion + R3F 3D, finish APPLE_STUDIO_CLEAN, shortTitle \"Sepatu Ronaldinho\". Naskah 207 kata, estimasi 89–104 dtk. Kalau VO > 95 dtk, rapatkan c02/c05 sedikit. 8 bagian VO ada di docs/script-lines.json (fonetik: Ronaldinyo, Juau, Gremio, Sergio Ecigo, De Gaucho, Bernabeu; penutup \"Audira\"). Storyboard 7 lingkungan: mistar+sepatu, TV/peta Brasil, rumah+kolam (duka: senja tenang, kursi kosong), papan 2 sentuhan, futsal pantai 23-0, timeline Echigo-Rivelino + diagram elastico + pin Nigeria, stadion Bernabeu 960 poin, stempel EFEK KOMPUTER/TRIKNYA ASLI, lalu outro. GLB ada di docs/ASSET_MANIFEST.md. Gold ref EP05 Klub Raja Liga (studio/src/scenes/ep05, comp Ep05Preview/Ep05Final). Acc final di muka sudah dicatat di NOTES.md. Style sibling yang dilarang: VOXELVERSE, TIMEFORGE, BATIKFORGE, FILM16. Cadangan G21: TOYDIORAMA, lalu DATAPHYSICAL.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/script-lines.json",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Sesi B: mulai tahap setup. Scaffold studio/src/scenes/ep61 (pola ep05, kit tacticboard), lalu VO Cartesia dari script-lines.json, timeline, adegan + SFX, terakhir npm run draft + juri.",
+      "snapshot": {
+        "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TACTICBOARD",
+        "memoryEpisode": "sejarah-sepak-bola-EP61",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T13:38:22.180Z",
+      "doing": "Sesi B mulai: baca handover/style/storyboard/manifest selesai. Tahap 5–8 didelegasikan ke subagent builder (konteks sesi utama sudah ±127k karena baseline). Scaffold = studio/src/scenes/ep61 (pola ep05: index.ts/timing.ts/timeline.json/world.tsx/Film.tsx/Cover.tsx), daftar di EPS Root.tsx sebagai [\"Ep61\", EP61] + SLUG Ep61:\"sepakbola-EP61\". Studio tidak punya script npm \"draft\": draf = npm run stills + audit:visual + audit:camera.",
+      "files": [
+        "studio/src/scenes/ep61/",
+        "studio/src/Root.tsx",
+        "studio/public/audio/ep61/"
+      ],
+      "next": "Builder: VO Cartesia dari docs/script-lines.json → studio/public/audio/ep61/, timeline.json, adegan 7 lingkungan, SFX, draf contact sheet; lalu juri buta record_score.",
+      "snapshot": {
+        "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TACTICBOARD",
+        "memoryEpisode": "sejarah-sepak-bola-EP61",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T18:21:20.549Z",
+      "doing": "Sesi B: tahap 5–7 selesai (VO 94.85s vo.wav, timeline 98.85s, 12 shot 7 lingkungan, SFX 62 cue). Draf putaran 1 juri buta TACTICBOARD 2.92 (record 2.67 bulat) PERLU POLES. Builder subagent memoles putaran 2: elemen terpotong f3/f7/f8/f11, subtitle menutup sepatu/label, adegan gelap datar, billboard kosong, variasi kamera.",
+      "files": [
+        "studio/src/scenes/ep61/",
+        "draft/contact-sheet.jpg",
+        "draft/look.json",
+        "draft/camera.json"
+      ],
+      "next": "Juri buta putaran 2 → record_score. LOLOS ≥3.8 atau near-pass ≥3.5 → handover newSession ke Sesi C tahap 9; <3.5 → G21 ganti style TOYDIORAMA.",
+      "snapshot": {
+        "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "TACTICBOARD",
+        "memoryEpisode": "sejarah-sepak-bola-EP61",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 2,
+  "handover": {
+    "at": "2026-11-29T18:21:20.549Z",
+    "doing": "Sesi B: tahap 5–7 selesai (VO 94.85s vo.wav, timeline 98.85s, 12 shot 7 lingkungan, SFX 62 cue). Draf putaran 1 juri buta TACTICBOARD 2.92 (record 2.67 bulat) PERLU POLES. Builder subagent memoles putaran 2: elemen terpotong f3/f7/f8/f11, subtitle menutup sepatu/label, adegan gelap datar, billboard kosong, variasi kamera.",
+    "files": [
+      "studio/src/scenes/ep61/",
+      "draft/contact-sheet.jpg",
+      "draft/look.json",
+      "draft/camera.json"
+    ],
+    "next": "Juri buta putaran 2 → record_score. LOLOS ≥3.8 atau near-pass ≥3.5 → handover newSession ke Sesi C tahap 9; <3.5 → G21 ganti style TOYDIORAMA.",
+    "snapshot": {
+      "episode": "EP61_KISAH_DI_BALIK_SEPATU_BOTAK_RONALDINHO_Y",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "TACTICBOARD",
+      "memoryEpisode": "sejarah-sepak-bola-EP61",
+      "currentStage": "draft",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  },
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP61 Sepatu Ronaldinho · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-29T13:36:07.748Z"
+    }
+  ]
 }

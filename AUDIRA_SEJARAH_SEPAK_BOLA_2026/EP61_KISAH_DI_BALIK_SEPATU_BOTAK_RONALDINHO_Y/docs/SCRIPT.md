@@ -22,7 +22,7 @@
 - Kata: **37** · estimasi **16 dtk**
 - Visual: Gang Vila Nova (rumah sederhana, label HUD "VILA NOVA"), lalu transisi ke rumah dua lantai dengan kolam renang; callout "1980", "Grêmio", "Januari 1989". Musibah ayah digambarkan lewat kolam tenang saat senja dan kursi kosong, tanpa adegan tenggelam.
 
-> Ronaldinho lahir tahun 1980 dan besar di Vila Nova. Ayahnya, João, pekerja galangan kapal. Saat kakaknya dikontrak Grêmio, klub membelikan rumah berkolam renang. Januari 1989, sang ayah meninggal setelah musibah di kolam itu. Ronaldinho baru delapan tahun.
+> Ronaldinho lahir tahun 1980, besar di Vila Nova. Ayahnya, João, pekerja galangan kapal. Saat kakaknya dikontrak Grêmio, klub memberi rumah berkolam. Januari 1989, sang ayah meninggal karena musibah di kolam itu. Ronaldinho baru delapan tahun.
 
 ## c03 — Aturan dua sentuhan
 
@@ -43,7 +43,7 @@
 - Kata: **26** · estimasi **11 dtk**
 - Visual: Garis waktu horizontal tiga kartu nama (tanpa wajah): "SÉRGIO ECHIGO · PENCIPTA" → "RIVELINO · 1964" → "PIALA DUNIA 1970", lalu kaset/rekaman VHS berputar di TV.
 
-> Lalu elastico. Bukan dia penemunya. Gerakan ini diciptakan Sérgio Echigo, dipelajari Rivelino tahun 1964, lalu dipamerkan di Piala Dunia 1970. Ronaldinho meniru dari rekaman idolanya itu.
+> Lalu elastico. Bukan dia penemunya. Gerakan ini diciptakan Sérgio Echigo, dipelajari Rivelino tahun 1964, dipamerkan di Piala Dunia 1970. Ronaldinho meniru dari rekaman idolanya.
 
 ## c06 — Cara kerja elastico
 
@@ -57,7 +57,7 @@
 - Kata: **33** · estimasi **14 dtk**
 - Visual: Stadion malam, tribun bertepuk tangan (label "BERNABÉU · 19 NOV 2005 · 0-3"), kartu trofi "960 POIN · FIFA 2005"; kembali ke mistar dari hook, overlay "EFEK KOMPUTER" lalu "TRIKNYA ASLI"; outro card AUDIRA.
 
-> Tahun 2005, dia jadi Pemain Terbaik Dunia FIFA dengan 960 poin, dan fans Real Madrid bertepuk tangan untuknya di Bernabéu. Iklan tadi ternyata efek komputer. Tapi triknya asli. Kisah lainnya, ada di AUDIRA.
+> Tahun 2005, dia jadi Pemain Terbaik Dunia FIFA dengan 960 poin, dan fans Real Madrid bertepuk tangan untuknya di Bernabéu. Iklan tadi ternyata efek komputer. Tapi triknya asli. Kisah lainnya, ada di Audira.
 
 ## Opsi hook lain
 

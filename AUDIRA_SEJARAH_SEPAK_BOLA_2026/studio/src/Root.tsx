@@ -53,6 +53,7 @@ import { Cover as Ep27Cover } from "./scenes/ep27/Cover.tsx";
 import { Cover as Ep28Cover } from "./scenes/ep28/Cover.tsx";
 import { Cover as Ep29Cover } from "./scenes/ep29/Cover.tsx";
 import * as SF55 from "./scenes/sf55/index.ts";
+import * as EP61 from "./scenes/ep61/index.ts";
 
 // AUDIRA SEJARAH SEPAK BOLA 2026: each episode lives in src/scenes/epNN and exports Film, Cover, TOTAL_SECONDS.
 // Cover = 1080x1920 still (approved 2026-11-11, do not change). Preview 540x960 @ 30, final 1080x1920 @ 60.
@@ -84,6 +85,7 @@ const SLUG: Record<string, string> = {
   Ep47: "sepakbola-EP47",
   Ep46: "sepakbola-EP46",
   Sf55: "sepakbola-EP55",
+  Ep61: "sepakbola-EP61",
 };
 // Film + moving AUDIRA signature as the last layer (anti-reupload, Branding Contract).
 // The signature starts at 3 s: frames 0-3 s are the approved cover (kicker at y~196), which the signature would overlap.
@@ -108,7 +110,7 @@ const signed = (name: string, Film: React.FC) => {
 // Batch 2 (EP06-10) VO locked 2026-11-12.
 const EPS = [["Ep01", EP01], ["Ep02", EP02], ["Ep03", EP03], ["Ep04", EP04], ["Ep05", EP05],
   ["Ep06", EP06], ["Ep07", EP07], ["Ep08", EP08], ["Ep09", EP09], ["Ep10", EP10], ["Ep11", EP11],
-  ["Ep12", EP12], ["Ep13", EP13], ["Ep14", EP14], ["Ep15", EP15], ["Ep16", EP16], ["Ep17", EP17], ["Ep47", EP47], ["Ep45", EP45], ["Sf55", SF55]] as const;
+  ["Ep12", EP12], ["Ep13", EP13], ["Ep14", EP14], ["Ep15", EP15], ["Ep16", EP16], ["Ep17", EP17], ["Ep47", EP47], ["Ep45", EP45], ["Sf55", SF55], ["Ep61", EP61]] as const;
 
 export const RemotionRoot: React.FC = () => (
   <>

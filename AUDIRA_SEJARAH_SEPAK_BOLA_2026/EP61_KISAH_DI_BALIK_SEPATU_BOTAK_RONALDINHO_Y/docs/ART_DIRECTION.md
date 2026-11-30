@@ -1,39 +1,27 @@
-# Art Direction — `Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris` (`<STYLE>`)
+# ART DIRECTION — EP61 Sepatu Ronaldinho
 
-Style: <STYLE>  <!-- G21: ID style aktif (sama dengan STATUS.json data.style). Ganti style = tulis ulang file ini. -->
-
-> Standar EP01 Makkah. Minimum: Idea + Look + Material (per objek hero) + Palet + Tipografi + Cahaya per chapter + Aturan penggambaran. Pipeline guard blokir jika < 300 chars atau tanpa section Look/Material.
-
-## Idea
-<Satu kalimat konsep spasial: "satu objek/meja/dunia yang ..." — semua chapter hidup di dunia ini.>
+Style: TOYDIORAMA
+Engine: Remotion + R3F (3D), finish DOCUMENTARY_WARM
 
 ## Look
-- **Stage:** <deskripsi set utama: warna, floor, fog, edge>
-- **Floors and stations:** <material lantai, detail per chapter station>
-- **Lighting:** <key/fill/rim, HDRI, envIntensity, exposure, grade profile>
-- **Light by chapter:** <mood per bab — tidak boleh satu setting flat untuk semua>
+Dunia diorama mainan di atas meja kayu. Setiap shot adalah plinth walnut berbevel dengan permukaan sendiri (rumput cat, parket, pasir, felt), backdrop lukisan di belakang, dan figur mainan generik. Tampilan tilt-shift: DOF dangkal, prop latar depan blur di sepertiga bawah, cahaya dokumenter hangat dari satu spot yang diarahkan ke subjek plus rim light pendek. Sepatu putih-emas iklan 2005 menjadi benang merah dari hook sampai payoff, dibuat prosedural sebagai kulit berjahit. Adegan duka berganti ke backdrop senja ungu-oranye, gerak lambat, tanpa SFX keras.
 
-## Materials
-- **<Objek hero 1>:** <material type, tekstur/bump/normal, clearcoat/sheen, detail close-up>
-- **<Objek hero 2>:** <...>
-- **<Objek hero 3>:** <...>
-- **Close-up detail:** <daftar prop kecil yang perlu detail di close-up>
+## Material
+- Meja: walnut dengan tekstur serat, clearcoat 0.35. Strip kuningan di tepi plinth.
+- Permukaan: rumput bergaris, parket berkilau, pasir beriak, felt hijau/biru.
+- Sepatu: upper extrude dengan tekstur kulit (bintik serat, ujung, tumit, pita emas, garis lipatan, jahitan putus-putus), bumpMap dari tekstur yang sama, clearcoat 0.3, sheen 0.35. Sol gelap, 8 pul emas, 3 tali putih. Tanpa logo.
+- Figur: ToyPerson plastik dengan kulit generik, tanpa wajah nyata.
+- Air kolam: plane clearcoat 1, biru siang atau biru senja.
+- HUD: panel gelap opak rgba(14,20,29,.94), tepi kuningan, teks ≥ 34 px.
 
-## Palette
-| Token | Hex | Kegunaan |
-|---|---|---|
-| primary | #NNNNNN | <kegunaan> |
-| secondary | #NNNNNN | <kegunaan> |
-| accent | #NNNNNN | <kegunaan> |
-| bg | #NNNNNN | <kegunaan> |
+## Layer
+- BG: backdrop lukisan (langit halaman, galangan, ruang TV, ruang belajar, senja, pantai, museum, lapangan latihan, sabana, malam).
+- MG: plinth diorama + hero prop + figur.
+- FG: prop GLB blur (kerucut, bola, rumput, peti, semak) di sepertiga bawah.
+- HUD: satu kartu di tengah-atas (di bawah safe zone 236 px). Subtitle karaoke di y=1300. Bawah 380 px bersih.
 
-## Typography (<Font>, bundled)
-- **Chapter card:** <ukuran, weight, letter-spacing>
-- **Callout:** <ukuran, style kartu>
-- **Caption 9:16:** <ukuran, warna aktif, bounce, word gap>
-- **Caption 16:9:** <ukuran, band style>
-
-## Depiction rules
-- <Apa yang TIDAK boleh ditampilkan — terutama konten sensitif/religi>
-- <Apa yang boleh dan bagaimana — siluet, titik, label, bukan wajah>
-- <Bagaimana AUDIRA muncul di dunia 3D — satu kali, di mana>
+## Larangan
+- Wajah atau logo nyata (Nike, FIFA, Grêmio, Barcelona, Real Madrid). Nama hanya sebagai teks HUD.
+- Adegan kematian eksplisit. Cukup kolam senja dan kursi kosong.
+- Points / LineSegments / kubus polos sebagai visual utama.
+- Label putih di atas latar putih, label bertumpuk, angka HUD diulang di papan dunia.
