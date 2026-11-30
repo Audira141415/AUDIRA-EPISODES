@@ -533,6 +533,9 @@ export const Torch: React.FC<{ t: number }> = ({ t }) => {
         </mesh>
       </group>
       <pointLight position={[-0.35, 2.4, 0.3]} color="#FF9A3A" intensity={14 * lit * fl} distance={6} decay={1.5} />
+      {/* station key + rim so 76.9–80.0 (torch still unlit) is not a near-black frame (qa-video BLACK@76.90) */}
+      <pointLight position={[0.9, 3.4, 2.6]} color="#F2DEC0" intensity={26} distance={9} decay={1.5} />
+      <pointLight position={[-1.6, 2.2, -1.8]} color="#8FB0E0" intensity={10} distance={7} decay={1.5} />
       <Figure clip="Point" time={0.9} pos={[0.55, 0, 0.15]} yaw={-0.35} size={1.8} />
     </group>
   );
