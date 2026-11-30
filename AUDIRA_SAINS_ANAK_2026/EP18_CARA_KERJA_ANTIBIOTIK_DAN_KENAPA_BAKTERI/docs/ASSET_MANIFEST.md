@@ -1,15 +1,20 @@
-# ASSET_MANIFEST — EP18 (NEKAT, Remotion + R3F)
+# ASSET_MANIFEST — EP18 (BEDAH, Remotion + R3F)
+
+Style: BEDAH
 
 | Adegan | Aset | Sumber | Catatan |
 |---|---|---|---|
-| semua | Bakteri clay biru/oranye (instanced) | prosedural, resep `F:/AUDIRA-SKILL-MOTION/kits/nekat/project/src/nekat/species.ts` | creature utama: clay + mata + flagela, bukan primitif polos |
-| semua | Dokter Rara (karakter mitten clay) | prosedural, resep kit NEKAT | hero |
-| c00–c02 | Cawan petri kaca + agar + jamur | prosedural (transmission material) | |
-| c02 | Siluet Fleming tanpa wajah | prosedural clay | name plate "Alexander Fleming" |
-| c03 | Tembok bata clay | prosedural instancing | |
-| c05 | Plasmid cincin DNA, enzim gunting | prosedural clay | |
-| c06 | Botol obat | GLB `E:/ASET/ASSET-AUDIRA/downloads/glb/ultra/bottle-ca0f79.glb` | label "AUDIRA LAB" |
-| c07 | Wastafel | GLB `E:/ASET/ASSET-AUDIRA/downloads/glb/prop/scrub-sink-station-3cefec.glb` | "CUCI TANGAN" |
-| c07 | Dokter GLB (opsional) | GLB `E:/ASET/ASSET-AUDIRA/downloads/glb/character-anim/doctor-d49de0.glb` (Point/Cheer) | hanya bila menyatu dengan look clay |
-| HUD | Lilita One, Plus Jakarta Sans | font kit NEKAT (OFL) | |
-| outro | AudiraOutro SAINS | `F:/AUDIRA-EPISODES/CHANNEL_BRAND/channel-brand-audira-sains` | |
+| petri | Mikroskop | prosedural (silinder logam + kuningan) | ilmuwan GLB dibuang (pose-T, menutupi cawan) |
+| payoff, outro | Wastafel cuci tangan | `public/models/scrub-sink-station-3cefec.glb` | |
+| payoff | Botol obat di rak | `public/models/bottle-ca0f79.glb` (fallback lathe prosedural) | |
+| hook–plasmid | Dunia jaringan (lantai, kubah, lipatan) | prosedural, tekstur `kits/bedah/micro.ts` tissue | lapisan BG |
+| semua mikro | Bakteri biru / oranye kebal / mati | prosedural kapsul + flagela, tekstur skin & mesh | oranye = kulit bata |
+| hook, obat | Kapsul obat, butiran | lathe prosedural | |
+| obat | Virus | prosedural bola berduri, tekstur gel | |
+| dinding | Penampang dinding sel, bata peptidoglikan, penisilin | lathe 3/4 + tekstur mesh/gel | cutaway |
+| plasmid | Cincin plasmid + jembatan | torus/tube prosedural | |
+| petri, data | Cawan petri, agar, koloni, mikroskop | prosedural, tekstur agar | |
+| data | Blister obat | prosedural, tekstur foil | |
+| lab | Bangku, rak, dinding, lantai | prosedural, tekstur wood/plaster/brick/tile | |
+| semua | Debris FG (Motes/Granules) | prosedural | buram oleh bokeh |
+| audio | VO Cartesia `public/audio/vo.wav` + `vo-words.json` | dikunci, tidak diubah | |

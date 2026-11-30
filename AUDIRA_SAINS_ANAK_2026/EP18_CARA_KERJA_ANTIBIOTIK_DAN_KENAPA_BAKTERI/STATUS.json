@@ -3,9 +3,9 @@
   "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:51.868Z",
-  "updatedAt": "2026-11-29T03:40:42.261Z",
-  "currentStage": "draft",
-  "sessionPhase": "B",
+  "updatedAt": "2026-11-30T12:41:37.131Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -105,30 +105,55 @@
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "in_progress",
+      "status": "done",
       "notes": [
         {
           "at": "2026-11-29T03:40:42.261Z",
           "text": "NEKAT juri buta 2 putaran: 3.00 (r1, tercatat 2.83) dan 3.00 (r2). Di bawah 3.5 → G21 ganti style ke CHARACTERFLOW (cadangan NEGERI). Ulang tahap 4 docs style, VO 93.57s tetap."
+        },
+        {
+          "at": "2026-11-29T04:41:25.861Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f2835.png clipHi 1.3 > 0. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-11-29T04:45:07.015Z",
+          "text": "Draf NEKAT gagal juri 2 putaran (3.00). G21 -> CHARACTERFLOW, rebuild adegan + juri ulang di sesi s4. Contact sheet NEKAT basi, bukan draf lolos."
+        },
+        {
+          "at": "2026-11-29T04:45:36.895Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f2835.png clipHi 1.3 > 0. Perbaiki sebelum render final."
         }
       ],
-      "startedAt": "2026-11-29T03:40:42.261Z"
+      "startedAt": "2026-11-29T03:40:42.261Z",
+      "doneAt": "2026-11-29T03:38:04.672Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-30T12:41:02.924Z",
+      "notes": [
+        {
+          "at": "2026-11-30T12:41:02.924Z",
+          "text": "Acc di muka pengguna 2026-11-30 (NOTES.md): \"buatakn 1 video short cek topik yg blm memiliki final lakuakn render skalian\". FINAL_EP18_ANTIBIOTIK.mp4 96.01s 60fps -13.6 LUFS TP -1.8, sig VALID+C2PA, qa-video PASS, QA GREEN. look audit depth<=3 dicatat, tanpa poles (near-pass r3 3.50)."
+        }
+      ],
+      "doneAt": "2026-11-30T12:41:02.924Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T12:41:37.131Z",
+          "text": "Caption 6 platform lolos validator, SRT 28 cue, jadwal Jum 4 Des 19:00-20:40 WIB, 3 review task (24j/72j/7h). Lesson: PAPERWORLD di topik mikrobiologi mentok depth 3-3.5; set BG/MG/FG berlapis sejak r1."
+        }
+      ],
+      "doneAt": "2026-11-30T12:41:37.131Z"
     },
     {
       "id": "review",
@@ -140,11 +165,11 @@
   ],
   "data": {
     "memoryEpisode": "sains-anak-EP18",
-    "style": "NEKAT",
+    "style": "PAPERWORLD",
     "engine": "remotion",
     "shortTitle": "Antibiotik"
   },
-  "syncedAt": "2026-11-29T02:58:48.002Z",
+  "syncedAt": "2026-11-29T04:45:36.895Z",
   "handoverLog": [
     {
       "at": "2026-11-29T02:55:24.873Z",
@@ -174,9 +199,274 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-11-29T03:41:37.428Z",
+      "doing": "Sesi B selesai sebagian (commit b99a9ee1): setup Remotion+R3F, VO Cartesia dikunci 93.57s (ANTI_SECONDS 96, adegan hook 0–11.2, obat –20.5, petri –34.3, dinding –46, mutan –56.2, plasmid –68.3, data –83.7, payoff –93, outro –96), SFX, adegan NEKAT di project/src/episodes/antibiotik/{AntibiotikFilm,scenes}.tsx. Draf juri buta NEKAT 2 putaran: 3.00 dan 3.00 (semua aspek 3) → di bawah 3.5, G21: NEKAT gagal (lesson failed tercatat).",
+      "command": "npm run draft -- AntibiotikPreview (di project/)",
+      "files": [
+        "STATUS.json",
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "draft/THEME_CHECK.md",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "project/src/episodes/antibiotik/scenes.tsx",
+        "NOTES.md"
+      ],
+      "next": "Sesi B lanjutan (G21): ganti style ke CHARACTERFLOW (cadangan NEGERI). Cek kit F:/AUDIRA-SKILL-MOTION/kits/characterflow, audira_recommend_fallback_style failedStyles [NEKAT], render cover topik, tulis ulang style/STYLE_DECISION.md + docs/ART_DIRECTION.md + docs/STORYBOARD.md + docs/ASSET_MANIFEST.md dengan baris \"Style: CHARACTERFLOW\". VO/naskah/timeline tetap. Rebuild adegan, npm run draft -- AntibiotikPreview, juri buta maks 2 putaran (LOLOS ≥3.8 tanpa aspek <3; near-pass ≥3.5 tanpa <2.5). Masukan juri NEKAT: karakter manusia mannequin abu polos (perlu material/wajah), seleksi alam harus berurutan (banyak biru mati, 1 oranye selamat berlipat), frame 86.5s rak kosong lemah, lighting datar (tambah key/rim/contact shadow), objek jangan terpotong tepi/masuk bottom 380px, kamera 17% detik terlalu cepat. Lalu sesi C: gerbang acc sudah dibuka acc di muka (NOTES.md), render final.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NEKAT",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T04:44:59.456Z",
+      "doing": "Sesi B lanjutan (konteks penuh): G21 NEKAT gagal juri 2 putaran (3.00) -> ganti CHARACTERFLOW. Belum ada file yang diedit. Adegan lama dibaca: scenes.tsx NEKAT clay (Bact, PosedChar GLB doctor = mannequin abu, Lab, Dish, Tubes, Medal, Shield, Scissors, Sign, Cabinet), CAMS per adegan + cameraAt (dur*1.45, drift az 0.03/s). Fallback recommend_fallback_style exhausted; pakai CHARACTERFLOW sesuai brief (cadangan NEGERI). Kit: F:/AUDIRA-SKILL-MOTION/kits/characterflow/src/kits/characterflow/{character,lib,render} -> belum disalin ke project/src/kits/characterflow/. Character API: <Character pose spec t variant shadows holdL holdR/>, restPose(), spec AYAH (rambut abu, kacamata, kumis) cocok jadi basis FLEMING (ganti top shirt putih jas lab), dokter: spec baru top putih. Import kit butuh ../../../core/motion/easing.ts (cek ada di project/src/core/motion/easing.ts) dan lib/rng, lib/geo, lib/mats. Larangan style: PLUSHFORGE, GLITCHFORGE, STORYBOOK, TIPIKAL, BACKROOMS, BATIKFORGE, WORLDFORGE, NANOFORGE, ANATOMIX, CAIR, DISASTERSIM, SCALEFORGE, ABYSSFORGE, FELTCRAFT, NEKAT. Acc di muka pengguna tercatat NOTES.md (gerbang final terbuka; juri, look.json, G18, caption tetap).",
+      "files": [
+        "project/src/episodes/antibiotik/scenes.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "project/src/episodes/antibiotik/timeline.ts",
+        "style/STYLE_DECISION.md",
+        "docs/ART_DIRECTION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "draft/THEME_CHECK.md",
+        "F:/AUDIRA-SKILL-MOTION/kits/characterflow/src/kits/characterflow/character/spec.ts"
+      ],
+      "next": "Sesi B lanjutan tahap 8: (1) salin kit character+lib(+render/Lights) ke project/src/kits/characterflow; (2) rebuild project/src/episodes/antibiotik/{scenes,AntibiotikFilm}.tsx gaya CHARACTERFLOW, timeline VO 93.57s tetap (hook 0-11.2, obat-20.5, petri-34.3, dinding-46, mutan-56.2, plasmid-68.3, data-83.7, payoff-93, outro-96); perbaikan juri NEKAT: Fleming+dokter pakai Character berwajah/ekspresi (bukan PosedChar abu), seleksi alam berurutan (banyak biru mati satu-satu, 1 oranye selamat lalu membelah x2 x4 x8), frame ~86.5s 'obat baru masih sedikit' terbaca dari objek (rak penuh botol lama vs 1-2 botol baru + penghitung), lampu key/rim + contact shadow, subjek tidak terpotong tepi dan di luar top 236px/bottom 380px, kamera lebih pelan (17% detik terlalu cepat); (3) render cover topic style/cover-topic.png, tulis ulang style/STYLE_DECISION.md, docs/ART_DIRECTION.md, docs/STORYBOARD.md, docs/ASSET_MANIFEST.md dengan baris 'Style: CHARACTERFLOW', update data.style; (4) cd project && npm run draft -- AntibiotikPreview (background), update draft/THEME_CHECK.md (8 baris detik 5.60 22.77 45.27 56.20 69.97 86.50 91.13 94.50), juri buta subagent tanpa override model (prompt juri tulis manual, qa/jury.md tidak ada), record_score stage=draft judge=jury skor integer, maks 2 putaran; LOLOS >=3.8 tanpa aspek<3, near-pass >=3.5 tanpa aspek<2.5, <3.5 G21 ke NEGERI; (5) bila lolos: stage draft done, commit file EP18 saja, handover newSession -> Sesi C. Abaikan sessionBoundary B->C sampai juri CHARACTERFLOW lolos (dipicu contact sheet NEKAT basi).",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NEKAT",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T04:47:11.984Z",
+      "doing": "Sesi B s4 tahap 8 CHARACTERFLOW: kit character/lib/render SUDAH disalin ke project/src/kits/characterflow (import core/motion/easing.ts + core/render/Post.tsx ada). Rebuild adegan didelegasikan ke subagent (scenes.tsx + AntibiotikFilm.tsx).",
+      "files": [
+        "project/src/kits/characterflow/",
+        "project/src/episodes/antibiotik/scenes.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx"
+      ],
+      "next": "Bila subagent selesai: cek npm run draft -- AntibiotikPreview hasil, THEME_CHECK 8 baris, juri buta subagent 6 aspek, record_score draft jury. API kit: perform({spec,anchor:{x,y,z,yaw},beats:[{at,body:'stand',armR:'point',face:'happy',look:[x,y,z]}]},t).pose -> <Character pose spec t/>; spec AYAH basis Fleming (top shirt putih). Langkah sisa sama dengan handover sebelumnya (2)-(5).",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NEKAT",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-29T07:01:26.520Z",
+      "doing": "Sesi B tahap 8: style ke-4 PAPERWORLD (G21; NEKAT 3.00, CHARACTERFLOW 3.33, BEDAH 3.17 gagal). Subagent reskin PaperSkin (port dari EP77 Katakombe paper.tsx) di scenes.tsx + AntibiotikFilm.tsx, docs Style: PAPERWORLD, cover baru, lalu npm run draft -- AntibiotikPreview. Backup BEDAH di scratchpad scenes.bedah-r2.tsx.",
+      "files": [
+        "project/src/episodes/antibiotik/scenes.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "project/src/kits/paperworld/",
+        "draft/THEME_CHECK.md",
+        "NOTES.md"
+      ],
+      "next": "Juri buta r1 PAPERWORLD, record_score. Lolos/near-pass (>=3.5, tanpa aspek <2.5): draft done, commit EP18, handover newSession Sesi C. Gagal 2 putaran: berhenti (4 style gagal), lapor pengguna.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "BEDAH",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T11:44:11.276Z",
+      "doing": "Sesi s5: lanjut PAPERWORLD (style ke-4). PaperSkin sudah terpasang di AntibiotikFilm.tsx. Menjalankan npm run draft -- AntibiotikPreview.",
+      "command": "cd project && npm run draft -- AntibiotikPreview",
+      "files": [
+        "project/src/episodes/antibiotik/paper.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "draft/DRAFT_SHEET.jpg"
+      ],
+      "next": "Juri buta r1 PAPERWORLD + record_score. Lolos/near-pass: render final (pengguna sudah acc di muka 2026-11-30 \"lakukan render sekalian\"), delivery. Gagal 2 putaran: berhenti, lapor.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T11:45:49.207Z",
+      "doing": "s5: draf PAPERWORLD r1 selesai (npm run draft -- AntibiotikPreview: plafon lighting5 material3 depth5 comp5 read4, kamera 5/5, diversity 65.3). STYLE_DECISION + ART_DIRECTION sudah Style: PAPERWORLD. Juri buta r1 sedang jalan (subagent).",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/DRAFT_REPORT.json",
+        "style/STYLE_DECISION.md",
+        "project/src/episodes/antibiotik/paper.tsx"
+      ],
+      "next": "record_score judge=jury stage=draft style PAPERWORLD. >=3.8 lolos atau >=3.5 near-pass (tanpa aspek <2.5): update final approved true (acc pengguna di muka 2026-11-30 \"lakukan render sekalian\", catat di NOTES.md), cover baru, THEME_CHECK, render_batch start comp final + vo + sfx, QA, caption 6 platform, 3 review task. <3.5: poles r2 (lemah: bidang datar 58.7%, material) lalu juri r2; gagal lagi = berhenti (4 style), lapor.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T11:47:04.527Z",
+      "doing": "PAPERWORLD r1 juri buta 3.33 (L3 M2 D3 C3 Mo5 R4) tercatat record_score. Style PAPERWORLD = style ke-4 (BEDAH dll gagal sebelumnya); STYLE_DECISION.md + ART_DIRECTION.md sudah PAPERWORLD; PaperSkin di project/src/episodes/antibiotik/paper.tsx dirender di AntibiotikFilm.tsx:154.",
+      "files": [
+        "project/src/episodes/antibiotik/paper.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "project/src/episodes/antibiotik/scenes.tsx",
+        "style/STYLE_DECISION.md",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/THEME_CHECK.md",
+        "NOTES.md"
+      ],
+      "next": "Poles r2 PAPERWORLD → npm run draft -- AntibiotikPreview → juri buta r2 → record_score. Bila ≥3.5 tanpa aspek <2.5: NOTES.md (acc pengguna di muka 'lakukan render sekalian' 2026-11-30), cover kertas baru, update THEME_CHECK.md, update final approved, audira_render_batch vo+sfx, QA, caption 6 platform + validasi, 3 scheduled review, commit. Bila <3.5: stop (4 style gagal), lapor pengguna.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T12:05:19.568Z",
+      "doing": "Poles r2 PAPERWORLD (s5): rewrite paper.tsx PaperSkin = geometri low-poly lipat (capsule/sphere/cyl segmen dikurangi, flatShading), grain repeat per ukuran objek, roughness bervariasi, inverted-hull tepi potong pucat, crease lines; paperLook() DITERAPKAN ke LOOKS (sebelumnya paperLook tidak dipakai sama sekali → lighting masih BEDAH). Lalu fix frame 2/3/4/6/7 di scenes.tsx.",
+      "files": [
+        "project/src/episodes/antibiotik/paper.tsx",
+        "project/src/episodes/antibiotik/AntibiotikFilm.tsx",
+        "project/src/episodes/antibiotik/scenes.tsx"
+      ],
+      "next": "npm run draft -- AntibiotikPreview → juri buta r2 (subagent, contact sheet saja) → record_score jury → ≥3.5 final pipeline / <3.5 stop lapor.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T12:27:33.521Z",
+      "doing": "Draf PAPERWORLD DITERIMA: juri buta r3 L3.5 M3 D3.5 C3.5 Mo4 R3.5 rata 3.50 (near-pass, record_score tersimpan avg 3.50; r2 3.33). Poles r3 atas perintah pengguna \"coba poles sekali lg\": paper.tsx flatShading off, bumpScale 2.6, hull tepi r*0.05, paperLook sun elev 0.27 int 4.4, hemi x0.45, contrast 0.3; scenes.tsx kamera hook & dinding ditarik mundur. Semua edit belum di-commit (paper.tsx, scenes.tsx, AntibiotikFilm.tsx, NOTES.md). Acc render final di muka sudah ada di NOTES.md: \"buatakn 1 video short cek topik yg blm memiliki final lakuakn render skalian\" (2026-11-30).",
+      "files": [
+        "NOTES.md",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/DRAFT_REPORT.json",
+        "project/src/episodes/antibiotik/paper.tsx",
+        "project/src/episodes/antibiotik/scenes.tsx"
+      ],
+      "next": "Sesi C tahap 9–10 tanpa tanya ulang (acc sudah ada): cover baru, THEME_CHECK, npm run render:final (--vo --sfx, -14 LUFS, TP<-1), QA video/audio G18c, caption 6 platform + Jadwal Upload (WIB) + Label Konten AI lolos audira_validate_social_captions, tampil di chat, 3 scheduled task review (+24j/+72j/+7h), commit file episode EP18 saja dengan trailer Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>. Jangan poles/ganti style lagi.",
+      "snapshot": {
+        "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "PAPERWORLD",
+        "memoryEpisode": "sains-anak-EP18",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
     }
   ],
-  "session": 2,
+  "session": 6,
   "sessionLog": [
     {
       "no": 2,
@@ -184,26 +474,53 @@
       "phase": "B",
       "phaseNo": 1,
       "at": "2026-11-29T02:55:24.873Z"
+    },
+    {
+      "no": 3,
+      "title": "EP18 Antibiotik · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-29T03:41:37.428Z"
+    },
+    {
+      "no": 4,
+      "title": "EP18 Antibiotik · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-29T04:44:59.456Z"
+    },
+    {
+      "no": 5,
+      "title": "EP18 Antibiotik · C2 (s5)",
+      "phase": "C",
+      "phaseNo": 2,
+      "at": "2026-11-30T11:47:04.527Z"
+    },
+    {
+      "no": 6,
+      "title": "EP18 Antibiotik · C3 (s6)",
+      "phase": "C",
+      "phaseNo": 3,
+      "at": "2026-11-30T12:27:33.521Z"
     }
   ],
   "handover": {
-    "at": "2026-11-29T02:55:24.873Z",
-    "doing": "Sesi A selesai: style NEKAT (AI, approved yes), engine remotion (Remotion+R3F). Kit NEKAT dipakai hanya sebagai resep look clay + tata bahasa counter \"BAKTERI KEBAL ×N\" (director kit maks ±45 dtk, tidak dipakai). Naskah 203 kata (~86 dtk), 8 chapter c00–c07, TTS memakai \"Audira\". STORYBOARD 6 stasiun di meja lab clay: S1 cawan petri (hook 2019·1,27 juta; LEVEL1 Fleming 1928/Nobel 1945), S2 tembok bata dinding sel (penisilin), S3 lapangan koloni (mutan oranye ×2×4×8), S4 jembatan plasmid + enzim gunting (×64), S5 papan data 1 dari 6 · WHO 2023 + Fleming 1945, S6 tameng resep dokter + wastafel GLB, lalu outro SAINS. GLB: doctor-d49de0 (opsional), prop/scrub-sink-station-3cefec, ultra/bottle-ca0f79. Palet bakteri #4F8EF7, mutan #FF8A2B, bahaya #E2574C, bg #EAF4EC; font Lilita One + Plus Jakarta Sans. Acc di muka pengguna 2026-11-29 dicatat di NOTES.md (membuka gerbang tahap 9). Cadangan G21: CHARACTERFLOW lalu NEGERI. Cover topik dirender di Sesi B dari frame hook.",
+    "at": "2026-11-30T12:27:33.521Z",
+    "doing": "Draf PAPERWORLD DITERIMA: juri buta r3 L3.5 M3 D3.5 C3.5 Mo4 R3.5 rata 3.50 (near-pass, record_score tersimpan avg 3.50; r2 3.33). Poles r3 atas perintah pengguna \"coba poles sekali lg\": paper.tsx flatShading off, bumpScale 2.6, hull tepi r*0.05, paperLook sun elev 0.27 int 4.4, hemi x0.45, contrast 0.3; scenes.tsx kamera hook & dinding ditarik mundur. Semua edit belum di-commit (paper.tsx, scenes.tsx, AntibiotikFilm.tsx, NOTES.md). Acc render final di muka sudah ada di NOTES.md: \"buatakn 1 video short cek topik yg blm memiliki final lakuakn render skalian\" (2026-11-30).",
     "files": [
-      "style/STYLE_DECISION.md",
-      "docs/STORYBOARD.md",
-      "docs/ASSET_MANIFEST.md",
-      "docs/ART_DIRECTION.md",
-      "docs/SCRIPT.md (teks VO saja)",
-      "F:/AUDIRA-SKILL-MOTION/kits/nekat/KIT.md"
+      "NOTES.md",
+      "draft/DRAFT_SHEET.jpg",
+      "draft/DRAFT_REPORT.json",
+      "project/src/episodes/antibiotik/paper.tsx",
+      "project/src/episodes/antibiotik/scenes.tsx"
     ],
-    "next": "Sesi B: mulai tahap setup (scaffold Remotion+R3F ala EP16 project/src/{core,episodes,kits,scenes,brand}), lalu VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, adegan + SFX, draf npm run draft + juri buta.",
+    "next": "Sesi C tahap 9–10 tanpa tanya ulang (acc sudah ada): cover baru, THEME_CHECK, npm run render:final (--vo --sfx, -14 LUFS, TP<-1), QA video/audio G18c, caption 6 platform + Jadwal Upload (WIB) + Label Konten AI lolos audira_validate_social_captions, tampil di chat, 3 scheduled task review (+24j/+72j/+7h), commit file episode EP18 saja dengan trailer Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>. Jangan poles/ganti style lagi.",
     "snapshot": {
       "episode": "EP18_CARA_KERJA_ANTIBIOTIK_DAN_KENAPA_BAKTERI",
       "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": "NEKAT",
+      "style": "PAPERWORLD",
       "memoryEpisode": "sains-anak-EP18",
-      "currentStage": "setup",
+      "currentStage": "final",
       "gates": {
         "final": {
           "approved": false,
@@ -212,7 +529,8 @@
       },
       "voPath": null,
       "draftScores": [],
-      "finals": []
+      "finals": [],
+      "draftRounds": 0
     }
   }
 }

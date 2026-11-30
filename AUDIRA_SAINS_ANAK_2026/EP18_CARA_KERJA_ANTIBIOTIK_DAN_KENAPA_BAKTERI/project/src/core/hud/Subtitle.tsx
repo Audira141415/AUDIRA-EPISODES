@@ -90,6 +90,7 @@ export const Subtitle: React.FC<SubtitleProps> = ({
           top: y * s,
           transform: "translateX(-50%)",
           maxWidth: maxW * s,
+          width: "max-content",
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",

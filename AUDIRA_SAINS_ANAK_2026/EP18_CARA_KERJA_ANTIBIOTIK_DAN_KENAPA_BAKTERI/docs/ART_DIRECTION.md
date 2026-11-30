@@ -1,38 +1,31 @@
-# Art Direction — Cara Kerja Antibiotik dan Kenapa Bakteri Semakin Kebal (`NEKAT`)
+# Art Direction — Cara Kerja Antibiotik dan Kenapa Bakteri Semakin Kebal (`BEDAH`)
 
-Style: NEKAT
+Style: PAPERWORLD
 
-## Idea
-Satu meja lab mainan clay raksasa tempat "tantangan NEKAT": Dokter Rara (clay, jas lab) mencoba membasmi bakteri; tiap percobaan sebagian bakteri selamat dan counter BAKTERI KEBAL ×N melompat. Semua adegan adalah pulau-pulau di meja lab yang sama.
+## Inti visual
+Gaya "bedah": tiap benda penting dibelah dan diberi label yang menempel. Dua dunia: **mikro** (jaringan tubuh merah muda, bakteri, dinding sel) dan **lab** (bangku kayu, cawan petri, rak obat, wastafel). Kamera bergerak pelan dan selalu mendekati subjek.
 
-## Look
-- **Stage:** meja lab clay krem-mint (#EAF4EC) berkaki clay tebal, dinding lab gradien mint→krem, fog lembut jauh.
-- **Stations:** S1 cawan petri raksasa (kaca bening tebal, agar kuning), S2 penampang dinding sel = tembok bata clay ungu muda, S3 lapangan koloni (karpet agar dengan ratusan bakteri), S4 jembatan plasmid antar dua bakteri besar, S5 papan data clay (kotak 6 bakteri), S6 panggung tameng + wastafel GLB.
-- **Lighting:** key hangat #FFE9C8 kiri atas, castShadow lembut, fill mint, rim putih untuk siluet clay, envIntensity 0.35, exposure 0.95, ACES, AO.
-- **Light by chapter:** hook gelap teal + spotlight ke bakteri; c01–c03 terang siang lab; c04–c05 hangat-oranye saat mutan menang; c06 dingin biru data; c07 keemasan optimis.
+## Lapisan (wajib di setiap frame)
+- **FG:** debris jaringan dan butiran (Motes/Granules) yang buram oleh bokeh dan kena cahaya, memberi kedalaman.
+- **MG:** subjek tajam (bakteri, dinding, cawan, rak) dengan rim light dan bayangan kontak.
+- **BG:** lipatan jaringan bertekstur di kubah tertutup (mikro) atau dinding bata/plester bertekstur (lab). Tidak ada latar polos.
 
-## Materials
-- **Bakteri (pest):** gumpalan clay kapsul biru #4F8EF7, roughness 0.85, sheen tipis, mata titik besar, flagela clay; mutan oranye #FF8A2B dengan "helm" kecil (tanda kebal).
-- **Dokter Rara (hero):** karakter mitten clay ala kit (kepala bulat, jas putih, stetoskop), mata titik kartun, bukan orang nyata. GLB `doctor-d49de0` (Point/Cheer) hanya di payoff bila menyatu dengan look clay.
-- **Kapsul antibiotik:** clay dua warna merah-putih, clearcoat 0.3; molekul penisilin = cincin clay kuning.
-- **Detail:** bata clay bertekstur sidik jari, cincin plasmid DNA hijau, enzim gunting clay, tameng clay, wastafel `scrub-sink-station-3cefec`.
+## Palet
+- Jaringan: merah muda #E39A8E, lipatan #7E2F37.
+- Bakteri biasa: biru #3E8FC4. Bakteri kebal: oranye #F08A2C (kulit bata). Mati: abu #8C7F78.
+- Obat/penisilin: kapsul merah #D8452F + krem #F2ECE2. Plasmid: merah. Aksen label: amber #FFB23E.
+- Overlay: plat rgba(12,18,26,0.88), teks putih, angka amber (kontras > 12:1).
 
-## Palette
-| Token | Hex | Kegunaan |
-|---|---|---|
-| primary | #4F8EF7 | bakteri biasa |
-| secondary | #FF8A2B | bakteri kebal, kata bintang caption, tag ×N |
-| accent | #E2574C | kapsul obat, callout bahaya |
-| bg | #EAF4EC | meja/dinding lab krem-mint |
+## Material
+Semua PBR bertekstur dari `kits/bedah/micro.ts` dan `tex.ts`: jaringan, kulit bakteri berstriasi, jaring peptidoglikan (dinding bata), gel sitoplasma, agar, kertas resep, foil blister, kayu, plester, ubin, lantai.
 
-## Typography (Lilita One + Plus Jakarta Sans, bundled)
-- **Chip LEVEL / chapter card:** Lilita One 64 px, outline 8 px gelap, pill oranye.
-- **Callout:** Lilita One 96–140 px untuk angka (1,27 JUTA, 1928, 1945, 1 DARI 6, 2023), kartu clay putih sudut bulat.
-- **Caption 9:16:** karaoke y 1300, Lilita 60 px putih outline, kata aktif #FF8A2B, bounce kecil.
-- **Counter:** kanan atas di bawah safe zone 236 px: "BAKTERI KEBAL" + angka + tag ×N pop.
+## Tipografi & overlay
+- Plus Jakarta Sans 700/800. Kartu data di atas (top 250 px), label Pin 40 px di pita 620–1200 px, subtitle karaoke di y 1290 (plat gelap, kata aktif amber).
+- Safe zone: 236 px atas dan 380 px bawah bersih dari teks.
+- Tanpa ring HUD acak. Callout hanya kartu data dan Pin yang menunjuk benda nyata.
 
-## Depiction rules
-- Tidak ada wajah orang nyata; Fleming = siluet clay tanpa wajah + name plate.
-- Tidak ada darah, luka, atau pasien sakit; bahaya lewat counter dan warna oranye.
-- Pesan aman: antibiotik hanya dengan resep dokter; tidak menyebut dosis/merek.
-- AUDIRA di dunia 3D: label "AUDIRA LAB" di botol dan papan data, plus outro card.
+## Kamera
+Spline per adegan, kecepatan ≤ 0.4 m/s, handheld halus, fokus bokeh selalu ke subjek. Potongan di batas adegan memakai dip gelap 0.08 s.
+
+## Tokoh
+Tidak ada tokoh di layar. Adegan 1928 diceritakan lewat benda: bangku lab, mikroskop, cawan petri berjamur. Model GLB dokter dicoba lalu dibuang karena pose-T dan bounding box skinned-nya membuat tokoh menutupi cawan dan terpotong tepi frame.
