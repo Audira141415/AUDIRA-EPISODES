@@ -1,6 +1,8 @@
 # Naskah — Rekor Badminton Indonesia yang Tidak Diketahui Banyak Orang
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
+Style: BATIKFORGE
+
+> FINAL tahap 4 (2026-11-29). Teks VO = baris kutipan per chapter. Untuk TTS tulis Audira (bukan AUDIRA).
 > Short: 190–210 kata @135–150 WPM.
 
 ## c00_hook — Hook
@@ -57,7 +59,7 @@
 - Kata: **29** · estimasi **12 dtk**
 - Visual: Hero shot ruang trofi golden hour: 14 piala Thomas, 8 piala All England, 2 medali emas berjajar; tiga counter HUD menyala bersamaan (14 · 8 · 2); papan "AUDIRA SPORTFACTS" di dinding; outro card AUDIRA.
 
-> Empat belas Piala Thomas, delapan All England, dua emas pertama di Barcelona. Rekor mana yang paling bikin kamu bangga? Tulis di komentar, dan ikuti AUDIRA untuk fakta olahraga berikutnya.
+> Empat belas Piala Thomas, delapan All England, dua emas pertama di Barcelona. Rekor mana yang paling bikin kamu bangga? Tulis di komentar, dan ikuti Audira untuk fakta olahraga berikutnya.
 
 ## Opsi hook lain
 

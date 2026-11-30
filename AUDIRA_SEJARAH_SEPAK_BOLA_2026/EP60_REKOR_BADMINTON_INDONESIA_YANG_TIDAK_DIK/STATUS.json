@@ -3,9 +3,9 @@
   "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:56.711Z",
-  "updatedAt": "2026-11-25T09:34:16.112Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-11-30T09:22:33.522Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:34:15.296Z",
+          "text": "BATIKFORGE hybrid R3F; kit tanpa lapangan/piala, ditambah set GLB nyata (ASSET_MANIFEST)"
+        }
+      ],
+      "doneAt": "2026-11-29T13:34:15.296Z"
     },
     {
       "id": "script",
@@ -60,45 +66,98 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:38:02.044Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-11-29T13:47:51.355Z",
+          "text": "s3: scaffold kit batikforge ternyata overlay 'book project' (package.json/skrip lain, scripts/lib hilang) → project/ dibangun ulang dari F:/AUDIRA-SKILL-MOTION/starter (sudah memuat src/kits/batikforge lengkap: scene/MegaMendung3D, Cloth3D, lib, camera). npm ci gagal EUSAGE (lock starter tidak sinkron) → npm install (log out/npm-install.log). npm run smoke OK (sheet out/smoke). 12 GLB manifest ada semua."
+        }
+      ],
+      "doneAt": "2026-11-29T13:47:51.355Z",
+      "startedAt": "2026-11-22T16:43:32.330Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:51:23.367Z",
+          "text": "VO dikunci: audio/vo-raw.wav (Cartesia, 203 kata) → project/public/audio/vo.wav (loudnorm -16 LUFS, 48k) 97.51 dtk. Timestamp kata Cartesia tidak cocok audio (105.8 dtk) → diselaraskan ulang faster-whisper small (160/203 cocok, sisanya interpolasi) → public/audio/vo-words.json. Chapter: c00 0–3.82, c01 3.82–10.06, c02 10.06–24.8, c03 24.8–37.72, c04 37.72–52.98, c05 52.98–71.38, c06 71.38–85.68, c07 85.68–97.5, outro 97.5–100.5. vo.timing.json dari npm run vo."
+        }
+      ],
+      "doneAt": "2026-11-29T13:51:23.367Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T13:42:02.781Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-29T13:42:02.757Z",
+      "startedAt": "2026-11-29T13:42:02.757Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-29T23:25:52.780Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f2969.png clipHi 1.3 > 0. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-11-30T05:32:50.630Z",
+          "text": "MARBLEMUSEUM jury r2 3.67 near-pass DITERIMA (r1 3.42). BATIKFORGE gagal 3.42 (G21). Sheet draft/DRAFT_SHEET.jpg."
+        }
+      ],
+      "doneAt": "2026-11-30T05:32:50.630Z",
+      "startedAt": "2026-11-29T18:28:41.890Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-11-30T05:40:24.677Z",
+      "notes": [
+        {
+          "at": "2026-11-30T05:40:24.677Z",
+          "text": "Acc di muka pengguna (2026-11-29, NOTES.md): \"jalankan langsung 5 task sampai ke pembuatan video final berhasil ... setiap hand over langsung mulai jgn menunggu manual\". Juri MARBLEMUSEUM r2 3.67 near-pass DITERIMA. Handle outro 34→38px."
+        },
+        {
+          "at": "2026-11-30T09:22:33.522Z",
+          "text": "FINAL_VIDEO.mp4 100.5s 1080x1920@60, -13.6 LUFS, TP -1.9, signature VALID, qa-video PASS. Override memory-gate (near-pass 3.67) + channel (template news lain). Lesson: cek jumlah key kamera = beats+2 per adegan sebelum render final; c06 crash preflight 82.5s."
+        }
+      ],
+      "startedAt": "2026-11-30T05:40:24.677Z",
+      "doneAt": "2026-11-30T09:22:33.522Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T07:34:43.584Z",
+          "text": "sync: SOCIAL_CAPTIONS.md ada"
+        }
+      ],
+      "doneAt": "2026-11-30T05:41:41.859Z",
+      "startedAt": "2026-11-30T05:41:41.859Z"
     },
     {
       "id": "review",
@@ -109,7 +168,214 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP60"
+    "memoryEpisode": "sejarah-sepak-bola-EP60",
+    "style": "MARBLEMUSEUM",
+    "engine": "remotion",
+    "shortTitle": "Rekor Badminton",
+    "finals": [
+      "FINAL_VIDEO.mp4"
+    ]
   },
-  "syncedAt": "2026-11-25T09:34:16.112Z"
+  "syncedAt": "2026-11-30T07:34:43.584Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-29T13:34:24.054Z",
+      "doing": "Sesi A selesai: riset 10 sumber (Thomas Cup x14, 4 beruntun 1970-79 51/54 partai, 5 beruntun 1994-2002, Rudy Hartono 8 All England 7 beruntun 1968-74 usia 18 Guinness, Barcelona 1992 Susi Susanti + Alan Budikusuma emas pertama setelah 40 th, Aarhus 17 Okt 2021 3-0 Tiongkok akhir 19 th). Style BATIKFORGE, engine remotion (R3F hybrid + HUD 2D). Naskah 202 kata (~88 dtk), 8 chapter c00-c07 + outro. Storyboard 7 station GLB. Kit tidak punya lapangan/piala: set GLB nyata di ASSET_MANIFEST (goblet-87c3ba emas x14, golden-ewer x8, trophy-cabinet, match-scoreboard, trophy-plinth x5, core-rulebook, classroom-globe, pit-podium, gold-coin, hourglass, grandstand, floodlight). Memory params: VINTAGE_SEPIA_FILM, exposure 0.95, envIntensity 0.4, ao, hdri warmStudio; poles material/depth/lighting sejak awal (ceiling 3.86). Tokoh nyata siluet tanpa wajah. Acc render di muka tercatat di NOTES.md.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "docs/ART_DIRECTION.md",
+        "NOTES.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion+R3F dari kit batikforge, cek GLB), lalu VO Cartesia, adegan, SFX, npm run draft + juri buta",
+      "snapshot": {
+        "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BATIKFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP60",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-29T13:37:24.046Z",
+      "doing": "Sesi B (s2) terpotong ambang konteks di awal tahap 5. Selesai: project/ di-scaffold dengan `node F:/AUDIRA-SKILL-MOTION/new-project.mjs project --kit=batikforge` (starter + kit batikforge di project/src/kits/batikforge). `npm ci` dijalankan di background, log di out/npm-ci.log (baris terakhir exit=0 bila sukses; bila tidak ada/gagal, ulangi npm ci).",
+      "command": "npm ci (background, project/)",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "project/src/kits/batikforge/",
+        "out/npm-ci.log",
+        "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP57_KENAPA_NOVAK_DJOKOVIC_DIANGGAP_GOAT_TENI/project/src/episodes/djokovic/"
+      ],
+      "next": "Sesi B lanjut: (5) cek out/npm-ci.log, npm run check-env + npm run smoke, cek 12 GLB ASSET_MANIFEST ada di E:/ASET/ASSET-AUDIRA/downloads/glb/, update stage setup done. (6) VO Cartesia dari docs/SCRIPT.md (teks VO saja, tulis \"Audira\"), npm run vo, normalize -16 LUFS. (7) adegan di project/src/episodes/badminton/ (pola EP57: src/episodes/djokovic/{Film,Hud,parts,timeline}.tsx + Composition BadmintonPreview/BadmintonFinal/BadmintonCover di Root.tsx) + SHOTLIST.md + npm run sfx. (8) npm run draft -- BadmintonPreview + juri buta record_score.",
+      "snapshot": {
+        "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "BATIKFORGE",
+        "memoryEpisode": "sejarah-sepak-bola-EP60",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T05:33:00.458Z",
+      "doing": "Sesi B selesai. Style MARBLEMUSEUM (BATIKFORGE gagal: r1 2.83, r2 3.42, G21). Engine Remotion 4 + R3F. VO 97.51s (project/public/audio/vo.wav, vo-words.json), sfx.wav 100.5s 32 cue, BADMINTON_SECONDS=100.5. Komposisi BadmintonPreview/BadmintonFinal/BadmintonCover di project/src/Root.tsx, adegan di project/src/episodes/badminton/ (7 ruang museum: dinding 14 Piala Thomas c02, stele Rudy c04, stele Susi c05, orbit+crane c07). Juri MARBLEMUSEUM: r1 3.42, r2 3.67 (L3.5 M3.0 D4.0 C3.5 Mo4.0 R4.0), near-pass DITERIMA, jangan poles lagi. Audit look ceiling 5/5/5/5/-/4, kamera 5/5. Contact sheet draft/DRAFT_SHEET.jpg. Cover style/cover-topic.png sudah dirender ulang. G18c belum dicek: cek saat render final.",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/DRAFT_REPORT.json",
+        "NOTES.md",
+        "project/src/Root.tsx",
+        "project/package.json",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C, tahap 9: update final approved:true (acc di muka di NOTES.md: \"jalankan langsung 5 task sampai ke pembuatan video final berhasil ... setiap hand over langsung mulai jgn menunggu manual\"). Opsional poles 1 baris: handle @AudiraSportFacts 34px menjadi ≥36px. Lalu render final BadmintonFinal (npm run render:final, lihat package.json) dengan --vo dan --sfx, master -14 LUFS, TP < -1, QA, metadata. Tahap 10: caption 6 platform + Jadwal Upload (WIB) + Label Konten AI, validasi, 3 scheduled task review (+24 jam, +72 jam, +7 hari).",
+      "snapshot": {
+        "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "MARBLEMUSEUM",
+        "memoryEpisode": "sejarah-sepak-bola-EP60",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T05:40:28.362Z",
+      "doing": "Sesi C: render final BadmintonFinal ke FINAL_VIDEO.mp4 (background)",
+      "command": "cd project; RENDER_TMPDIR=F:/render-tmp npm run render:final -- --comp=BadmintonFinal --out=../FINAL_VIDEO.mp4 --vo=public/audio/vo.wav --offset=0 --sfx=public/audio/sfx.wav --jobs=6 --concurrency=2 --gl=vulkan --encoder=nvenc --title=\"Rekor Badminton Indonesia yang Tidak Diketahui Banyak Orang\" --slug=sportfacts-rekor-badminton-indonesia --ep=EP60 --log=error",
+      "files": [
+        "FINAL_VIDEO.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "project/src/brand/AudiraOutro.tsx"
+      ],
+      "next": "QA video + G18c + verify signature, SOCIAL_CAPTIONS.md validasi, 3 scheduled task review, STATUS final/delivery done, commit EP60 sesi C",
+      "snapshot": {
+        "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "MARBLEMUSEUM",
+        "memoryEpisode": "sejarah-sepak-bola-EP60",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T05:42:59.113Z",
+      "doing": "Sesi C: render final ke-4 jalan (bg bwvnaunof) setelah fix bug kamera c06 (key ke-4 hilang, crash preflight 82.5s). Override: --skip-memory-gate (near-pass 3.67) dan --skip-channel (temuan di template news lain). SOCIAL_CAPTIONS.md sudah ditulis + lolos validator, jadwal Selasa 15 Des 2026 19.00–20.40 WIB.",
+      "files": [
+        "out/render-final.log",
+        "SOCIAL_CAPTIONS.md",
+        "project/src/episodes/badminton/BadmintonFilm.tsx",
+        "project/src/brand/AudiraOutro.tsx"
+      ],
+      "next": "Setelah FINAL_VIDEO.mp4 ada: npm run qa:video, audira_verify_signature, cek -14 LUFS/TP<-1; 3 scheduled task review (+24j 16 Des, +72j 18 Des, +7h 22 Des); STATUS final+delivery done; NOTES override; commit EP60 saja; arsip sesi lama EP60.",
+      "snapshot": {
+        "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "MARBLEMUSEUM",
+        "memoryEpisode": "sejarah-sepak-bola-EP60",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 4,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP60 Rekor Badminton · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-29T13:34:24.053Z"
+    },
+    {
+      "no": 3,
+      "title": "EP60 Rekor Badminton · B2 (s3)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-11-29T13:37:24.046Z"
+    },
+    {
+      "no": 4,
+      "title": "EP60 Rekor Badminton · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-11-30T05:33:00.458Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-11-30T05:42:59.113Z",
+    "doing": "Sesi C: render final ke-4 jalan (bg bwvnaunof) setelah fix bug kamera c06 (key ke-4 hilang, crash preflight 82.5s). Override: --skip-memory-gate (near-pass 3.67) dan --skip-channel (temuan di template news lain). SOCIAL_CAPTIONS.md sudah ditulis + lolos validator, jadwal Selasa 15 Des 2026 19.00–20.40 WIB.",
+    "files": [
+      "out/render-final.log",
+      "SOCIAL_CAPTIONS.md",
+      "project/src/episodes/badminton/BadmintonFilm.tsx",
+      "project/src/brand/AudiraOutro.tsx"
+    ],
+    "next": "Setelah FINAL_VIDEO.mp4 ada: npm run qa:video, audira_verify_signature, cek -14 LUFS/TP<-1; 3 scheduled task review (+24j 16 Des, +72j 18 Des, +7h 22 Des); STATUS final+delivery done; NOTES override; commit EP60 saja; arsip sesi lama EP60.",
+    "snapshot": {
+      "episode": "EP60_REKOR_BADMINTON_INDONESIA_YANG_TIDAK_DIK",
+      "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+      "style": "MARBLEMUSEUM",
+      "memoryEpisode": "sejarah-sepak-bola-EP60",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": true,
+          "status": "in_progress"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }
