@@ -1,6 +1,6 @@
 # Naskah — Cara Kerja CRISPR: Menggunting dan Menempel DNA Seperti Dokumen
 
-> DRAF pra-produksi (backlog, 2026-11-25). Difinalkan di tahap 4 setelah style dipilih.
+> FINAL tahap 4 (2026-12-02). Teks TTS menulis "Audira" (lihat docs/script-lines.json).
 > Short: 190–210 kata @135–150 WPM.
 
 ## c00_hook — Hook
@@ -22,7 +22,7 @@
 - Kata: **17** · estimasi **7 dtk**
 - Visual: laboratorium, siluet dua ilmuwan tanpa wajah; enzim Cas9 terbentuk seperti gunting; callout HUD "2012 · Cas9".
 
-> Tahun 2012, Emmanuelle Charpentier dan Jennifer Doudna mengubah sistem itu jadi alat. Guntingnya adalah enzim bernama Cas9.
+> Tahun 2012, Emmanuelle Charpentier dan Jennifer Doudna mengubah sistem itu jadi alat edit gen. Guntingnya adalah enzim bernama Cas9.
 
 ## c03 — Pemandunya
 
@@ -43,7 +43,7 @@
 - Kata: **26** · estimasi **11 dtk**
 - Visual: medali Nobel (callout "2020 · Nobel Kimia"), lalu sel darah merah berbentuk sabit berubah bulat; callout "Des 2023 · Casgevy".
 
-> Tahun 2020, keduanya meraih Nobel Kimia. Desember 2023, Amerika menyetujui Casgevy, terapi CRISPR pertama untuk penyakit sel sabit. Sel darah pasien diedit supaya membuat hemoglobin janin.
+> Tahun 2020, keduanya meraih Nobel Kimia. Desember 2023, Amerika menyetujui Casgevy, terapi CRISPR pertama untuk penyakit sel sabit. Sel darah pasien diedit supaya kembali membuat hemoglobin janin.
 
 ## c06 — Risikonya
 
@@ -66,4 +66,4 @@
 
 ## Total
 
-- **195 kata** ≈ **78–87 dtk** @135–150 WPM
+- **198 kata** ≈ 80–88 dtk @135–150 WPM

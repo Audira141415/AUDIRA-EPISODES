@@ -3,8 +3,8 @@
   "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.671Z",
-  "updatedAt": "2026-11-25T09:34:11.477Z",
-  "currentStage": "style",
+  "updatedAt": "2026-12-02T01:28:16.013Z",
+  "currentStage": "setup",
   "sessionPhase": "A",
   "stages": [
     {
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:28:16.013Z",
+          "text": "NANOFORGE, Remotion+R3F hybrid (molekul prosedural PBR + GLB lab). STYLE_DECISION.md terisi; cover-topic dirender di sesi B dari frame hook."
+        }
+      ],
+      "doneAt": "2026-12-02T01:28:16.012Z"
     },
     {
       "id": "script",
@@ -109,7 +115,70 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP28"
+    "memoryEpisode": "sains-anak-EP28",
+    "shortTitle": "CRISPR",
+    "style": "NANOFORGE",
+    "engine": "remotion",
+    "wordCount": 198,
+    "estimatedDuration": {
+      "wordCount": 198,
+      "minSec": 85,
+      "maxSec": 99
+    }
   },
-  "syncedAt": "2026-11-25T09:34:11.477Z"
+  "syncedAt": "2026-11-25T09:34:11.477Z",
+  "handoverLog": [
+    {
+      "at": "2026-12-02T01:23:06.466Z",
+      "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
+      "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+      "snapshot": {
+        "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP28",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP28 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-12-02T01:23:06.465Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-12-02T01:23:06.466Z",
+    "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
+    "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+    "snapshot": {
+      "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": null,
+      "memoryEpisode": "sains-anak-EP28",
+      "currentStage": "style",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }
