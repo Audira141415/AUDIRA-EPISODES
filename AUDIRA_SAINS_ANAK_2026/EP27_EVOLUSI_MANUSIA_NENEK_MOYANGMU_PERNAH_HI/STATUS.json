@@ -3,8 +3,8 @@
   "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.500Z",
-  "updatedAt": "2026-12-02T06:07:40.326Z",
-  "currentStage": "final",
+  "updatedAt": "2026-12-02T12:06:19.876Z",
+  "currentStage": "review",
   "sessionPhase": "C",
   "stages": [
     {
@@ -126,17 +126,34 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-12-02T12:05:39.736Z",
+      "notes": [
+        {
+          "at": "2026-12-02T11:47:49.206Z",
+          "text": "Acc pengguna 2026-12-02: \"Acc, render final\". Draf 3.67 style-exhaustion override; poles c04 chip dipindah, c05 peta scale 0.72. G18c gap 16.2 LU."
+        },
+        {
+          "at": "2026-12-02T12:05:39.736Z",
+          "text": "FINAL_EP27_EVOLUSI_MANUSIA.mp4 98.4s 1080x1920@60, -13.7 LUFS TP -1.8 dBFS, sig 498c3302271aadce VALID, C2PA, look audit ok (no aspect <4), qa-video PASS (81 CHECK di-review: karaoke subtitle + counter kinetik). Acc pengguna 2026-12-02 'Acc, render final'. Gate skip: memory (juri 3.67 near-pass G21 override), camera (2D CHRONICLE medianSpeed 0.032)."
+        }
+      ],
+      "startedAt": "2026-12-02T11:47:49.206Z",
+      "doneAt": "2026-12-02T12:05:39.736Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T12:06:15.129Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform lolos validator (0 error), tayang Minggu 13 Des 2026 19:00–20:40 WIB, label AI. NOTES.md + QA_REPORT.md terisi. 3 scheduled task: ep27-evolusi-review-24h/72h/7d (14/16/20 Des 19:00). Lesson CHRONICLE worked+failed tercatat."
+        }
+      ],
+      "doneAt": "2026-12-02T12:06:15.129Z"
     },
     {
       "id": "review",
@@ -363,6 +380,67 @@
         "finals": [],
         "draftRounds": 0
       }
+    },
+    {
+      "at": "2026-12-02T11:48:09.197Z",
+      "doing": "Sesi C tahap 9: acc pengguna diterima (\"Acc, render final\"), stage final approved true. Render final berjalan di background. Poles sebelum render: c04 BrandPlate y 1100->420 (tidak menutup figur), c05 peta scale 0.8->0.72 center 500 (Australia utuh). G18c: VO -16.6 LUFS, SFX ducked -32.8, gap 16.2 LU LOLOS. Juri terbaik 3.67 (style-exhaustion override, bukan LOLOS penuh).",
+      "command": "cd project && node scripts/render-final.mjs --comp=EvolusiFinal --out=../FINAL_EP27_EVOLUSI_MANUSIA.mp4 --vo=public/audio/vo.wav --offset=0.3 --sfx=public/audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --title=\"Evolusi Manusia: Nenek Moyangmu Pernah Hidup Bersama Manusia Lain\" --slug=sains-anak-EP27 --ep=EP27 > ../out/render-final.log 2>&1",
+      "files": [
+        "project/src/episodes/evolusi/EvolusiFilm.tsx",
+        "out/render-final.log",
+        "FINAL_EP27_EVOLUSI_MANUSIA.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Cek ../out/render-final.log (tail): FINAL_EP27_EVOLUSI_MANUSIA.mp4 ada, out −14 LUFS ±1, TP < −1 dBFS, signature VALID; update stage final done. Lalu tahap 10: caption 6 platform di SOCIAL_CAPTIONS.md (baca docs/SCRIPT.md + research/SOURCE_REGISTER.md), ## Jadwal Upload (WIB) JANGAN Jum 11 Des 2026 19:00 (EP25), ## Label Konten AI, audira_validate_social_captions, tampilkan di chat, NOTES.md, 3 scheduled task review (+24j/+72j/+7h). Commit hanya file EP27.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-12-02T11:48:09.197Z",
+      "doing": "Sesi C tahap 9: acc pengguna diterima (\"Acc, render final\"), stage final approved true. Render final berjalan di background. Poles sebelum render: c04 BrandPlate y 1100->420 (tidak menutup figur), c05 peta scale 0.8->0.72 center 500 (Australia utuh). G18c: VO -16.6 LUFS, SFX ducked -32.8, gap 16.2 LU LOLOS. Juri terbaik 3.67 (style-exhaustion override, bukan LOLOS penuh).",
+      "command": "cd project && node scripts/render-final.mjs --comp=EvolusiFinal --out=../FINAL_EP27_EVOLUSI_MANUSIA.mp4 --vo=public/audio/vo.wav --offset=0.3 --sfx=public/audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --title=\"Evolusi Manusia: Nenek Moyangmu Pernah Hidup Bersama Manusia Lain\" --slug=sains-anak-EP27 --ep=EP27 > ../out/render-final.log 2>&1",
+      "files": [
+        "project/src/episodes/evolusi/EvolusiFilm.tsx",
+        "out/render-final.log",
+        "FINAL_EP27_EVOLUSI_MANUSIA.mp4",
+        "SOCIAL_CAPTIONS.md",
+        "NOTES.md"
+      ],
+      "next": "Cek ../out/render-final.log (tail): FINAL_EP27_EVOLUSI_MANUSIA.mp4 ada, out −14 LUFS ±1, TP < −1 dBFS, signature VALID; update stage final done. Lalu tahap 10: caption 6 platform di SOCIAL_CAPTIONS.md (baca docs/SCRIPT.md + research/SOURCE_REGISTER.md), ## Jadwal Upload (WIB) JANGAN Jum 11 Des 2026 19:00 (EP25), ## Label Konten AI, audira_validate_social_captions, tampilkan di chat, NOTES.md, 3 scheduled task review (+24j/+72j/+7h). Commit hanya file EP27.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-12-02T12:06:19.876Z"
     }
   ],
   "session": 6,
@@ -402,39 +480,5 @@
       "phaseNo": 1,
       "at": "2026-12-02T06:07:40.326Z"
     }
-  ],
-  "handover": {
-    "at": "2026-12-02T06:07:40.326Z",
-    "doing": "Sesi B selesai: Remotion 2D style CHRONICLE. VO terkunci 95.44 dtk (audio/vo.wav, project/public/audio/vo.wav + vo-words.json + vo.timing.json). Film: project/src/episodes/evolusi/EvolusiFilm.tsx (13 shot, 8 bab, EVOLUSI_SECONDS 98.4, OFF 0.3, outro SAINS) + map.ts; komposisi EvolusiPreview (540x960@30) dan EvolusiFinal (1080x1920@60) di src/Root.tsx. SFX: project/public/audio/sfx.wav 98.4 dtk, 28 cue, -28.5 LUFS, TP -8.3 dBFS. Juri buta 2 putaran: 3.33 lalu 3.67 (lighting 4, material 3, depth 4, composition 3, motion 4, readability 4); near-pass ditolak karena material/composition tidak naik. recommend_fallback_style mengembalikan exhausted: \"Boleh finalkan draf terbaik (style-exhaustion override)\", jadi draf putaran 2 dipakai. Contact sheet: draft/DRAFT_SHEET.jpg, look.json + camera.json (5) di draft/. Kelemahan sisa (boleh dipoles kecil sebelum final bila murah): chip menutup figur kecil c04, peta c05 terpotong kanan, branding ganda chip+watermark. G18c belum diukur (VO -? vs SFX -28.5 LUFS; cek saat render final).",
-    "files": [
-      "STATUS.json",
-      "draft/DRAFT_SHEET.jpg",
-      "draft/DRAFT_REPORT.json",
-      "draft/look.json",
-      "project/src/episodes/evolusi/EvolusiFilm.tsx",
-      "project/public/audio/vo.wav",
-      "project/public/audio/sfx.wav",
-      "project/scripts/render-final.mjs",
-      "docs/SCRIPT.md",
-      "research/SOURCE_REGISTER.md"
-    ],
-    "next": "Sesi C tahap 9: tampilkan contact sheet draft/DRAFT_SHEET.jpg, skor juri 3.67 (style-exhaustion override, bukan LOLOS penuh), durasi 98.4 dtk, cek G18c, lalu tunggu acc pengguna. Setelah acc: update stage final approved true, npm run render:final -- EvolusiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav (cek nama flag di package.json/scripts/render-final.mjs), QA -14 LUFS / TP < -1 dBFS. Tahap 10: caption 6 platform, slot upload JANGAN Jum 11 Des 2026 19:00 WIB (dipakai EP25), validator, 3 scheduled task review. Commit hanya file EP27.",
-    "snapshot": {
-      "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
-      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": "CHRONICLE",
-      "memoryEpisode": "sains-anak-EP27",
-      "currentStage": "final",
-      "gates": {
-        "final": {
-          "approved": false,
-          "status": "pending"
-        }
-      },
-      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
-      "draftScores": [],
-      "finals": [],
-      "draftRounds": 0
-    }
-  }
+  ]
 }

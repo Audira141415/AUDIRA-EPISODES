@@ -660,7 +660,7 @@ const FloresSet: React.FC = () => {
       </Svg>
       <Rays id="flores" sx={150} sy={420} xs={[360, 560, 760, 960]} y1={1380} color="#FFF0C0" o={0.15} />
       <Fog color="#C8C0A0" y={1260} h={260} opacity={0.3} />
-      <BrandPlate x={170} y={1100} scale={0.95} text="AUDIRA · SAINS" />
+      <BrandPlate x={170} y={420} scale={0.95} text="AUDIRA · SAINS" />
       <Occluder kind="leaves" color="#06100A" />
       <Occluder kind="leaves" side="right" color="#06100A" />
     </>
@@ -700,7 +700,7 @@ const WorldSet: React.FC = () => {
           <radialGradient id="zT"><stop offset="0" stopColor={TEAL} stopOpacity="0.55" /><stop offset="1" stopColor={TEAL} stopOpacity="0" /></radialGradient>
           <radialGradient id="bl"><stop offset="0" stopColor="#FFF6DA" stopOpacity="1" /><stop offset="0.4" stopColor="#FFD58A" stopOpacity="0.5" /><stop offset="1" stopColor="#FFD58A" stopOpacity="0" /></radialGradient>
         </defs>
-        <g transform="translate(520,800) scale(0.8) translate(-520,-800)">
+        <g transform="translate(500,800) scale(0.72) translate(-500,-800)">
         {Object.values(WORLD).map((d, i) => <Land key={i} d={d} />)}
         <circle cx={WORLD_PINS.neanderthal.x} cy={WORLD_PINS.neanderthal.y} r={190 * zA} fill="url(#zA)" />
         <circle cx={WORLD_PINS.denisova.x} cy={WORLD_PINS.denisova.y} r={210 * zT} fill="url(#zT)" />
