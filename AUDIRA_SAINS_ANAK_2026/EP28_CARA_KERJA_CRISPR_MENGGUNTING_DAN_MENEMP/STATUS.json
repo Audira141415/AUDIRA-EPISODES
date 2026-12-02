@@ -3,9 +3,9 @@
   "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.671Z",
-  "updatedAt": "2026-12-02T10:58:44.264Z",
-  "currentStage": "final",
-  "sessionPhase": "B",
+  "updatedAt": "2026-12-02T11:14:35.916Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -142,17 +142,25 @@
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-12-02T11:05:26.316Z",
+      "notes": [
+        {
+          "at": "2026-12-02T11:05:26.316Z",
+          "text": "Acc pengguna 2026-12-02: \"Acc, render final\" (draf SCALEFORGE juri 3.83, 96.1 dtk, G18c 14.2 LU)"
+        }
+      ],
+      "startedAt": "2026-12-02T11:05:26.316Z",
+      "doneAt": "2026-12-02T11:14:32.580Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [],
+      "doneAt": "2026-12-02T11:14:35.916Z"
     },
     {
       "id": "review",
@@ -259,9 +267,68 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-12-02T11:01:27.246Z",
+      "doing": "Sesi B selesai (commit c3f45876). Style SCALEFORGE (NANOFORGE gagal juri 3.17/3.33 -> G21), engine Remotion+R3F, VO Cartesia 92.8 dtk (audio/vo.wav, project/public/audio/vo.wav), SFX project/public/audio/sfx.wav, comp EP28Final 96.1 dtk @60fps. Juri buta SCALEFORGE r1 3.00, r2 3.83 LOLOS (lighting 4, material 4, depth 4, composition 3, motion 4, readability 4). Sheet terbaik: draft/DRAFT_SHEET.jpg; look.json semua ceiling 5, camera 5/5 (0-95 dtk). G18c: VO -16.0 LUFS vs SFX ter-duck -30.2 = 14.2 LU PASS. Sisa risiko juri: F4 Cas9 tak tampak lepas + subjek terpotong kanan, F6 mikroskop tumpang kartu 2018, F1 basa merah kurang menonjol, F5 satu sel terpotong kanan atas.",
+      "command": "npm run render:final -- --comp=EP28Final --out=../FINAL_EP28_CRISPR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --offset=0 --title=\"Cara Kerja CRISPR: Menggunting dan Menempel Gen\" --slug=cara-kerja-crispr --ep=EP28",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/look.json",
+        "draft/camera.json",
+        "draft/THEME_CHECK.md",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C: tahap 9 gerbang acc. Tampilkan DRAFT_SHEET + skor 3.83 + durasi 96.1 dtk + G18c 14.2 LU, tunggu acc pengguna, update final approved:true, lalu dari project/: npm run render:final -- --comp=EP28Final --out=../FINAL_EP28_CRISPR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --offset=0 --title=\"Cara Kerja CRISPR: Menggunting dan Menempel Gen\" --slug=cara-kerja-crispr --ep=EP28 (background). Lalu QA, tahap 10 caption 6 platform + jadwal + label AI + 3 scheduled review.",
+      "snapshot": {
+        "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "SCALEFORGE",
+        "memoryEpisode": "sains-anak-EP28",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-12-02T11:05:57.072Z",
+      "doing": "Sesi C: acc pengguna diterima (\"Acc, render final\"), render final EP28Final jalan di background",
+      "command": "cd project && npm run render:final -- --comp=EP28Final --out=../FINAL_EP28_CRISPR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --offset=0 --title=\"Cara Kerja CRISPR: Menggunting dan Menempel Gen\" --slug=cara-kerja-crispr --ep=EP28",
+      "files": [
+        "FINAL_EP28_CRISPR.mp4",
+        "NOTES.md",
+        "SOCIAL_CAPTIONS.md"
+      ],
+      "next": "QA audio (-14 LUFS, TP < -1) + visual, lalu tahap 10 caption 6 platform + jadwal + label AI + validator, NOTES, 3 scheduled review, lesson SCALEFORGE, commit + tag",
+      "snapshot": {
+        "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "SCALEFORGE",
+        "memoryEpisode": "sains-anak-EP28",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
     }
   ],
-  "session": 3,
+  "session": 4,
   "sessionLog": [
     {
       "no": 2,
@@ -276,35 +343,41 @@
       "phase": "B",
       "phaseNo": 1,
       "at": "2026-12-02T01:28:55.178Z"
+    },
+    {
+      "no": 4,
+      "title": "EP28 CRISPR · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-12-02T11:01:27.246Z"
     }
   ],
   "handover": {
-    "at": "2026-12-02T01:31:27.309Z",
-    "doing": "Sesi B (s3): tahap 5–7 didelegasikan ke subagent produksi (scaffold project/ dari F:/AUDIRA-SKILL-MOTION starter + kit NANOFORGE, VO Cartesia dari docs/script-lines.json spoken, 8 adegan c00–c07 + outro, SFX, cover topik, npm run draft)",
+    "at": "2026-12-02T11:05:57.072Z",
+    "doing": "Sesi C: acc pengguna diterima (\"Acc, render final\"), render final EP28Final jalan di background",
+    "command": "cd project && npm run render:final -- --comp=EP28Final --out=../FINAL_EP28_CRISPR.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --offset=0 --title=\"Cara Kerja CRISPR: Menggunting dan Menempel Gen\" --slug=cara-kerja-crispr --ep=EP28",
     "files": [
-      "project/",
-      "audio/vo.wav",
-      "audio/vo-words.json",
-      "style/cover-topic.png",
-      "style/cover.json",
-      "draft/contact-sheet.jpg"
+      "FINAL_EP28_CRISPR.mp4",
+      "NOTES.md",
+      "SOCIAL_CAPTIONS.md"
     ],
-    "next": "Setelah draft: juri buta (subagent terpisah, qa/jury.md) → record_score judge jury; LOLOS ≥3.8 atau near-pass ≥3.5 setelah 2 putaran → handover newSession ke Sesi C",
+    "next": "QA audio (-14 LUFS, TP < -1) + visual, lalu tahap 10 caption 6 platform + jadwal + label AI + validator, NOTES, 3 scheduled review, lesson SCALEFORGE, commit + tag",
     "snapshot": {
       "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
       "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": "NANOFORGE",
+      "style": "SCALEFORGE",
       "memoryEpisode": "sains-anak-EP28",
-      "currentStage": "setup",
+      "currentStage": "final",
       "gates": {
         "final": {
-          "approved": false,
-          "status": "pending"
+          "approved": true,
+          "status": "in_progress"
         }
       },
-      "voPath": null,
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP/audio/vo.wav",
       "draftScores": [],
-      "finals": []
+      "finals": [],
+      "draftRounds": 0
     }
   }
 }
