@@ -3,8 +3,8 @@
   "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.500Z",
-  "updatedAt": "2026-11-25T09:34:11.456Z",
-  "currentStage": "style",
+  "updatedAt": "2026-12-02T01:28:29.639Z",
+  "currentStage": "setup",
   "sessionPhase": "A",
   "stages": [
     {
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:28:29.639Z",
+          "text": "CHRONICLE Remotion 2D, library CHRONICLE 2D dari EP29 Rudy Hartono (src/lib fig/hud/set). Alasan: siluet tanpa wajah, peta multi-benua, angka jadi callout; katalog GLB tanpa hominin."
+        }
+      ],
+      "doneAt": "2026-12-02T01:28:29.639Z"
     },
     {
       "id": "script",
@@ -109,7 +115,71 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP27"
+    "memoryEpisode": "sains-anak-EP27",
+    "style": "CHRONICLE",
+    "engine": "remotion",
+    "engineMode": "2D",
+    "shortTitle": "Evolusi Manusia",
+    "wordCount": 199,
+    "estimatedDuration": {
+      "wordCount": 199,
+      "minSec": 85,
+      "maxSec": 100
+    }
   },
-  "syncedAt": "2026-11-25T09:34:11.456Z"
+  "syncedAt": "2026-11-25T09:34:11.456Z",
+  "handoverLog": [
+    {
+      "at": "2026-12-02T01:23:06.186Z",
+      "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
+      "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP27 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-12-02T01:23:06.186Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-12-02T01:23:06.186Z",
+    "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
+    "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+    "snapshot": {
+      "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": null,
+      "memoryEpisode": "sains-anak-EP27",
+      "currentStage": "style",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }

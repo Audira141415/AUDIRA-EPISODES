@@ -14,3 +14,5 @@
 | 8 | Spesies baru H. naledi ditemukan di Dinaledi Chamber, Afrika Selatan | Homo naledi, a new species of the genus Homo from the Dinaledi Chamber, South Africa, Berger dkk., eLife, 2015 | https://doi.org/10.7554/eLife.09560 | 2026-11-25 | HIGH |
 | 9 | Neanderthal: Eropa dan Asia barat/tengah; punah di sebagian besar Eropa ±40.000 tahun lalu | Neanderthal, Wikipedia (ringkasan REST API) | https://en.wikipedia.org/wiki/Neanderthal | 2026-11-25 | MEDIUM |
 | 10 | Denisovan tersebar di Asia ±200.000–32.000 tahun lalu; belum punya nama spesies formal | Denisovans, Wikipedia (ringkasan REST API) | https://en.wikipedia.org/wiki/Denisovans | 2026-11-25 | MEDIUM |
+| 11 | Homo luzonensis: spesies baru dari Callao Cave, Luzon, Filipina, berumur ≥50.000–67.000 tahun | A new species of Homo from the Late Pleistocene of the Philippines, Détroit dkk., Nature, 2019 | https://doi.org/10.1038/s41586-019-1067-9 | 2026-12-02 | HIGH |
+| 12 | H. floresiensis: tinggi kerangka LB1 sekitar 106 cm | A new small-bodied hominin from the Late Pleistocene of Flores, Indonesia, Brown dkk., Nature 431:1055, 2004 | https://doi.org/10.1038/nature02999 | 2026-12-02 | HIGH |
