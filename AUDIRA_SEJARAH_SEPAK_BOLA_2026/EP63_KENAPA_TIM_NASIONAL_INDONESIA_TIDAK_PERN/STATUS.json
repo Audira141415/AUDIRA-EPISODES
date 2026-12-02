@@ -3,9 +3,9 @@
   "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
   "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
   "createdAt": "2026-11-25T02:39:57.234Z",
-  "updatedAt": "2026-11-25T09:34:16.172Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-12-02T01:32:51.903Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,14 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-01T14:37:55.885Z",
+          "text": "HISTORYMAP (Remotion+R3F hybrid), G21 cadangan CHRONICLE, PIXELSTORY; docs rule 12 lengkap; naskah 197 kata"
+        }
+      ],
+      "doneAt": "2026-12-01T14:37:55.885Z"
     },
     {
       "id": "script",
@@ -60,45 +66,91 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-01T15:04:29.432Z",
+          "text": "studio sf63 (Root: Sf63Cover/Sf63Preview/Sf63Final), 14 GLB di public/sf63, tex paper/wood/smoke/grain"
+        }
+      ],
+      "doneAt": "2026-12-01T15:04:29.432Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-01T14:47:41.343Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-12-01T15:04:29.745Z",
+          "text": "VO 97.77s -16 LUFS, 5866 frames @60; comp total 101.75s = 6105 frames; cuts snapped ke jeda VO (sf63/timeline.json)"
+        }
+      ],
+      "doneAt": "2026-12-01T15:04:29.745Z",
+      "startedAt": "2026-12-01T14:47:12.552Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-01T20:07:09.263Z",
+          "text": "sf63: 10 shot (5 peta 2D HISTORYMAP + 5 GLB 3D), HUD sesuai SOURCE_REGISTER, SHOTLIST 14 baris, sfx.wav -29 LUFS (sfx-raw.wav -20 diturunkan 9 dB untuk G18c 13 LU), typecheck sf63 bersih. Draf: contact-sheet.jpg, look.json tanpa plafon <4, camera.json 5/5. Juri buta oleh sesi utama."
+        }
+      ],
+      "doneAt": "2026-12-01T20:07:09.263Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-01T20:20:36.200Z",
+          "text": "Juri buta putaran 2 = 3.67 (L3 M3 D4 C4 R3, motion 5) DITERIMA near-pass. G18c 13.0 LU."
+        }
+      ],
+      "doneAt": "2026-12-01T20:20:36.200Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-12-02T01:22:38.459Z",
+      "notes": [
+        {
+          "at": "2026-12-02T01:22:38.459Z",
+          "text": "Acc pengguna 2026-12-02: \"Acc, render final\""
+        },
+        {
+          "at": "2026-12-02T01:31:52.190Z",
+          "text": "FINAL_EP63_Timnas_Piala_Dunia.mp4 101.75s 6105f 1080x1920@60, -13.7 LUFS, TP -1.8 dBFS, metadata + Ed25519 VALID + C2PA, render 452.9 s"
+        }
+      ],
+      "startedAt": "2026-12-02T01:22:38.459Z",
+      "doneAt": "2026-12-02T01:31:52.190Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:32:47.309Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform validator ok, tayang Jum 11 Des 2026 19.00 WIB; NOTES.md terisi; 3 scheduled review (ep63-review-24j/72j/7h)"
+        }
+      ],
+      "doneAt": "2026-12-02T01:32:47.309Z"
     },
     {
       "id": "review",
@@ -109,7 +161,263 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-sepak-bola-EP63"
+    "memoryEpisode": "sejarah-sepak-bola-EP63",
+    "shortTitle": "Timnas Piala Dunia",
+    "style": "HISTORYMAP",
+    "engine": "remotion",
+    "wordCount": 197,
+    "estimatedDuration": {
+      "wordCount": 197,
+      "minSec": 84,
+      "maxSec": 99
+    },
+    "juryBest": 3.67
   },
-  "syncedAt": "2026-11-25T09:34:16.172Z"
+  "syncedAt": "2026-12-01T14:47:41.343Z",
+  "handoverLog": [
+    {
+      "at": "2026-12-01T14:33:27.915Z",
+      "doing": "Episode dipilih untuk produksi (permintaan pengguna 2026-12-01: 2 video short dari seri sepak bola yang belum final). Tahap context, research, script sudah done dari scaffold 2026-11-25.",
+      "files": [
+        "TOPIC.md",
+        "research/SOURCE_REGISTER.md",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md",
+        "style/STYLE_DECISION.md"
+      ],
+      "next": "Sesi A: verifikasi riset + naskah (609 kata di SCRIPT.md, harus 195–210 kata VO), tahap style (STYLE_DECISION.md), storyboard + manifest, lalu batas sesi A→B.",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": null,
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-01T14:36:47.613Z",
+      "doing": "Sesi A tahap style: HISTORYMAP dipilih (Remotion+R3F hybrid: peta/timeline 2D + stadion GLB 3D), cadangan G21 CHRONICLE lalu PIXELSTORY. Naskah 192 -> 197 kata (c03 'terhenti dan tidak bisa melanjutkan kualifikasi', c06 'Patrick Kluivert ... Oktober 2025', brand 'Audira').",
+      "files": [
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md",
+        "docs/ASSET_CANDIDATES.md"
+      ],
+      "next": "Tulis STYLE_DECISION, ART_DIRECTION, STORYBOARD, ASSET_MANIFEST; update stage style done; sessionBoundary -> sesi B tahap 5 scaffold.",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": null,
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-01T14:38:02.857Z",
+      "doing": "Sesi A selesai: style HISTORYMAP (Remotion+R3F hybrid: peta kertas + garis waktu 2D, stadion GLB 3D), cadangan G21 CHRONICLE lalu PIXELSTORY. Naskah 197 kata (estimasi 84–99 dtk), 8 bab c00–c07, brand 'Audira' di VO. Storyboard 8 adegan S1–S8, manifest 10 GLB (turf-pitch-tile-aca1ef, football-goal-78fee1, stand-roof-run-cfd457, dll). Rule 15: tanpa wajah/logo nyata, name plate teks saja, politik 1958/2015 netral. shortTitle 'Timnas Piala Dunia'.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold Remotion kit HISTORYMAP), lalu VO Cartesia (tahap 6), visual+SFX, draf juri.",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-01T14:40:23.087Z",
+      "doing": "Sesi B s3: subagent mengerjakan tahap 5 (scaffold studio seri src/scenes/sf63, pola sf55), tahap 6 VO Cartesia ke EP/audio, tahap 7 adegan S1-S8 + HUD + SFX, lalu npm run draft",
+      "files": [
+        "studio/src/scenes/sf63",
+        "EP63/audio/vo.wav",
+        "EP63/audio/vo-words.json",
+        "EP63/docs/SHOTLIST.md",
+        "EP63/draft/contact-sheet.jpg"
+      ],
+      "next": "Cek hasil subagent (studio/src/scenes/sf63, EP/audio/vo-words.json, EP/draft/contact-sheet.jpg), lalu juri buta record_score (tahap 8)",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-01T20:08:33.079Z",
+      "doing": "Sesi B s3: juri buta putaran 1 HISTORYMAP = 3.17 PERLU POLES (L3 M3 D3 C3 R2, motion 5). Subagent poles putaran 2 di studio/src/scenes/sf63.",
+      "files": [
+        "studio/src/scenes/sf63/",
+        "EP63/draft/contact-sheet.jpg",
+        "EP63/draft/look.json"
+      ],
+      "next": "Poles: subjek nyata di frame 12/14/18-20 (G22, VO 'dikalahkan dua-nol','Mimpi berhenti','John Herdman datang','empat tahun?'), 18-20 tiga shot beda; lighting 3D hangat key+rim+vignette, rumput tidak pucat, material rumput/jaring/baja; peta 6-8 kartu CINA/ISRAEL kontras, buang garis lapangan di atas peta frame 8. Lalu npm run draft -- Sf63Preview, juri buta putaran 2 (readability harus naik dari 2).",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-01T20:20:46.217Z",
+      "doing": "Sesi B selesai: style HISTORYMAP, engine Remotion+R3F (studio/src/scenes/sf63, comps Sf63Preview 540x960@30 / Sf63Final 1080x1920@60, film 101.75s = 6105 frame incl outro 3.8s). VO Cartesia 97.77s -16 LUFS (audio/vo.wav + vo-words.json). SFX audio/sfx.wav -29 LUFS, G18c gap 13.0 LU LOLOS. Juri buta: putaran 1 3.17, putaran 2 3.67 (L3 M3 D4 C4 R3, motion 5) DITERIMA near-pass setelah 2 putaran (lesson fix + NOTES.md tercatat). look.json ceilings L4 M4 D4 C4 diversity 64.9 PASS; camera.json score 5. Contact sheet: draft/contact-sheet.jpg. Sisa lemah (tidak dipoles lagi, sesuai tool): parchment datar, figur stadion plastik, subjudul abu kecil, kartu 1958 bertumpuk frame 8, seed signature 'sepakbola-EP63'. Rule 15: tanpa wajah/logo FIFA/AFC/PSSI, politik 1958 & 2015 netral.",
+      "files": [
+        "EP63/draft/contact-sheet.jpg",
+        "EP63/draft/look.json",
+        "EP63/draft/camera.json",
+        "EP63/audio/vo.wav",
+        "EP63/audio/sfx.wav",
+        "EP63/NOTES.md",
+        "studio/src/scenes/sf63/"
+      ],
+      "next": "Sesi C: tahap 9 gerbang acc — tampilkan contact sheet, skor 3.67, durasi 101.75s, G18c 13.0 LU; tunggu acc pengguna; lalu render final (cd studio): node scripts/render-final.mjs --comp=Sf63Final --out=../EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/FINAL_EP63_Timnas_Piala_Dunia.mp4 --vo=../EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/vo.wav --sfx=../EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --skip-det=\"Math.random ep27/28/34 Cover\" --title=\"Kenapa Timnas Indonesia Tidak Pernah Lolos Piala Dunia\" --slug=timnas-piala-dunia --ep=EP63 (background, --log=error). QA -14 LUFS, TP < -1. Tahap 10: caption 6 platform + jadwal + label AI, validator, 3 scheduled review. EP64 paralel: jangan sentuh file EP64.",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-12-02T01:22:45.840Z",
+      "doing": "Sesi C: render final Sf63Final 1080x1920@60 (acc pengguna 2026-12-02) di background",
+      "command": "cd studio && node scripts/render-final.mjs --comp=Sf63Final --out=../EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/FINAL_EP63_Timnas_Piala_Dunia.mp4 --vo=../EP63.../audio/vo.wav --sfx=../EP63.../audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --skip-det=\"Math.random ep27/28/34 Cover\" --title=\"Kenapa Timnas Indonesia Tidak Pernah Lolos Piala Dunia\" --slug=timnas-piala-dunia --ep=EP63 --log=error",
+      "files": [
+        "EP63/FINAL_EP63_Timnas_Piala_Dunia.mp4"
+      ],
+      "next": "QA final (-14 LUFS, TP < -1, metadata), lalu tahap 10 caption 6 platform + validator + NOTES + 3 scheduled review, arsip sesi s1-s3",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-12-02T01:22:45.840Z",
+      "doing": "Sesi C: render final Sf63Final 1080x1920@60 (acc pengguna 2026-12-02) di background",
+      "command": "cd studio && node scripts/render-final.mjs --comp=Sf63Final --out=../EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/FINAL_EP63_Timnas_Piala_Dunia.mp4 --vo=../EP63.../audio/vo.wav --sfx=../EP63.../audio/sfx.wav --parallel-safe --gl=angle --encoder=nvenc --skip-det=\"Math.random ep27/28/34 Cover\" --title=\"Kenapa Timnas Indonesia Tidak Pernah Lolos Piala Dunia\" --slug=timnas-piala-dunia --ep=EP63 --log=error",
+      "files": [
+        "EP63/FINAL_EP63_Timnas_Piala_Dunia.mp4"
+      ],
+      "next": "QA final (-14 LUFS, TP < -1, metadata), lalu tahap 10 caption 6 platform + validator + NOTES + 3 scheduled review, arsip sesi s1-s3",
+      "snapshot": {
+        "episode": "EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN",
+        "topic": "Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris",
+        "style": "HISTORYMAP",
+        "memoryEpisode": "sejarah-sepak-bola-EP63",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": true,
+            "status": "in_progress"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP63_KENAPA_TIM_NASIONAL_INDONESIA_TIDAK_PERN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-12-02T01:32:51.903Z"
+    }
+  ],
+  "session": 4,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP63 Sejarah sepak bola dunia: juara Piala Dunia, pemain terbaik, klub paling sering juara, rekor, dan momen legendaris · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-12-01T14:33:27.915Z"
+    },
+    {
+      "no": 3,
+      "title": "EP63 Timnas Piala Dunia · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-12-01T14:38:02.857Z"
+    },
+    {
+      "no": 4,
+      "title": "EP63 Timnas Piala Dunia · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-12-01T20:20:46.217Z"
+    }
+  ]
 }

@@ -29,7 +29,7 @@
 - Kata: **28** · estimasi **12 dtk**
 - Visual: Lapangan dibelah retakan menjadi dua liga (label generik "LIGA A / LIGA B", HUD "2012"); lalu gembok dan rantai mengunci gawang, cap "DIBEKUKAN" + kalender "30 MEI 2015"; HUD "KUALIFIKASI 2018 HILANG".
 
-> Luka berikutnya buatan sendiri. Tahun 2012, liga kita terbelah dua. Lalu 30 Mei 2015, FIFA membekukan PSSI karena campur tangan pemerintah. Indonesia terhenti di kualifikasi Piala Dunia 2018.
+> Luka berikutnya buatan sendiri. Tahun 2012, liga kita terbelah dua. Lalu 30 Mei 2015, FIFA membekukan PSSI karena campur tangan pemerintah. Indonesia terhenti dan tidak bisa melanjutkan kualifikasi Piala Dunia 2018.
 
 ## c04 — Angin Berbalik
 
@@ -50,14 +50,14 @@
 - Kata: **26** · estimasi **11 dtk**
 - Visual: Timeline horizontal 1957–2025 dengan tiga label berulang: POLITIK, KONFLIK PENGURUS, KOMPETISI TIDAK STABIL; kursi pelatih kosong berputar (pintu putar) dengan callout "16 OKT 2025".
 
-> Masalahnya bukan satu pelatih. Hampir tujuh dekade, polanya sama: politik, konflik pengurus, dan kompetisi yang tidak stabil. Pelatih datang dan pergi, Kluivert dilepas enam belas Oktober.
+> Masalahnya bukan satu pelatih. Hampir tujuh dekade, polanya sama: politik, konflik pengurus, dan kompetisi yang tidak stabil. Pelatih datang dan pergi, Patrick Kluivert dilepas enam belas Oktober 2025.
 
 ## c07_payoff — Payoff + outro
 
 - Kata: **30** · estimasi **12 dtk**
 - Visual: Hero shot: gawang megah di ujung lorong stadion, pintu raksasa setengah terbuka, golden hour; callout "JAN 2026 · JOHN HERDMAN" (name plate teks, tanpa wajah); tulisan AUDIRA di papan stadion; outro card AUDIRA.
 
-> Tapi kali ini Garuda sudah berdiri tepat di depan pintu. Januari 2026, John Herdman datang. Tinggal satu pertanyaan: pintunya kita dobrak, atau kita ketuk lagi empat tahun? Ikuti terus AUDIRA.
+> Tapi kali ini Garuda sudah berdiri tepat di depan pintu. Januari 2026, John Herdman datang. Tinggal satu pertanyaan: pintunya kita dobrak, atau kita ketuk lagi empat tahun? Ikuti terus Audira.
 
 ## Opsi hook lain
 
