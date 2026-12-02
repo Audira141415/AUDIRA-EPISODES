@@ -3,9 +3,9 @@
   "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.500Z",
-  "updatedAt": "2026-12-02T01:28:29.639Z",
-  "currentStage": "setup",
-  "sessionPhase": "A",
+  "updatedAt": "2026-12-02T06:07:40.326Z",
+  "currentStage": "final",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -66,29 +66,61 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:33:16.072Z",
+          "text": "sync: proyek render sudah disiapkan"
+        }
+      ],
+      "doneAt": "2026-11-30T15:05:44.000Z",
+      "startedAt": "2026-11-30T15:05:44.000Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T04:26:55.505Z",
+          "text": "sync: VO sudah dibuat"
+        }
+      ],
+      "doneAt": "2026-12-02T01:38:26.105Z",
+      "startedAt": "2026-12-02T01:38:26.105Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:33:16.072Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-30T15:07:11.000Z",
+      "startedAt": "2026-11-30T15:07:11.000Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T05:58:22.406Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f0443.png crushLo 3.8% > 2%. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-12-02T06:07:28.234Z",
+          "text": "CHRONICLE 2 putaran juri buta: 3.33 → 3.67 (material 3, composition 3). Near-pass ditolak (aspek lemah tidak naik). recommend_fallback_style: exhausted, \"Boleh finalkan draf terbaik (style-exhaustion override)\". Draf terbaik putaran 2 dipakai untuk final, keputusan akhir di gerbang acc sesi C."
+        }
+      ],
+      "doneAt": "2026-12-02T06:07:28.234Z",
+      "startedAt": "2026-12-02T05:48:04.323Z"
     },
     {
       "id": "final",
@@ -127,7 +159,7 @@
       "maxSec": 100
     }
   },
-  "syncedAt": "2026-11-25T09:34:11.456Z",
+  "syncedAt": "2026-12-02T05:58:22.406Z",
   "handoverLog": [
     {
       "at": "2026-12-02T01:23:06.186Z",
@@ -149,9 +181,191 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-12-02T01:28:44.915Z",
+      "doing": "Sesi A selesai (commit 83b846ee): style CHRONICLE, engine Remotion 2D (bukan 3D: katalog GLB tanpa hominin). Library CHRONICLE 2D disalin dari AUDIRA_SHORT_BARU_2026_11_23/EP29_RUDY_HARTONO_8X_ALL_ENGLAND/project/src/lib (fig.tsx siluet, hud.tsx, set.tsx) ke project/src/lib EP27, dan tidak diedit di asal. Naskah final 199 kata, 8 bab (c00 hook, c01 Jebel Irhoud 315rb, c02 Neanderthal, c03 Denisova, c04 Flores 106 cm 100–60rb + Luzon, c05 pertemuan, c06 DNA 1–4% / 4–6% Papua, c07 40rb + cermin + outro), estimasi 85–100 dtk. 12 sumber. Teks VO: \"Audira\" bukan AUDIRA. Palet bg #14110D, emas #E8B45A, Neanderthal amber #D9822B, Denisova teal #4FC3B8. Siluet tanpa wajah; Denisova siluet berkabut + \"?\".",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Sesi B: tahap 5 setup (scaffold Remotion 2D + salin lib CHRONICLE 2D + peta Natural Earth SVG) → 6 VO Cartesia dari teks docs/SCRIPT.md, kunci timing → 7 adegan 8 bab + SFX → 8 npm run draft + juri buta (lolos ≥3.8). Upload slot Jum 11 Des 19:00 sudah dipakai EP25.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T01:32:52.340Z",
+      "doing": "Sesi B s3 berhenti cepat karena batas konteks (±125 rb sejak awal). Tahap 5 sebagian: project/ disalin dari EP24 Plankton (scripts termasuk draft.mjs/sfx/stills, src/core, kits, scenes, brand, templates; TANPA node_modules/out/draft/src/episodes/public/audio). node_modules = junction ke EP05_SISI_BULAN_YANG_SAMA/project/node_modules (pola sama EP24). Lib CHRONICLE 2D EP29 (fig.tsx, hud.tsx, set.tsx) sudah disalin ke project/src/lib, belum diedit. Root.tsx: baris Plankton dihapus; belum ada komposisi EP27. Folder kosong siap: src/episodes/evolusi, public/audio. Belum dibuat: peta SVG garis pantai, Film EP27, VO.",
+      "command": "cp -r EP24 project (exclude node_modules/out/draft/src/episodes) + mklink /J node_modules → EP05 node_modules",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md",
+        "project/src/Root.tsx",
+        "project/src/lib/fig.tsx",
+        "project/src/lib/hud.tsx",
+        "project/src/lib/set.tsx"
+      ],
+      "next": "Sesi B lanjutan: (5) buat src/episodes/evolusi/EvolusiFilm.tsx + komposisi EvolusiPreview/EvolusiFinal di Root.tsx (pola: Composition id dengan preview/final dari Root), peta SVG garis pantai (Afrika utara, Eropa, Siberia, Indonesia/Flores, Luzon) di src/episodes/evolusi/map.ts, cek `npm run typecheck`, update stage setup done → (6) VO: audira_generate_voiceover teks 8 bab docs/SCRIPT.md baris '> ' (lewati baris 3–4 catatan), voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, speed 1, output ke episode audio/vo.wav + audio/vo-words.json lalu salin ke project/public/audio; `npm run vo` untuk timeline.json, kunci timing 8 bab → (7) 8 adegan sesuai docs/STORYBOARD.md + callout kinetik tiap angka (315 ribu, 106 cm, 100–60 rb, 1–4%, 4–6%, 40 rb) + `npm run sfx` → (8) `npm run draft -- EvolusiPreview`, juri buta subagent (qa/jury.md) → record_score judge jury. Lesson memory CHRONICLE wajib: set berbeda tiap bab, cahaya berarah + haze + rim light (bukan siluet glow datar), material (kertas peta, batu, tulang), sepertiga bawah jangan kosong, latar peta jangan terlalu gelap (qa_video BLACK), jangan percaya self-score.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T01:36:32.658Z",
+      "doing": "Sesi B s4 hanya membaca konteks (libs, Root, scripts), lalu kena context guard di ±135k token sebelum tahap 5 mulai. Belum ada file yang dibuat atau diubah. Checklist ✓7 animasi itu sinkron palsu: animasi BELUM ada.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md (teks VO saja)",
+        "project/src/lib/fig.tsx",
+        "project/src/lib/hud.tsx",
+        "project/src/lib/set.tsx",
+        "project/src/Root.tsx",
+        "project/src/brand/AudiraOutro.tsx",
+        "project/src/brand/AudiraSignature.tsx"
+      ],
+      "next": "Sesi B lanjut, mulai tahap 5:\n1. Tahap 5 (scaffold):\n   - Tulis `src/episodes/evolusi/map.ts` berisi path SVG garis pantai (Afrika/Maroko, Eropa, Siberia/Altai, Indonesia/Flores, Luzon).\n   - Tulis `src/episodes/evolusi/EvolusiFilm.tsx` dari nol. EP29 cuma punya `src/Film.tsx` + `Cover.tsx` (boleh dicontek polanya: grep import/Sequence/useTimeline).\n   - Daftarkan EvolusiPreview & EvolusiFinal di `src/Root.tsx` pakai `PRESETS` dari `./core/film/frame.ts`.\n   - Jalankan `npm run typecheck`.\n2. Tahap 6 (VO):\n   - `audira_generate_voiceover`, voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, speed 1. Teksnya 8 paragraf dari `docs/SCRIPT.md` (baris 10,16,22,28,34,40,46,52); tulis \"Audira\", bukan AUDIRA.\n   - Output ke `audio/vo.wav` + `vo-words.json`, salin ke `project/public/audio`, lalu `npm run vo`. Kunci waktu 8 bab.\n3. Tahap 7 (adegan):\n   - 8 adegan sesuai `STORYBOARD.md`, tiap bab beda set.\n   - Callout kinetik: 315.000 TAHUN, 106 CM / ±1 m, 100.000–60.000 TAHUN, 1–4%, 4–6%, ±40.000 TAHUN.\n   - BrandPlate text \"AUDIRA · SAINS\" + outro dari `src/brand/`. Lalu `npm run sfx`.\n4. Tahap 8 (draf):\n   - `npm run draft -- EvolusiPreview`, lalu subagent juri buta (`qa/jury.md`), `record_score` judge \"jury\".\n   - LOLOS ≥3.8 tanpa aspek <3; near-pass ≥3.5 maksimal 2 putaran.\n5. Akhir B: handover newSession:true → sesi C.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T01:38:13.666Z",
+      "doing": "Sesi B s5: generate VO Cartesia + scaffold tahap 5",
+      "files": [
+        "audio/vo.wav",
+        "audio/vo-words.json",
+        "project/src/episodes/evolusi/EvolusiFilm.tsx",
+        "project/src/episodes/evolusi/map.ts"
+      ],
+      "next": "npm run vo, tulis EvolusiFilm.tsx 8 adegan, Root, draft",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T01:42:53.864Z",
+      "doing": "Sesi B s5: VO DIKUNCI 95.44s (audio/vo.wav + vo-words.json, salinan di project/public/audio + vo.timing.json). Bab (detik VO): c00 0-8.0 | c01 8.0-17.2 (315 @11.16) | c02 17.2-26.1 | c03 26.1-35.6 | c04 35.6-52.4 (meter @42.9, 100rb @45.2, 60rb @46.2, Luzon @48.2) | c05 52.4-62.6 | c06 62.6-76.1 (1-4% @65.25, Papua 4-6% @68.3-70.1) | c07 76.1-92.8 (40rb @77.8, bercermin @87.8, jejak @90.4) | CTA Ikuti Audira @92.96. Subagent menulis src/episodes/evolusi/{map.ts,EvolusiFilm.tsx} pola EP29 Film.tsx (OFF 0.3, Shot/Karaoke/AudiraOutro code SAINS).",
+      "files": [
+        "audio/vo.wav",
+        "project/public/audio/vo-words.json",
+        "project/src/episodes/evolusi/EvolusiFilm.tsx",
+        "project/src/episodes/evolusi/map.ts",
+        "project/src/Root.tsx"
+      ],
+      "next": "Cek typecheck, npm run sfx, npm run draft -- EvolusiPreview, juri buta subagent qa/jury.md, record_score CHRONICLE sains-anak-EP27, lalu handover newSession:true sesi C",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T06:07:40.326Z",
+      "doing": "Sesi B selesai: Remotion 2D style CHRONICLE. VO terkunci 95.44 dtk (audio/vo.wav, project/public/audio/vo.wav + vo-words.json + vo.timing.json). Film: project/src/episodes/evolusi/EvolusiFilm.tsx (13 shot, 8 bab, EVOLUSI_SECONDS 98.4, OFF 0.3, outro SAINS) + map.ts; komposisi EvolusiPreview (540x960@30) dan EvolusiFinal (1080x1920@60) di src/Root.tsx. SFX: project/public/audio/sfx.wav 98.4 dtk, 28 cue, -28.5 LUFS, TP -8.3 dBFS. Juri buta 2 putaran: 3.33 lalu 3.67 (lighting 4, material 3, depth 4, composition 3, motion 4, readability 4); near-pass ditolak karena material/composition tidak naik. recommend_fallback_style mengembalikan exhausted: \"Boleh finalkan draf terbaik (style-exhaustion override)\", jadi draf putaran 2 dipakai. Contact sheet: draft/DRAFT_SHEET.jpg, look.json + camera.json (5) di draft/. Kelemahan sisa (boleh dipoles kecil sebelum final bila murah): chip menutup figur kecil c04, peta c05 terpotong kanan, branding ganda chip+watermark. G18c belum diukur (VO -? vs SFX -28.5 LUFS; cek saat render final).",
+      "files": [
+        "STATUS.json",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/DRAFT_REPORT.json",
+        "draft/look.json",
+        "project/src/episodes/evolusi/EvolusiFilm.tsx",
+        "project/public/audio/vo.wav",
+        "project/public/audio/sfx.wav",
+        "project/scripts/render-final.mjs",
+        "docs/SCRIPT.md",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi C tahap 9: tampilkan contact sheet draft/DRAFT_SHEET.jpg, skor juri 3.67 (style-exhaustion override, bukan LOLOS penuh), durasi 98.4 dtk, cek G18c, lalu tunggu acc pengguna. Setelah acc: update stage final approved true, npm run render:final -- EvolusiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav (cek nama flag di package.json/scripts/render-final.mjs), QA -14 LUFS / TP < -1 dBFS. Tahap 10: caption 6 platform, slot upload JANGAN Jum 11 Des 2026 19:00 WIB (dipakai EP25), validator, 3 scheduled task review. Commit hanya file EP27.",
+      "snapshot": {
+        "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "CHRONICLE",
+        "memoryEpisode": "sains-anak-EP27",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
     }
   ],
-  "session": 2,
+  "session": 6,
   "sessionLog": [
     {
       "no": 2,
@@ -159,27 +373,68 @@
       "phase": "A",
       "phaseNo": 2,
       "at": "2026-12-02T01:23:06.186Z"
+    },
+    {
+      "no": 3,
+      "title": "EP27 Evolusi Manusia · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-12-02T01:28:44.915Z"
+    },
+    {
+      "no": 4,
+      "title": "EP27 Evolusi Manusia · B2 (s4)",
+      "phase": "B",
+      "phaseNo": 2,
+      "at": "2026-12-02T01:32:52.340Z"
+    },
+    {
+      "no": 5,
+      "title": "EP27 Evolusi Manusia · B3 (s5)",
+      "phase": "B",
+      "phaseNo": 3,
+      "at": "2026-12-02T01:36:32.658Z"
+    },
+    {
+      "no": 6,
+      "title": "EP27 Evolusi Manusia · C1 (s6)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-12-02T06:07:40.326Z"
     }
   ],
   "handover": {
-    "at": "2026-12-02T01:23:06.186Z",
-    "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
-    "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+    "at": "2026-12-02T06:07:40.326Z",
+    "doing": "Sesi B selesai: Remotion 2D style CHRONICLE. VO terkunci 95.44 dtk (audio/vo.wav, project/public/audio/vo.wav + vo-words.json + vo.timing.json). Film: project/src/episodes/evolusi/EvolusiFilm.tsx (13 shot, 8 bab, EVOLUSI_SECONDS 98.4, OFF 0.3, outro SAINS) + map.ts; komposisi EvolusiPreview (540x960@30) dan EvolusiFinal (1080x1920@60) di src/Root.tsx. SFX: project/public/audio/sfx.wav 98.4 dtk, 28 cue, -28.5 LUFS, TP -8.3 dBFS. Juri buta 2 putaran: 3.33 lalu 3.67 (lighting 4, material 3, depth 4, composition 3, motion 4, readability 4); near-pass ditolak karena material/composition tidak naik. recommend_fallback_style mengembalikan exhausted: \"Boleh finalkan draf terbaik (style-exhaustion override)\", jadi draf putaran 2 dipakai. Contact sheet: draft/DRAFT_SHEET.jpg, look.json + camera.json (5) di draft/. Kelemahan sisa (boleh dipoles kecil sebelum final bila murah): chip menutup figur kecil c04, peta c05 terpotong kanan, branding ganda chip+watermark. G18c belum diukur (VO -? vs SFX -28.5 LUFS; cek saat render final).",
+    "files": [
+      "STATUS.json",
+      "draft/DRAFT_SHEET.jpg",
+      "draft/DRAFT_REPORT.json",
+      "draft/look.json",
+      "project/src/episodes/evolusi/EvolusiFilm.tsx",
+      "project/public/audio/vo.wav",
+      "project/public/audio/sfx.wav",
+      "project/scripts/render-final.mjs",
+      "docs/SCRIPT.md",
+      "research/SOURCE_REGISTER.md"
+    ],
+    "next": "Sesi C tahap 9: tampilkan contact sheet draft/DRAFT_SHEET.jpg, skor juri 3.67 (style-exhaustion override, bukan LOLOS penuh), durasi 98.4 dtk, cek G18c, lalu tunggu acc pengguna. Setelah acc: update stage final approved true, npm run render:final -- EvolusiFinal --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav (cek nama flag di package.json/scripts/render-final.mjs), QA -14 LUFS / TP < -1 dBFS. Tahap 10: caption 6 platform, slot upload JANGAN Jum 11 Des 2026 19:00 WIB (dipakai EP25), validator, 3 scheduled task review. Commit hanya file EP27.",
     "snapshot": {
       "episode": "EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI",
       "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": null,
+      "style": "CHRONICLE",
       "memoryEpisode": "sains-anak-EP27",
-      "currentStage": "style",
+      "currentStage": "final",
       "gates": {
         "final": {
           "approved": false,
           "status": "pending"
         }
       },
-      "voPath": null,
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP27_EVOLUSI_MANUSIA_NENEK_MOYANGMU_PERNAH_HI/audio/vo.wav",
       "draftScores": [],
-      "finals": []
+      "finals": [],
+      "draftRounds": 0
     }
   }
 }
