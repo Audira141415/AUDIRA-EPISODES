@@ -3,9 +3,9 @@
   "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:53.671Z",
-  "updatedAt": "2026-12-02T01:28:16.013Z",
-  "currentStage": "setup",
-  "sessionPhase": "A",
+  "updatedAt": "2026-12-02T10:58:44.264Z",
+  "currentStage": "final",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -66,29 +66,77 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:33:16.093Z",
+          "text": "sync: proyek render sudah disiapkan"
+        },
+        {
+          "at": "2026-12-02T01:34:30.468Z",
+          "text": "project/ dari starter (kit nanoforge di src/kits), node_modules junction ke AUDIRA-SKILL-MOTION, channel SAINS, template news dibuang; check-env Ready, smoke OK."
+        }
+      ],
+      "doneAt": "2026-12-02T01:34:30.468Z",
+      "startedAt": "2026-11-22T16:43:35.757Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:36:55.738Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-12-02T01:37:43.197Z",
+          "text": "VO dikunci 92.8 s (Cartesia, speed 1), -16.3 LUFS (raw di audio/vo_raw.wav). Cek STT faster-whisper: krisper->CRISPR, Kas sembilan->Casembilan, D N A/R N A benar, Audira benar 2x. Peringatan tempo-drift pada 'Namanya krisper.' (kalimat pendek) dan 'Karena itu banyak negara melarangnya.' — terdengar wajar, diterima."
+        }
+      ],
+      "doneAt": "2026-12-02T01:37:43.197Z",
+      "startedAt": "2026-12-02T01:34:42.713Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:36:55.738Z",
+          "text": "sync: adegan/still sudah ada"
+        },
+        {
+          "at": "2026-12-02T05:40:12.788Z",
+          "text": "src/scenes/ep28/Film.tsx 8 adegan c00–c07 + outro 3s; EP28Preview/EP28Final/EP28Cover; SHOTLIST.md; sfx.wav -28.5 LUFS; G18c 14.2 LU; cover A (hook) dipilih"
+        }
+      ],
+      "doneAt": "2026-12-02T05:40:12.788Z",
+      "startedAt": "2026-12-02T01:33:53.619Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T05:58:22.424Z",
+          "text": "sync: draft/contact-sheet.jpg (sheet.sh); look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f0058.png crushLo 2.2% > 2%. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-12-02T09:38:46.545Z",
+          "text": "sync: draft/contact-sheet.jpg (sheet.sh); look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f0058.png crushLo 2.2% > 2%. Perbaiki sebelum render final."
+        },
+        {
+          "at": "2026-12-02T10:58:44.264Z",
+          "text": "SCALEFORGE r2 juri buta 3.83 LOLOS (L4 M4 D4 C3 Mo4 R4). Sheet draft/DRAFT_SHEET.jpg. G18c 14.2 LU PASS."
+        }
+      ],
+      "doneAt": "2026-12-02T10:58:44.264Z",
+      "startedAt": "2026-12-02T05:57:33.983Z"
     },
     {
       "id": "final",
@@ -117,16 +165,22 @@
   "data": {
     "memoryEpisode": "sains-anak-EP28",
     "shortTitle": "CRISPR",
-    "style": "NANOFORGE",
+    "style": "SCALEFORGE",
     "engine": "remotion",
     "wordCount": 198,
     "estimatedDuration": {
       "wordCount": 198,
       "minSec": 85,
       "maxSec": 99
-    }
+    },
+    "voDuration": 92.8,
+    "failedStyles": [
+      "NANOFORGE"
+    ],
+    "styleSwitchNote": "NANOFORGE gagal juri 2 putaran (3.17, 3.33) -> G21 ganti SCALEFORGE, ulang tahap 4 docs, VO/SFX tetap",
+    "juryBest": 3.83
   },
-  "syncedAt": "2026-11-25T09:34:11.477Z",
+  "syncedAt": "2026-12-02T09:38:46.545Z",
   "handoverLog": [
     {
       "at": "2026-12-02T01:23:06.466Z",
@@ -148,9 +202,66 @@
         "draftScores": [],
         "finals": []
       }
+    },
+    {
+      "at": "2026-12-02T01:28:55.178Z",
+      "doing": "Sesi A selesai (commit 42d587f5): style NANOFORGE, engine Remotion+R3F hybrid (molekul DNA/Cas9/bakteri/fag/sel darah = mesh prosedural PBR frosted/transmission karena katalog GLB tak punya molekul; GLB nyata untuk lab: senior-scientist-631736 siluet, research-microscope-77ce04, sample-tube-rack-3a32bd, doctor-d49de0 opsional). Naskah final 198 kata 8 chapter (c00 hook..c07 payoff), estimasi 85–99 dtk. Teks TTS di docs/script-lines.json (s1–s8, field spoken: Audira, krisper, Kas sembilan, D N A, R N A — cek lafal Cartesia, kembalikan ke ejaan asli bila meleset). Storyboard 8 beat + outro dengan chip HUD 2007/2012·Cas9/20 huruf/2020·Nobel/Des 2023·Casgevy/2018·bayi kembar. Lapisan HUD gaya editor dokumen (cari/potong/tempel). Wajib dari memori NANOFORGE: material non-glossy, kartu HUD pelat gelap solid di luar glow, adegan tidak terlalu gelap, payoff tidak padat. Tokoh nyata (Charpentier, Doudna, He Jiankui) hanya siluet/teks. Cover topik belum dirender: buat di sesi B dari frame hook (2 variasi) -> style/cover-topic.png + cover.json.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/script-lines.json",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold project/ + kit NANOFORGE), lalu VO Cartesia dari docs/script-lines.json (tahap 6), animasi 8 adegan + SFX (7), npm run draft + juri buta (8).",
+      "snapshot": {
+        "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NANOFORGE",
+        "memoryEpisode": "sains-anak-EP28",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-12-02T01:31:27.309Z",
+      "doing": "Sesi B (s3): tahap 5–7 didelegasikan ke subagent produksi (scaffold project/ dari F:/AUDIRA-SKILL-MOTION starter + kit NANOFORGE, VO Cartesia dari docs/script-lines.json spoken, 8 adegan c00–c07 + outro, SFX, cover topik, npm run draft)",
+      "files": [
+        "project/",
+        "audio/vo.wav",
+        "audio/vo-words.json",
+        "style/cover-topic.png",
+        "style/cover.json",
+        "draft/contact-sheet.jpg"
+      ],
+      "next": "Setelah draft: juri buta (subagent terpisah, qa/jury.md) → record_score judge jury; LOLOS ≥3.8 atau near-pass ≥3.5 setelah 2 putaran → handover newSession ke Sesi C",
+      "snapshot": {
+        "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "NANOFORGE",
+        "memoryEpisode": "sains-anak-EP28",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
     }
   ],
-  "session": 2,
+  "session": 3,
   "sessionLog": [
     {
       "no": 2,
@@ -158,18 +269,33 @@
       "phase": "A",
       "phaseNo": 2,
       "at": "2026-12-02T01:23:06.465Z"
+    },
+    {
+      "no": 3,
+      "title": "EP28 CRISPR · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-12-02T01:28:55.178Z"
     }
   ],
   "handover": {
-    "at": "2026-12-02T01:23:06.466Z",
-    "doing": "Belum ada sesi produksi; episode disiapkan dari bank topik (tahap tercatat: style).",
-    "next": "Sesi A: pre-flight, baca aturan, riset bersumber, style + engine + cover, naskah + storyboard + manifest (tahap 0–4).",
+    "at": "2026-12-02T01:31:27.309Z",
+    "doing": "Sesi B (s3): tahap 5–7 didelegasikan ke subagent produksi (scaffold project/ dari F:/AUDIRA-SKILL-MOTION starter + kit NANOFORGE, VO Cartesia dari docs/script-lines.json spoken, 8 adegan c00–c07 + outro, SFX, cover topik, npm run draft)",
+    "files": [
+      "project/",
+      "audio/vo.wav",
+      "audio/vo-words.json",
+      "style/cover-topic.png",
+      "style/cover.json",
+      "draft/contact-sheet.jpg"
+    ],
+    "next": "Setelah draft: juri buta (subagent terpisah, qa/jury.md) → record_score judge jury; LOLOS ≥3.8 atau near-pass ≥3.5 setelah 2 putaran → handover newSession ke Sesi C",
     "snapshot": {
       "episode": "EP28_CARA_KERJA_CRISPR_MENGGUNTING_DAN_MENEMP",
       "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
-      "style": null,
+      "style": "NANOFORGE",
       "memoryEpisode": "sains-anak-EP28",
-      "currentStage": "style",
+      "currentStage": "setup",
       "gates": {
         "final": {
           "approved": false,
