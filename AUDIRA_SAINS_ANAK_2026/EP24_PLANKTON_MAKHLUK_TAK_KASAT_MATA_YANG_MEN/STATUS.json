@@ -3,9 +3,9 @@
   "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
   "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
   "createdAt": "2026-11-25T02:39:52.933Z",
-  "updatedAt": "2026-11-25T09:34:11.395Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-12-02T01:14:33.251Z",
+  "currentStage": "review",
+  "sessionPhase": "C",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,19 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T14:59:08.060Z",
+          "text": "sync: STYLE_DECISION.md ada"
+        },
+        {
+          "at": "2026-11-30T15:01:40.805Z",
+          "text": "GLASSCRAFT (Remotion+R3F) dipilih AI: diatom = kaca silika; PLUSHFORGE dilarang, TERRARIUM dipakai EP22. STORYBOARD + ASSET_MANIFEST ditulis."
+        }
+      ],
+      "doneAt": "2026-11-30T15:01:40.805Z",
+      "startedAt": "2026-11-30T14:53:47.374Z"
     },
     {
       "id": "script",
@@ -60,45 +71,97 @@
       "id": "setup",
       "name": "Scaffold folder + setup kit",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T15:09:31.721Z",
+          "text": "starter+glasscraft di project/, 14 GLB di public/models, node_modules junction ke EP05, polyfork junction, channel.json SAINS; check-env Ready, smoke OK"
+        }
+      ],
+      "doneAt": "2026-11-30T15:09:31.721Z"
     },
     {
       "id": "voice",
       "name": "VO Cartesia + analisis timing + timeline",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T15:10:11.320Z",
+          "text": "sync: VO sudah dibuat"
+        },
+        {
+          "at": "2026-11-30T15:10:50.021Z",
+          "text": "VO Cartesia 96.91s (196 kata, speed 1, di atas 92 dtk tapi < 100; tidak dipercepat). Normalisasi -16.3 LUFS -> project/public/audio/vo.wav. Cut snap: 7.33,15.02,30.18,41.40,54.08,69.95,85.13; outro 97.0-99.5, total 99.5s"
+        }
+      ],
+      "doneAt": "2026-11-30T15:10:50.021Z",
+      "startedAt": "2026-11-30T15:09:55.083Z"
     },
     {
       "id": "animation",
       "name": "Shotlist + animasi 3D + still per beat + sound design (npm run sfx)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T15:10:11.320Z",
+          "text": "sync: adegan/still sudah ada"
+        }
+      ],
+      "doneAt": "2026-11-30T15:07:11.061Z",
+      "startedAt": "2026-11-30T15:07:11.061Z"
     },
     {
       "id": "draft",
       "name": "Draf: contact sheet frame kunci (+ klip 15–20 dtk bila perlu) + audit visual",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-11-30T22:29:02.073Z",
+          "text": "npm run draft -- PlanktonPreview berjalan; cover-topic.png dari frame 0.3s"
+        },
+        {
+          "at": "2026-12-01T01:06:40.636Z",
+          "text": "sync: look.json FAIL (perlu perbaikan sebelum final): draft/look.json FAIL (rule 12 §5): frame f0060.png clipHi 0.7 > 0. Perbaiki sebelum render final."
+        }
+      ],
+      "startedAt": "2026-11-30T22:29:02.073Z",
+      "doneAt": "2026-11-30T22:44:04.180Z"
     },
     {
       "id": "final",
       "name": "Gerbang render final (acc) → Final 1080×1920 @ 60 + QA audio/visual + outro AUDIRA",
       "gate": true,
-      "status": "pending",
-      "approved": false,
-      "approvedAt": null,
-      "notes": []
+      "status": "done",
+      "approved": true,
+      "approvedAt": "2026-12-02T00:41:07.829Z",
+      "notes": [
+        {
+          "at": "2026-12-02T00:41:07.829Z",
+          "text": "Acc pengguna 2026-12-02: \"Acc, render final\". Draf near-pass DITERIMA juri R2 3.67, G18c 16.2 LU."
+        },
+        {
+          "at": "2026-12-02T01:14:29.876Z",
+          "text": "FINAL_EP24_PLANKTON.mp4 99.50s 1080x1920@60, -13.6 LUFS TP -1.8, metadata + Ed25519 VALID + C2PA, channel @AudiraSains (SERIES.json fixed, re-render). Deliver GREEN, 1 YELLOW beralasan di NOTES.md."
+        }
+      ],
+      "startedAt": "2026-12-02T00:41:07.829Z",
+      "doneAt": "2026-12-02T01:14:29.876Z"
     },
     {
       "id": "delivery",
       "name": "Caption 6 platform + jadwal upload + label AI (validator ok) + NOTES.md + tampil di chat + jadwalkan review (3 scheduled task)",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-02T01:14:33.251Z",
+          "text": "SOCIAL_CAPTIONS.md 6 platform validator ok, jadwal Sab 12 Des 2026 19:00-20:40 WIB, label AI, NOTES.md terisi, 3 scheduled task review (ep24-plankton-review-24j/72j/7h: 13, 15, 19 Des 19:00 WIB)."
+        }
+      ],
+      "doneAt": "2026-12-02T01:14:33.251Z"
     },
     {
       "id": "review",
@@ -109,7 +172,401 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sains-anak-EP24"
+    "memoryEpisode": "sains-anak-EP24",
+    "style": "GLASSCRAFT",
+    "engine": "remotion",
+    "shortTitle": "Plankton",
+    "voDuration": 96.91,
+    "totalSeconds": 99.5,
+    "cuts": [
+      0,
+      7.33,
+      15.02,
+      30.18,
+      41.4,
+      54.08,
+      69.95,
+      85.13,
+      97
+    ]
   },
-  "syncedAt": "2026-11-25T09:34:11.395Z"
+  "syncedAt": "2026-12-01T01:06:40.636Z",
+  "handoverLog": [
+    {
+      "at": "2026-11-30T14:49:36.251Z",
+      "doing": "Orkestrasi 5 video SAINS_ANAK: episode dipilih, antrean _shared/QUEUE_5VIDEO.md",
+      "files": [
+        "_shared/QUEUE_5VIDEO.md"
+      ],
+      "next": "Sesi A: tahap 3 style unik (tulis di QUEUE_5VIDEO.md) + cover, lengkapi docs rule 12 (ASSET_MANIFEST), lalu sessionBoundary",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": null,
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "style",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:01:47.794Z",
+      "doing": "Sesi A selesai: style GLASSCRAFT (Remotion + R3F, dipilih AI tanpa acc), shortTitle Plankton, naskah 8 chapter ±196 kata (est. ±85 dtk), STYLE_DECISION + ART_DIRECTION + STORYBOARD (7 station spline galeri alas kaca bawah air teal) + ASSET_MANIFEST (12 GLB lingkungan terverifikasi + spesimen kaca prosedural) ditulis. Cover topik belum: render dari frame hook c00 di Sesi B.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md (teks VO saja)"
+      ],
+      "next": "Sesi B: mulai tahap setup (scaffold project + salin kit F:/AUDIRA-SKILL-MOTION/kits/glasscraft/src), lalu VO Cartesia (voice 04b567df-2923-4b0c-896b-4b7df0a07e1a, teks TTS tulis \"Audira\"), adegan c00–c07 + outro, SFX, cover-topic.png, npm run draft + juri buta (LOLOS ≥3.8 tanpa aspek <3; near-pass ≥3.5). Memory mustApply: Finish APPLE_STUDIO_CLEAN exposure 1 envIntensity 0.55 ao hdri studio; kaca transmisif nyata; backplate berwarna, bukan void hitam; crisp directional key.",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:03:26.284Z",
+      "doing": "Sesi B s3: tahap 5–8 didelegasikan ke subagen builder (scaffold Remotion starter + kit glasscraft ke project/, VO Cartesia, adegan c00–c07+outro, SFX, cover-topic.png, npm run draft). Orkestrator jalankan juri buta setelahnya.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/SCRIPT.md"
+      ],
+      "next": "Cek project/ dan audio/vo-words.json: bila VO ada, jangan generate ulang. Lanjut dari tahap yang belum done di STATUS. Setelah draft: juri buta record_score judge jury, lalu handover newSession true ke Sesi C.",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T15:09:34.010Z",
+      "doing": "Sesi B tahap 6: generate VO Cartesia (196 kata) ke audio/vo.wav + vo-words.json",
+      "command": "audira_generate_voiceover voice 04b567df lang id speed 1",
+      "files": [
+        "audio/vo.wav",
+        "audio/vo-words.json",
+        "docs/SCRIPT.md",
+        "docs/STORYBOARD.md"
+      ],
+      "next": "npm run vo, snap cut c00-c07, update STORYBOARD Time, lalu tahap 7 adegan src/episodes/plankton",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "voice",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T22:24:33.260Z",
+      "doing": "Sesi B tahap 7: PlanktonFilm.tsx ditulis (8 stasiun c00-c07 + outro, GLASSCRAFT), terdaftar PlanktonPreview/PlanktonFinal di Root.tsx. Uji still.",
+      "files": [
+        "project/src/episodes/plankton/PlanktonFilm.tsx",
+        "project/src/Root.tsx"
+      ],
+      "next": "still uji -> SHOTLIST.md + npm run sfx -> cover -> npm run draft -- PlanktonPreview",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T22:28:35.442Z",
+      "doing": "Tahap 7: PlanktonFilm.tsx selesai (8 station + outro, GLASSCRAFT), SHOTLIST.md ditulis, sfx.wav dibuat (34 suara, -28.5 LUFS). Berikutnya cover lalu draft.",
+      "command": "npm run cover -- PlanktonPreview --episode=.. --at=0.3s ; npm run draft -- PlanktonPreview",
+      "files": [
+        "project/src/episodes/plankton/PlanktonFilm.tsx",
+        "docs/SHOTLIST.md",
+        "project/public/audio/sfx.wav"
+      ],
+      "next": "cek draft/look.json PASS + camera.json, set draft in_progress, lapor ke orkestrator",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": []
+      }
+    },
+    {
+      "at": "2026-11-30T22:31:03.977Z",
+      "doing": "Sesi B tahap 5-8 selesai: draf PlanktonPreview, look tanpa aspek < 4, kamera motion 4/5, cover-topic.png, sfx.wav. Menunggu juri buta orkestrator.",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/look.json",
+        "draft/camera.json",
+        "draft/jury_input.json",
+        "style/cover-topic.png",
+        "docs/SHOTLIST.md"
+      ],
+      "next": "Juri buta (orkestrator) lalu Sesi C: gerbang acc + npm run render:final -- --comp=PlanktonFinal --out=../FINAL_EP24_PLANKTON.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T22:35:46.400Z",
+      "doing": "Poles putaran 2 (juri R1 3.0): frostedGlass GLB, hero tengah c01, krill/proch reframe, subtitle putih plate gelap, card window, fog+DOF, key/rim naik; draft ulang",
+      "command": "npm run draft -- PlanktonPreview",
+      "files": [
+        "project/src/episodes/plankton/PlanktonFilm.tsx",
+        "project/src/core/hud/Subtitle.tsx",
+        "project/src/core/polish/Polish.tsx"
+      ],
+      "next": "Cek draft/DRAFT_SHEET.jpg, lapor ke orkestrator untuk juri buta R2",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T22:43:43.944Z",
+      "doing": "Polish R3 GLASSCRAFT: Carrier hero P2, pedestal clearcoat rough 0.32 (P3 glow removed), ruler y2.25 above subtitle, FG glass bubbles c01-c02; draft re-run",
+      "command": "npm run draft -- PlanktonPreview --log=error --concurrency=2",
+      "files": [
+        "project/src/episodes/plankton/PlanktonFilm.tsx",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/r3/_sheet.jpg"
+      ],
+      "next": "Read draft/DRAFT_SHEET.jpg + look.json + camera.json, report to the orchestrator for blind jury R2",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-11-30T22:43:43.944Z",
+      "doing": "Polish R3 GLASSCRAFT: Carrier hero P2, pedestal clearcoat rough 0.32 (P3 glow removed), ruler y2.25 above subtitle, FG glass bubbles c01-c02; draft re-run",
+      "command": "npm run draft -- PlanktonPreview --log=error --concurrency=2",
+      "files": [
+        "project/src/episodes/plankton/PlanktonFilm.tsx",
+        "draft/DRAFT_SHEET.jpg",
+        "draft/r3/_sheet.jpg"
+      ],
+      "next": "Read draft/DRAFT_SHEET.jpg + look.json + camera.json, report to the orchestrator for blind jury R2",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "draft",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      },
+      "finishedAt": "2026-11-30T22:44:45.138Z"
+    },
+    {
+      "at": "2026-12-02T00:35:04.869Z",
+      "doing": "Sesi B (stage tercatat final, fase B) tanpa catatan handover; status file belum dicek.",
+      "next": "Cek isi episode (project/src, audio VO, draft/contact-sheet.jpg, skor juri); lengkapi tahap 5–8 yang kurang; juri buta record_score; LOLOS/near-pass -> gerbang acc tahap 9 -> final + delivery.",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    },
+    {
+      "at": "2026-12-02T00:38:15.452Z",
+      "doing": "Sesi C s4: verifikasi selesai. Juri buta R2 3.67 (l4 m4 d3 c3 mo4 r4) = near-pass DITERIMA (R1 3.0, composition 2->3). look.json ceilings tanpa <3, kamera 4/5. G18c VO -16.0 vs SFX ducked -32.2 = gap 16.2 LU OK. Menunggu acc pengguna tahap 9.",
+      "command": "npm run render:final -- --comp=PlanktonFinal --out=../FINAL_EP24_PLANKTON.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3",
+      "files": [
+        "draft/DRAFT_SHEET.jpg",
+        "draft/look.json",
+        "draft/camera.json"
+      ],
+      "next": "Setelah acc: update final approved true, lalu dari project/: npm run render:final -- --comp=PlanktonFinal --out=../FINAL_EP24_PLANKTON.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 ; lalu npm run deliver, caption 6 platform, NOTES, 3 scheduled review, commit EP24 saja.",
+      "snapshot": {
+        "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+        "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+        "style": "GLASSCRAFT",
+        "memoryEpisode": "sains-anak-EP24",
+        "currentStage": "final",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+        "draftScores": [],
+        "finals": [],
+        "draftRounds": 0
+      }
+    }
+  ],
+  "session": 4,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP24 Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi · A2 (s2)",
+      "phase": "A",
+      "phaseNo": 2,
+      "at": "2026-11-30T14:49:36.251Z"
+    },
+    {
+      "no": 3,
+      "title": "EP24 Plankton · B1 (s3)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-11-30T15:01:47.793Z"
+    },
+    {
+      "no": 4,
+      "title": "EP24 Plankton · C1 (s4)",
+      "phase": "C",
+      "phaseNo": 1,
+      "at": "2026-12-02T00:35:04.869Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-12-02T00:38:15.452Z",
+    "doing": "Sesi C s4: verifikasi selesai. Juri buta R2 3.67 (l4 m4 d3 c3 mo4 r4) = near-pass DITERIMA (R1 3.0, composition 2->3). look.json ceilings tanpa <3, kamera 4/5. G18c VO -16.0 vs SFX ducked -32.2 = gap 16.2 LU OK. Menunggu acc pengguna tahap 9.",
+    "command": "npm run render:final -- --comp=PlanktonFinal --out=../FINAL_EP24_PLANKTON.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3",
+    "files": [
+      "draft/DRAFT_SHEET.jpg",
+      "draft/look.json",
+      "draft/camera.json"
+    ],
+    "next": "Setelah acc: update final approved true, lalu dari project/: npm run render:final -- --comp=PlanktonFinal --out=../FINAL_EP24_PLANKTON.mp4 --vo=public/audio/vo.wav --sfx=public/audio/sfx.wav --jobs=3 ; lalu npm run deliver, caption 6 platform, NOTES, 3 scheduled review, commit EP24 saja.",
+    "snapshot": {
+      "episode": "EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN",
+      "topic": "Sains \"kenapa\" untuk umum & pelajar: fisika, biologi, kimia, bumi, astronomi",
+      "style": "GLASSCRAFT",
+      "memoryEpisode": "sains-anak-EP24",
+      "currentStage": "final",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": "F:/AUDIRA-EPISODES/AUDIRA_SAINS_ANAK_2026/EP24_PLANKTON_MAKHLUK_TAK_KASAT_MATA_YANG_MEN/audio/vo.wav",
+      "draftScores": [],
+      "finals": [],
+      "draftRounds": 0
+    }
+  }
 }
