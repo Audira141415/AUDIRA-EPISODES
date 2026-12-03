@@ -3,9 +3,9 @@
   "episode": "EP33_CARA_KERJA_FACE_ID_TEKNOLOGI_YANG_LEBIH",
   "topic": "Sejarah game yang viral dan jarang diketahui",
   "createdAt": "2026-11-25T02:53:46.741Z",
-  "updatedAt": "2026-11-25T09:34:26.658Z",
-  "currentStage": "style",
-  "sessionPhase": "A",
+  "updatedAt": "2026-12-03T08:31:03.570Z",
+  "currentStage": "setup",
+  "sessionPhase": "B",
   "stages": [
     {
       "id": "context",
@@ -39,8 +39,19 @@
       "id": "style",
       "name": "Style + engine 2D/3D (dipilih AI, tanpa acc) → cover topik",
       "gate": false,
-      "status": "pending",
-      "notes": []
+      "status": "done",
+      "notes": [
+        {
+          "at": "2026-12-03T08:27:42.062Z",
+          "text": "Style dikunci ULIK — permintaan pengguna 2026-12-03: uji ULIK untuk TECH"
+        },
+        {
+          "at": "2026-12-03T08:30:52.607Z",
+          "text": "ULIK (permintaan pengguna 2026-12-03: uji ULIK untuk TECH), Remotion + R3F"
+        }
+      ],
+      "startedAt": "2026-12-03T08:27:42.062Z",
+      "doneAt": "2026-12-03T08:30:52.607Z"
     },
     {
       "id": "script",
@@ -109,7 +120,82 @@
     }
   ],
   "data": {
-    "memoryEpisode": "sejarah-game-EP33"
+    "memoryEpisode": "sejarah-game-EP33",
+    "shortTitle": "Face ID",
+    "style": "ULIK",
+    "engine": "remotion"
   },
-  "syncedAt": "2026-11-25T09:34:26.658Z"
+  "syncedAt": "2026-11-25T09:34:26.658Z",
+  "handoverLog": [
+    {
+      "at": "2026-12-03T08:31:03.570Z",
+      "doing": "Sesi A selesai: style ULIK (permintaan pengguna 2026-12-03, uji ULIK untuk TECH, uji pertama style; style memory kosong), engine Remotion + R3F 3D. Naskah final project/script-lines.json s1–s8, 208 kata ucap (est. 85–90 dtk), notasi {tampil|ucap}, \"Audira\" di TTS. Storyboard 8 beat satu take tanpa potong, anchor S.at(): hook kamar gelap → 12 Sep 2017 → intip poni: 3 modul TrueDepth (30.000+ titik) → peta kedalaman di kepala manekin (lampu mati) → chip/neural engine 600 miliar op/dtk + Secure Enclave → cek perhatian + tolak topeng + 5× gagal → 3 gembok 1:1.000.000 / 1:50.000 / 1:10.000 → vonis kembar & <13 thn, kode sandi cadangan + outro. Set: kamar tidur malam, meja kayu, jendela hujan, lampu tidur, kepala manekin di rak. Larangan: wajah orang nyata, logo Apple, ponsel bermerek. Aset: smartphone-5f05e5, chest-padlock-7dc32e, iron-vault-safe-8b8f29; kepala/chip/modul prosedural. variasi.mjs tidak ada di paket (variasi dicatat manual di STYLE_DECISION). Lisensi KreatorLab: pribadi, jangan publikasikan kode kit.",
+      "files": [
+        "style/STYLE_DECISION.md",
+        "docs/STORYBOARD.md",
+        "docs/ASSET_MANIFEST.md",
+        "docs/ART_DIRECTION.md",
+        "docs/SCRIPT.md",
+        "project/script-lines.json",
+        "research/SOURCE_REGISTER.md"
+      ],
+      "next": "Sesi B: tahap 5 setup: node F:\\AUDIRA-SKILL-MOTION\\new-project.mjs <episode>/project --kit=ulik (baca F:\\AUDIRA-SKILL-MOTION\\references\\ulik.md + ulik-example.tsx + ulik-helm-example.tsx), lalu tahap 6 VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a dari project/script-lines.json, lalu animasi + SFX, draf contact sheet + juri buta (maks 2 putaran ULIK; gagal → G21 fallback, laporkan).",
+      "snapshot": {
+        "episode": "EP33_CARA_KERJA_FACE_ID_TEKNOLOGI_YANG_LEBIH",
+        "topic": "Sejarah game yang viral dan jarang diketahui",
+        "style": "ULIK",
+        "memoryEpisode": "sejarah-game-EP33",
+        "currentStage": "setup",
+        "gates": {
+          "final": {
+            "approved": false,
+            "status": "pending"
+          }
+        },
+        "voPath": null,
+        "draftScores": [],
+        "finals": []
+      }
+    }
+  ],
+  "session": 2,
+  "sessionLog": [
+    {
+      "no": 2,
+      "title": "EP33 Face ID · B1 (s2)",
+      "phase": "B",
+      "phaseNo": 1,
+      "at": "2026-12-03T08:31:03.569Z"
+    }
+  ],
+  "handover": {
+    "at": "2026-12-03T08:31:03.570Z",
+    "doing": "Sesi A selesai: style ULIK (permintaan pengguna 2026-12-03, uji ULIK untuk TECH, uji pertama style; style memory kosong), engine Remotion + R3F 3D. Naskah final project/script-lines.json s1–s8, 208 kata ucap (est. 85–90 dtk), notasi {tampil|ucap}, \"Audira\" di TTS. Storyboard 8 beat satu take tanpa potong, anchor S.at(): hook kamar gelap → 12 Sep 2017 → intip poni: 3 modul TrueDepth (30.000+ titik) → peta kedalaman di kepala manekin (lampu mati) → chip/neural engine 600 miliar op/dtk + Secure Enclave → cek perhatian + tolak topeng + 5× gagal → 3 gembok 1:1.000.000 / 1:50.000 / 1:10.000 → vonis kembar & <13 thn, kode sandi cadangan + outro. Set: kamar tidur malam, meja kayu, jendela hujan, lampu tidur, kepala manekin di rak. Larangan: wajah orang nyata, logo Apple, ponsel bermerek. Aset: smartphone-5f05e5, chest-padlock-7dc32e, iron-vault-safe-8b8f29; kepala/chip/modul prosedural. variasi.mjs tidak ada di paket (variasi dicatat manual di STYLE_DECISION). Lisensi KreatorLab: pribadi, jangan publikasikan kode kit.",
+    "files": [
+      "style/STYLE_DECISION.md",
+      "docs/STORYBOARD.md",
+      "docs/ASSET_MANIFEST.md",
+      "docs/ART_DIRECTION.md",
+      "docs/SCRIPT.md",
+      "project/script-lines.json",
+      "research/SOURCE_REGISTER.md"
+    ],
+    "next": "Sesi B: tahap 5 setup: node F:\\AUDIRA-SKILL-MOTION\\new-project.mjs <episode>/project --kit=ulik (baca F:\\AUDIRA-SKILL-MOTION\\references\\ulik.md + ulik-example.tsx + ulik-helm-example.tsx), lalu tahap 6 VO Cartesia voice 04b567df-2923-4b0c-896b-4b7df0a07e1a dari project/script-lines.json, lalu animasi + SFX, draf contact sheet + juri buta (maks 2 putaran ULIK; gagal → G21 fallback, laporkan).",
+    "snapshot": {
+      "episode": "EP33_CARA_KERJA_FACE_ID_TEKNOLOGI_YANG_LEBIH",
+      "topic": "Sejarah game yang viral dan jarang diketahui",
+      "style": "ULIK",
+      "memoryEpisode": "sejarah-game-EP33",
+      "currentStage": "setup",
+      "gates": {
+        "final": {
+          "approved": false,
+          "status": "pending"
+        }
+      },
+      "voPath": null,
+      "draftScores": [],
+      "finals": []
+    }
+  }
 }
