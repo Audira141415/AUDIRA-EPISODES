@@ -39,3 +39,6 @@ Channel ini belum punya data penonton sains (penonton lama dari musik reggae, ti
 
 Label AI: "Konten yang diubah atau sintetis" = Ya. Audience: "Tidak, ini tidak dibuat untuk anak-anak" (keputusan pengguna 2026-11-26). Jadwal disetujui pengguna 2026-11-26.
 Upload berikutnya (episode baru yang final): lanjut dari Rab 2 Des 2026 13.00.
+
+## Batch 2 (2026-12-03): #11–#26 terjadwal
+Slot Sen–Jum 13.00 & 19.00, Sab–Min 10.00 & 19.00 WIB. Dari Jum 4 Des 13.00 sampai Jum 11 Des 19.00 (EP11, EP13–EP18, EP20–EP28). Detail per nomor ada di HANDOFF.md. Slot berikutnya: Sab 12 Des 10.00.
