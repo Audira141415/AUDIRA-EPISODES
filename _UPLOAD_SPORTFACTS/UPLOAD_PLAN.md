@@ -69,3 +69,30 @@ Sumber: `AUDIRA_SHORT_BARU_2026_11_23/EPxx_*/FINAL_VIDEO.mp4` (hardlink). Metada
 | 19 | 19_SF_EP28_DEREK_REDMOND.mp4 | Derek Redmond 1992 | Min 6 Des 2026 09.00 |
 | 20 | 20_SF_EP29_RUDY_HARTONO.mp4 | Rudy Hartono | Min 6 Des 2026 19.00 |
 | 21 | 21_SF_EP30_MIRACLE_ON_ICE.mp4 | Miracle on Ice 1980 | Sen 7 Des 2026 12.00 |
+
+## Tambahan 3 (2026-12-03): Sepak Bola EP46–EP63
+
+Sumber: final `AUDIRA_SEJARAH_SEPAK_BOLA_2026/EP46–EP63` (hardlink `22_SB_EP46.mp4`…`39_SB_EP63.mp4`). Metadata: `meta3.json` (dari SOCIAL_CAPTIONS.md bagian YouTube). Semua terjadwal 2026-12-03.
+
+| # | File | Judul | Tayang (WIB) |
+|---|---|---|---|
+| 22 | 22_SB_EP46.mp4 | Messi Dulu Divonis Kurang Hormon, Kini Punya 8 Ballon d'Or | Sen 7 Des 2026 19.00 |
+| 23 | 23_SB_EP47.mp4 | 5 Tragedi Paling Kelam Sepak Bola, dari Lima 1964 sampai Kanjuruhan | Sel 8 Des 2026 12.00 |
+| 24 | 24_SB_EP48.mp4 | Kevin Sanjaya Tak Terkalahkan? Ternyata Itu Mitos | Sel 8 Des 2026 19.00 |
+| 25 | 25_SB_EP49.mp4 | Statistik Mbappé yang Bikin Para Legenda Terdiam | Rab 9 Des 2026 12.00 |
+| 26 | 26_SB_EP50.mp4 | Juara Kelas Berat Termuda, Lalu Semuanya Runtuh: Fakta Brutal Mike Tyson | Rab 9 Des 2026 19.00 |
+| 27 | 27_SB_EP51.mp4 | Rekor Michael Jordan yang Belum Disamai Siapa Pun: 6 Final, 0 Kalah | Kam 10 Des 2026 12.00 |
+| 28 | 28_SB_EP52.mp4 | Medali Olimpiade Indonesia yang Tertahan 10 Tahun (Bukan Dicuri) | Kam 10 Des 2026 19.00 |
+| 29 | 29_SB_EP53.mp4 | Statistik Hendra Setiawan yang Bikin Legenda Dunia Angkat Topi | Jum 11 Des 2026 12.00 |
+| 30 | 30_SB_EP54.mp4 | Prancis Cetak 3 Gol di Final Piala Dunia 2022 tapi Kalah | Jum 11 Des 2026 19.00 |
+| 31 | 31_SB_EP55.mp4 | Rekor Michael Schumacher yang Bertahan 14 Tahun, Siapa yang Menyamainya? | Sab 12 Des 2026 09.00 |
+| 32 | 32_SB_EP56.mp4 | Juara Olimpiade yang Menang tapi Tidak Diakui Negaranya | Sab 12 Des 2026 19.00 |
+| 33 | 33_SB_EP57.mp4 | Kenapa Djokovic Dianggap GOAT Tenis tapi Dibenci Separuh Dunia | Min 13 Des 2026 09.00 |
+| 34 | 34_SB_EP58.mp4 | Fakta Statistik NBA yang Membuat Fans LeBron James Terdiam | Min 13 Des 2026 19.00 |
+| 35 | 35_SB_EP59.mp4 | Ayah Ini Menerobos Keamanan Olimpiade Demi Anaknya / Derek Redmond Barcelona 1992 | Sen 14 Des 2026 12.00 |
+| 36 | 36_SB_EP60.mp4 | Rekor Badminton Indonesia yang Jarang Dibahas: 7x Beruntun All England | Sen 14 Des 2026 19.00 |
+| 37 | 37_SB_EP61.mp4 | Iklan Sepatu Ronaldinho Ini Palsu, Tapi Triknya Asli / Kisah Ronaldinho | Sel 15 Des 2026 12.00 |
+| 38 | 38_SB_EP62.mp4 | Fakta Tersembunyi Conor McGregor: Dari Tukang Ledeng ke Juara UFC | Sel 15 Des 2026 19.00 |
+| 39 | 39_SB_EP63.mp4 | Kenapa Timnas Indonesia Tidak Pernah Lolos Piala Dunia? / Sejarah Garuda | Rab 16 Des 2026 12.00 |
+
+Catatan: #35 (EP59 Derek Redmond, ayah menerobos keamanan) bertopik sama dengan #19 (EP28, tayang 6 Des). Pengguna setuju tetap diupload.
