@@ -1,93 +1,73 @@
 # SCRIPT — `<TOPIK>` (`EP<NN>`)
 
-> ✅ Gerbang tahap 4: acc naskah SEBELUM VO. Standar EP01 Makkah.
-> - **Short (9:16):** 190–210 kata, 6 tahap (Hook/Context/Main/Explanation/Payoff/Outro), 80–90 dtk @135–150 WPM.
-> - **Long-form (16:9 + 2 short):** ≥ 1000 kata, ≥ 6 chapter, estimasi durasi per chapter, short turunan di akhir.
-> - Hook tajam 0–3s, bukan klise AI ("Tahukah Anda", "Pernahkah Anda membayangkan").
-> - VO sebut "AUDIRA" di hook atau outro. Markup `{display|spoken}` untuk angka/satuan/simbol/kata asing.
+> Tahap 4 (tanpa menunggu acc pengguna; satu-satunya acc di Tahap 9). Standar EP01 Makkah + Formula Retensi 6 Babak:
+> - **Short 9:16 (satu-satunya format, Rule 09):** **190–350 kata terucap** pada tempo natural **±130 WPM** (Cartesia speed 1.0; 200 kata ≈ 92 dtk, 300 kata ≈ 138 dtk; sweet spot proses/kisah 150–170 dtk), **VO ≤ 170 dtk** (film ≤ 180 dtk). Dilarang percepat VO; kepanjangan = pangkas naskah.
+> - **Struktur 6 Babak:** `Hook (0–3s)` → `Jawaban Pertama (3–15s, DILARANG blok Konteks/Latar)` → `Pengembangan (15–45s)` → `Penjelasan` → `Payoff` → `Outro (loop ke hook + {AUDIRA|Audira})`.
+> - Hook tajam 0–3s, bukan klise AI ("Tahukah Anda", "Pernahkah Anda membayangkan", "Mari kita simak").
+> - Markup `{display|spoken}` untuk angka, satuan, simbol, kata asing, dan `{AUDIRA|Audira}`.
 > - Fakta HANYA dari `research/SOURCE_REGISTER.md` (level HIGH/MED). Jangan mengarang angka.
 
-Format: `<format video>`. Narator: Cartesia Galang (`04b567df`), `lang: id`. Style: `<STYLE>`.
+Format: `Short 9:16 (1080x1920 @ 60fps)`. Narator: Cartesia Galang (`04b567df-2923-4b0c-896b-4b7df0a07e1a`), `lang: id`, speed `1.0`. Style: `<STYLE>`.
 
-**Estimasi durasi:** `<N> kata ≈ <N>–<N> dtk` @135–150 WPM.
+**Estimasi durasi:** `<N> kata ≈ <N>–<N> dtk` @ ±130 WPM (120–140 WPM).
 
-## c00_hook — Hook
+## s1_hook — Hook (0–3 dtk)
 
-- Kata: **N** · estimasi **N dtk** · mulai ±0:00
-- Visual: <deskripsi visual yang bisa dibaca tanpa suara>
+- Kata: **N** · estimasi **N dtk** · mulai 0:00
+- Visual: <subjek nyata di tengah frame 0 + pertanyaan hook besar ≥ 8% tinggi layar>
 
-> <kalimat pembuka yang menangkap atensi instan — bukan "Tahukah Anda">
+> <kalimat pembuka yang mencengkeram — bukan klise AI>
 
-## c01_intro — Intro
+## s2_jawaban_pertama — Jawaban Pertama (3–15 dtk, DILARANG blok Konteks)
 
-- Kata: **N** · estimasi **N dtk** · mulai ±0:NN
-- Visual: <deskripsi visual>
+- Kata: **N** · estimasi **N dtk** · mulai ±0:03
+- Visual: <minimal 2 perubahan visual; langsung tunjukkan fakta/mekanisme paling mengejutkan>
 
-> <konteks singkat + "Di Audira, ...">
+> <jawaban cepat atas hook + pemicu penasaran berikutnya — tanpa latar sejarah/definisi panjang>
 
-## c02 — <Judul Bab 1>
+## s3_pengembangan_1 — Pengembangan 1
 
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual detail per aksi>
+- Kata: **N** · estimasi **N dtk** · mulai ±0:15
+- Visual: <aksi visual konkret + callout angka/data kinetik>
 
-> <teks narasi — setiap angka/nama asing dalam markup {display|spoken}>
+> <teks narasi — angka/nama asing pakai markup {display|spoken}>
 
-## c03 — <Judul Bab 2>
+## s4_pengembangan_2 — Pengembangan 2
 
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual>
-
-> <teks narasi>
-
-## c04 — <Judul Bab 3>
-
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual>
+- Kata: **N** · estimasi **N dtk** · mulai ±0:30
+- Visual: <pergantian subjek/babak baru, pemicu penasaran tiap 4–5 dtk>
 
 > <teks narasi>
 
-## c05 — <Judul Bab 4>
+## s5_pengembangan_3 — Pengembangan 3
 
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual>
-
-> <teks narasi>
-
-## c06 — <Judul Bab 5>
-
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual>
+- Kata: **N** · estimasi **N dtk** · mulai ±0:45
+- Visual: <eskalasi / kontras / konflik / mekanisme inti>
 
 > <teks narasi>
 
-## c07_payoff — Payoff dan Penutup
+## s6_penjelasan — Penjelasan (Kenapa / Mekanisme)
 
-- Kata: **N** · estimasi **N dtk** · mulai ±N:NN
-- Visual: <deskripsi visual>
+- Kata: **N** · estimasi **N dtk** · mulai ±1:00
+- Visual: <bedah sebab-akibat atau mekanisme kunci>
 
-> <rangkuman visual + CTA + "... bersama {AUDIRA|Audira}.">
+> <teks narasi>
+
+## s7_payoff — Visual Payoff
+
+- Kata: **N** · estimasi **N dtk** · mulai ±1:15
+- Visual: <klimaks visual + satu angka/dampak puncak paling berkesan>
+
+> <teks narasi>
+
+## s8_outro — Outro Loop + Branding
+
+- Kata: **N** · estimasi **N dtk** · mulai ±1:25
+- Visual: <hero shot penutup menyambung ke hook + outro card AUDIRA 2–3 dtk terakhir>
+
+> <kalimat yang menyambung balik ke hook supaya di-loop>. Ini {AUDIRA|Audira}.
 
 ## Total
 
-- **N kata**, estimasi **N dtk ≈ N menit** pada 140 WPM (N–N menit pada 150–135 WPM).
-- N blok: hook, intro, N chapter, payoff + CTA.
-- End screen 20 dtk terakhir menimpa CTA + outro card AUDIRA.
-
-## Short turunan (9:16, dirender ulang, bukan crop)
-
-### short01 — <Judul Short 1>
-
-- Memakai ulang: `<chapter>`, dari kalimat "<...>" sampai akhir.
-- Hook baru (0–3 dtk): "<hook pendek yang bisa berdiri sendiri>"
-- Penutup: "<CTA ke video panjang + {AUDIRA|Audira}>"
-- Kata: N · estimasi **N dtk** (rentang 45–90 dtk terpenuhi).
-
-### short02 — <Judul Short 2>
-
-- Memakai ulang: `<chapter>`, dari kalimat "<...>" sampai akhir.
-- Hook baru (0–3 dtk): "<hook pendek>"
-- Penutup: "<CTA ke video panjang + {AUDIRA|Audira}>"
-- Kata: N · estimasi **N dtk** (rentang 45–90 dtk terpenuhi).
-
----
-**Cek:** `npm run script:check -- docs/SCRIPT.md` (tandai `[SHORT 1]`/`[SHORT 2]` per chapter).
+- **N kata terucap**, estimasi **N–N dtk** pada ±130 WPM (Cartesia speed 1.0, batas VO ≤ 170 dtk).
+- 8 segmen (6 babak): Hook, Jawaban Pertama, Pengembangan (s3–s5), Penjelasan, Payoff, Outro loop.

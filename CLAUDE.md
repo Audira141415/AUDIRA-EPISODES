@@ -6,7 +6,7 @@ Master directive resmi di: [`F:\AUDIRA-ALL-SKILL\.agents\rules\00_audira_master_
 
 1. **Dual Engine (2D / 3D) — Bebas & Fleksibel**:
    - **2D Motion Graphic (Remotion 2D / HyperFrames)**: Sangat direkomendasikan untuk explainer, berita, infografis data, kutipan, dan edukasi konsep. Visual konkret (ilustrasi bertingkat BG/MG/FG, foto cutout, teks kinetik per kata, diagram, peta). Dilarang visual kosong atau statis.
-   - **3D Motion (Remotion + R3F)**: Objek utama **WAJIB model fisik nyata (.glb)** yang di-load dari katalog lokal `E:/ASET/ASSET-AUDIRA/downloads/glb/` (tersedia 3.288+ aset GLB siap pakai: building, vehicle, animal, character, terrain, props) via `<useGLTF />` atau `<AssetModel />`. **DILARANG KERAS** membuat partikel matematika titik (`Points`), garis acak (`LineSegments`), atau kubus melayang polos (`<boxGeometry>`) sebagai visual utama adegan!
+   - **3D Motion (Remotion + R3F)**: Ikuti **3 jalur sah aset 3D (v4)**: **(A) Custom Blender `.glb` / `<BlenderPlate>`** (prioritas hero cutaway/in-flight), **(B) Sculpted Procedural Engineering** (`Lathe/Extrude/Tube/RoundedBoxGeo` + `MeshPhysicalMaterial` + `core/concepts/`) khusus style cutaway/mekanikal (`INNERWORKS`, `BONGKAR`, `BEDAH`, `ANATOMIX`, `NANOFORGE`), atau **(C) Vetted Polyfork `.glb`** dari `E:/ASET/ASSET-AUDIRA/downloads/glb/` (3.288+ aset) via `<useGLTF />` / `<AssetModel />` khusus lingkungan/diorama/arsitektur/karakter yang lolos inspeksi visual. **DILARANG KERAS** membuat partikel matematika titik (`Points`), garis acak (`LineSegments`), atau kubus melayang polos (`<boxGeometry>`) sebagai visual utama adegan!
 
 2. **Hukum Keselarasan Visual-Narasi & Multi-Scene (Wajib Mutlak)**:
    - **DILARANG SCENE MONOLITIK**: Dilarang membiarkan 1 objek yang sama berada di layar sepanjang seluruh durasi video (statis) sementara narasi berganti topik, meskipun kamera berputar!
@@ -18,8 +18,8 @@ Master directive resmi di: [`F:\AUDIRA-ALL-SKILL\.agents\rules\00_audira_master_
    - Selalu ikuti 11 tahap di `00_audira_master_directive.md`.
    - Catat progres di `STATUS.json` per episode via MCP `audira_episode_status`.
    - Naskah 190–350 kata (±130 WPM, VO ≤ 170 detik; sweet spot 150–170 detik untuk topik proses/kisah, data kompetitor 2026-12-04). Master clock Cartesia VO — wajib bebas noise (**G18f**: `VO_CLEAN` highpass 80 Hz + `afftdn` + soft `agate` sebelum `loudnorm`, noise floor jeda ≤ −45 dBFS, SNR ≥ 22 dB, clip ≤ 0,5%, anti-click fade per chunk).
-   - Format: Vertikal 9:16 (1080×1920), 60 FPS render final.
-   - Safe zone: Top 236px bersih, subtitle karaoke di $y=1300$, bottom 380px bersih untuk UI media sosial.
+   - Format: Vertikal 9:16 (1080×1920), 60 FPS render final. *(Opsi A: 12 Director Standalone Engines cukup `STATUS.json`, `STYLE_DECISION.md`, `SOURCE_REGISTER.md`, & `SCRIPT.md` tanpa wajib menulis 3 docs desain manual.)*
+   - Safe zone 9:16: **Remotion = Top 180 px bersih** (world3d = panel mulai y=236 px), subtitle karaoke di y=1300, Bottom 380 px bersih untuk UI media sosial.
 
 4. **Mode Memoles (Rule 21 / G27 — Draf & Pasca-Final)**:
    - Setiap permintaan poles/revisi wajib diawali kontrak bedah presisi di `NOTES.md`: `POLISH_LEVEL (L0–L3) / WHERE / PROBLEM / CHANGE / KEEP`. Ubah hanya `CHANGE`, kunci semua di `KEEP`.

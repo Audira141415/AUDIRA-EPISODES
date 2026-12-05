@@ -12,6 +12,16 @@
           "tool_name": "Write|Edit|Bash|PowerShell|mcp__audira-skill-mesh__audira_render_batch|mcp__audira-skill-mesh__audira_generate_voiceover"
         }
       }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node F:/AUDIRA-ALL-SKILL/scripts/hooks/context-guard.mjs"
+          }
+        ]
+      }
     ]
   }
 }

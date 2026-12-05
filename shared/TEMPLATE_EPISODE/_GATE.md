@@ -1,32 +1,29 @@
 # ⛔ _GATE.md — HARGA MATI (baca & taati, tema apa pun)
 
-> Template episode AUDIRA, reusable untuk tema apa pun. Copy folder ini → `EP<NN>_<JUDUL>/`, isi semua `<...>`, ikuti gate urut. **Isi file ini harga mati**: patuh = video skor bagus & nol render ulang. Centang `[x]` tiap gerbang + catat via `audira_episode_status update`.
+> Template episode AUDIRA (revisi 2026-12-05). Disalin otomatis oleh `audira_project_layout add_episode` → `EP<NN>_<JUDUL>/`. Centang `[x]` tiap tahap + catat via `audira_episode_status update`.
 
-## 3 ATURAN HARGA MATI
-1. **GERBANG RENDER** — skor dibereskan di DRAF murah, **final cuma sekali**. Dilarang `render:final`/resolusi penuh sebelum juri LOLOS.
-2. **RISET HEMAT TOKEN** — halaman web mentah JANGAN PERNAH masuk konteks utama. Delegasi ke subagent, balik hanya fakta+URL ke `research/SOURCE_REGISTER.md`.
-3. **VERIFIKASI MURAH** — tiap gerbang = 1 perintah → 1 baris/exit-code/1 contact sheet ≤1200px. Dilarang baca `timeline.json`/log render utuh, banyak still, skrip Python ad-hoc.
+## 4 ATURAN HARGA MATI
+1. **SATU GERBANG ACC (TAHAP 9)** — Style & engine dipilih AI sendiri sesuai topik (User Override Mutlak bila pengguna menyebut style). Satu-satunya gerbang persetujuan pengguna adalah tepat sebelum render final 1080×1920 (Tahap 9).
+2. **VO MASTER CLOCK & ZERO-NOISE (G18f)** — Dilarang render MP4 sebelum VO Cartesia dikunci. VO wajib melewati `VO_CLEAN` sebelum `loudnorm=I=-16` dan lolos G18f (noise floor ≤ −45 dBFS, SNR ≥ 22 dB, clip ≤ 0,5%).
+3. **RISET HEMAT TOKEN** — Halaman web mentah jangan pernah masuk konteks utama; delegasikan ke subagent → `research/SOURCE_REGISTER.md`.
+4. **MODE MEMOLES (Rule 21 / G27)** — Poles draf maks 2 putaran/style (G16). Poles pasca-final wajib kontrak `POLISH_LEVEL (L0–L3) / WHERE / PROBLEM / CHANGE / KEEP`, backup final lama, Before vs After, & anti-regresi.
 
 ## ISI TEMA (ganti sekali, dipakai semua file)
 - Topik: `<TOPIK>`
 - Seri: `<AKUN>_<SERI>_<YYYY>` · Episode: `EP<NN>_<JUDUL>`
-- Channel: `<KODE>` (EXPLAINED/FAKTADUNIA/QISSAH/SPORTFACTS/TECH) · Handle: otomatis dari channel (JANGAN ketik @audira)
-- Format: `9:16 1080x1920 @60` (world3d = 1 film 9:16; video panjang `16:9 1920x1080 @30` + 2 short / rule 09 ditangguhkan untuk world3d sampai world3d mendukung 16:9)
+- Channel: `<KODE>` (EXPLAINED/FAKTADUNIA/QISSAH/SPORTFACTS/TECH/SAINS) · Handle: otomatis dari `CHANNEL_BRAND` (JANGAN ketik handle manual)
+- Format: `9:16 1080x1920 @60` (Remotion + R3F default; HyperFrames 2D untuk topik 2D murni non-fisik; world3d hanya bila pengguna memaksa)
 
-## 11 TAHAP (urut, ✅ = berhenti minta acc pengguna)
-- [ ] **1. Memori** — `audira_motion_brain` + `audira_style_memory` (GLOBAL + `scope:channel`) + NOTES/STYLE_DECISION 2–3 ep terakhir. Anti-template.
-- [ ] **2. Riset** → `research/SOURCE_REGISTER.md` (⛔ via subagent). Hanya fakta yang dibutuhkan naskah.
-- [ ] **3. ✅ Style** — engine `world3d` (semua video 3D; Remotion hanya bila pengguna memaksa). `audira_recommend_style` (dengan `episodeDir`), tawarkan 1 utama + 1–2 alternatif + cover referensi. Pengguna pilih → `audira_style_memory get <style>` → baca `kits/<style>/KIT.md` (+ `gold/INDEX.md`) **hanya sebagai resep look** (palet, material, kamera, tipografi, post; TSX jangan disalin). Isi `style/STYLE_DECISION.md` (+ `engine: world3d`). ✅ acc.
-- [ ] **4. ✅ Docs rule 12 + Naskah** — `docs/ART_DIRECTION.md` → `project/script-lines.json` (8 baris `s1`–`s8`, `{display|spoken}`, `{AUDIRA|Audira}`, 190–210 kata) + `docs/SCRIPT.md` + `docs/STORYBOARD.md` → `docs/ASSET_MANIFEST.md`. Konsep spasial satu dunia. ✅ acc semua sebelum VO dan kode adegan.
-- [ ] **5. Pasang world3d** — `audira_project_layout` action `world3d` (biasanya sudah otomatis) → baca `<SERI>/_tools/BRIEF_WORLD3D.md` + 1–2 referensi gold di dalamnya. Timeline estimasi dari `project/`: `python ../../_tools/estimate.py <EP>`.
-- [ ] **6. VO** — `audira_generate_voiceover` (lang id) → `audio/vo-words.json` → `audira_episode_status get` membangun `project/timeline.json` + `audio/VO_MASTER.wav`; `world3d.timeline.mismatches` harus 0 (perbaiki sisi `spoken`). **⛔ Dilarang render MP4 sebelum VO dikunci.**
-- [ ] **7. Build** — tulis `project/world3d.js`, `build-video.mjs`, `mix.py`; dari `project/`: `node build-video.mjs && python mix.py`. Model nyata + satu post-pass style (bukan primitif), kamera gerak kontinu satu dunia (bukan slide), semua waktu dari anchor `K`/`AT`, fungsi murni dari `t`. Branding: `writeWorld` dengan `sig: "<folder EP>"` + `ep: "<NN>"` (outro + tanda tangan bergerak `shell.mjs`), kata AUDIRA di dunia 3D.
-- [ ] **8. ✅ Draf** — `bash ../../_tools/snap.sh <EP> "1,6,…"` (cek framing) → `style/cover-topic.png` (snapshot frame hook) → `bash ../../_tools/sheet.sh <EP>` → `draft/contact-sheet.jpg` → `record_score stage:draft` → poles → ulang → **juri buta**. ✅ acc **hanya setelah juri LOLOS**. (`look.json` belum ada untuk world3d; juri menilai gerak dari contact sheet.)
-- [ ] **9. Final (sekali)** — `audira_render_batch` dengan project `<EP>/project/hf`, 60 fps, isi `title`/`slug`/`ep`; **satu film 3D pada satu waktu** (GPU, tidak paralel), jangan `render.sh`, `out/seg` jangan disentuh → `FINAL_VIDEO.mp4`. Cek: `node F:/AUDIRA-SKILL-MOTION/starter/scripts/deliver-check.mjs FINAL_VIDEO.mp4` (−14 LUFS, outro, tanda tangan, `FINAL_CHECK.jpg`, hanya RED/YELLOW).
-- [ ] **10. Delivery** — `SOCIAL_CAPTIONS.md` 6 platform lolos `audira_validate_social_captions`, caption tampil di chat. Pelajaran → motion memory (`append_lesson`/`set_best`). Hapus perantara, sisakan final+contact sheet+VO+dokumen.
-- [ ] **11. Pasca-tayang** — 24j/72j/7h → `NOTES.md` + motion memory `scope:channel`.
-
-## JEBAKAN PEMBUNUH SKOR (jangan terulang)
-Render sebelum VO dikunci · figur kapsul+stik · objek primitif (box/cone/poligon) tanpa shader style · slide statis (Anti-PPT) · cover lemah · akronim/CAPS dibaca huruf-per-huruf (pakai `{display|spoken}` + voice-lock) · black-frame NaN+bloom (cek FINAL_CHECK.jpg) · temp di C: (render temp di F:) · hapus `out/seg` · edit `_tools/` seri · edit `timeline.json` tangan · ketik @audira manual.
-
-**RUMUS:** skor bagus = cover kuat × terapkan memori style × poles sampai juri LOLOS × nol jebakan × verifikasi murah.
+## 11 TAHAP (urut, ✅ = satu-satunya gerbang acc pengguna)
+- [ ] **0. Pre-flight** — `npm run preflight -- --episode=<dir>` (G1 + G18d/f check).
+- [ ] **1. Memori & Aturan** — `audira_motion_brain` + `audira_style_memory` (`GLOBAL` + `scope:channel`) + 2–3 ep terakhir.
+- [ ] **2. Riset** → `research/SOURCE_REGISTER.md` + `research/RESEARCH_REPORT.md` (via subagent, min 5 sumber terverifikasi).
+- [ ] **3. Style + Engine (tanpa acc)** — Prioritas #0: User Override Mutlak. Bila tidak disebut: `audira_recommend_style` (87 canonical aktif di `styles.manifest.json`, prioritas 17 unggulan). Laporkan 1 baris, isi `style/STYLE_DECISION.md` (`approved: yes`), simpan `cover-reference.*` & render cover topik.
+- [ ] **4. Docs & Naskah (tanpa acc)** — Naskah 6 babak (**Hook → Jawaban Pertama [dilarang blok Konteks] → Pengembangan → Penjelasan → Payoff → Outro loop**), **190–350 kata @ ±130 WPM** (VO ≤ 170 dtk), `{display|spoken}`, `{AUDIRA|Audira}` di `docs/SCRIPT.md`. Untuk 75 Visual Kits: lengkapi `docs/ART_DIRECTION.md`, `docs/STORYBOARD.md`, `docs/ASSET_MANIFEST.md` (baris `Style: <ID>`, G21). *Pengecualian Opsi A: 12 Standalone Engines cukup `SCRIPT.md` + `STYLE_DECISION.md` + `SOURCE_REGISTER.md`.* *(Sesi A selesai → pindah otomatis ke Sesi B.)*
+- [ ] **5. Scaffold + Setup Kit** — Salin starter + kit (atau `new-project.mjs --kit=<style>`), `npm run check-env`, `npm run smoke`.
+- [ ] **6. VO Cartesia + Timing (G18f)** — `audira_generate_voiceover` (anti-click 12 ms per chunk) → `npm run vo -- <audio>` → `snap_vo_cuts.py`. **⛔ Dilarang render MP4 sebelum VO dikunci.**
+- [ ] **7. Bangun Adegan + SFX** — Multi-scene ≥ 4–6 adegan berbeda, `<Finish>`, `<Subject>`/`<Solid>` (G19/G25), `<CoverTitle>`, `<AudiraOutro>`, `<AudiraSignature>`, aset 3D jalur v4 (Blender / Sculpted Procedural cutaway / Vetted Polyfork `.glb`), `npm run sfx` (`TARGET_LUFS = -28.5`).
+- [ ] **8. Draf = Contact Sheet + Juri Buta (tanpa acc)** — `npm run draft -- <PreviewComp>` → isi `draft/THEME_CHECK.md` (G22, semua `ya`) → sound-off + phone test 360px (G24) → `record_score` (`self` lalu `jury`). Maks 2 putaran/style (G16): LOLOS ≥ 3.8 (min ≥ 3) atau near-pass putaran 2 ≥ 3.5 (min ≥ 2.5, aspek kunci ≥ 3, terlemah putaran 1 naik). *(Sesi B selesai → pindah otomatis ke Sesi C.)*
+- [ ] **9. ✅ Gerbang Render Final (SATU-SATUNYA ACC)** — Tunjukkan contact sheet draf, skor juri, durasi, & hasil G18c/G18f → tunggu acc pengguna (`approved: true`). Cek `qa-scene.mjs` (G19), `audit:rig` 5/5 (G14), `camera.json` (G13), `look.json` PASS, plate Blender (G26). Render final 1× lewat `audira_render_batch` (60 fps, `--vo` + `--sfx`, G18f/G18c/G18e −14 LUFS TP < −1 dBFS, tanda tangan Ed25519 + metadata) → `npm run deliver -- ../FINAL_VIDEO.mp4` (`deliver-check.mjs`, semua RED = blokir, YELLOW catat di `NOTES.md`).
+- [ ] **10. Delivery** — `SOCIAL_CAPTIONS.md` 6 platform + `## Jadwal Upload (WIB)` + `## Label Konten AI` lolos `audira_validate_social_captions`, tampil di chat. Tulis `NOTES.md`, `append_lesson` + `set_best`, hapus file perantara, jadwalkan 3 task review (+24j/+72j/+7h).
+- [ ] **11. Review Pasca-Tayang** — +24 jam, +72 jam, +7 hari → `NOTES.md` + `audira_style_memory scope:channel`.
