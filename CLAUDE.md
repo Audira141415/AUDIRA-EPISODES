@@ -20,3 +20,8 @@ Master directive resmi di: [`F:\AUDIRA-ALL-SKILL\.agents\rules\00_audira_master_
    - Naskah 190–350 kata (±130 WPM, VO ≤ 170 detik; sweet spot 150–170 detik untuk topik proses/kisah, data kompetitor 2026-12-04). Master clock Cartesia VO — wajib bebas noise (**G18f**: `VO_CLEAN` highpass 80 Hz + `afftdn` + soft `agate` sebelum `loudnorm`, noise floor jeda ≤ −45 dBFS, SNR ≥ 22 dB, clip ≤ 0,5%, anti-click fade per chunk).
    - Format: Vertikal 9:16 (1080×1920), 60 FPS render final.
    - Safe zone: Top 236px bersih, subtitle karaoke di $y=1300$, bottom 380px bersih untuk UI media sosial.
+
+4. **Mode Memoles (Rule 21 / G27 — Draf & Pasca-Final)**:
+   - Setiap permintaan poles/revisi wajib diawali kontrak bedah presisi di `NOTES.md`: `POLISH_LEVEL (L0–L3) / WHERE / PROBLEM / CHANGE / KEEP`. Ubah hanya `CHANGE`, kunci semua di `KEEP`.
+   - Pakai level terendah: **L0** (caption/SRT/metadata) & **L1** (audio/VO G18f/ducking/mastering durasi tetap) **dilarang render ulang 3D** (`ffmpeg -c:v copy`); **L2** bedah 1–2 scene tanpa ubah VO/style; **L3** ubah VO (wajib G11) atau ganti style (wajib G21).
+   - Backup `FINAL_VIDEO.mp4` + contact sheet lama ke `archive/pre-polish-<YYYYMMDD-HHMM>/` sebelum menimpa final; sajikan perbandingan **Before vs After**; **rollback otomatis** bila aspek lain anjlok (≥ 4 → < 3) atau muncul FAIL baru di G13/G14/G18f/G19/G22/G25. Referensi lengkap: [`21_motion_polish_mode.md`](file:///f:/AUDIRA-ALL-SKILL/.agents/rules/21_motion_polish_mode.md).
