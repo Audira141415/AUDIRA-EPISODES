@@ -17,6 +17,6 @@ Master directive resmi di: [`F:\AUDIRA-ALL-SKILL\.agents\rules\00_audira_master_
 3. **Pipeline Produksi 11 Tahap**:
    - Selalu ikuti 11 tahap di `00_audira_master_directive.md`.
    - Catat progres di `STATUS.json` per episode via MCP `audira_episode_status`.
-   - Naskah 190–350 kata (±130 WPM, VO ≤ 170 detik; sweet spot 150–170 detik untuk topik proses/kisah, data kompetitor 2026-12-04). Master clock Cartesia VO.
+   - Naskah 190–350 kata (±130 WPM, VO ≤ 170 detik; sweet spot 150–170 detik untuk topik proses/kisah, data kompetitor 2026-12-04). Master clock Cartesia VO — wajib bebas noise (**G18f**: `VO_CLEAN` highpass 80 Hz + `afftdn` + soft `agate` sebelum `loudnorm`, noise floor jeda ≤ −45 dBFS, SNR ≥ 22 dB, clip ≤ 0,5%, anti-click fade per chunk).
    - Format: Vertikal 9:16 (1080×1920), 60 FPS render final.
    - Safe zone: Top 236px bersih, subtitle karaoke di $y=1300$, bottom 380px bersih untuk UI media sosial.
